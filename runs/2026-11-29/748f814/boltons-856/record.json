@@ -1,0 +1,2155 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-mahmoud-boltons-856-4bfa5c12e42d-2026-11-29",
+ "date_ist": "2026-11-29 11:42 IST",
+ "run_date": "2026-11-29",
+ "who": "ops/daily_run.py",
+ "repo": "mahmoud/boltons",
+ "library": "boltons",
+ "pr": {
+  "repo": "mahmoud/boltons",
+  "number": 856,
+  "url": "https://github.com/mahmoud/boltons/pull/856",
+  "title": "Avoid intermediate overflow when formatting large integer byte counts",
+  "base_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "4bfa5c12e42dec674396086e6ce34b3b4a5449f8",
+  "merge_commit": "c05858580e5bd369202b0a94a9f14ae967fc157d",
+  "tested_main_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "Gambit-Checkmate",
+ "base_ref": "master",
+ "updated_at_utc": "2026-11-29T00:14:16Z",
+ "updated_at_ist": "2026-11-29 05:44 IST",
+ "ci_state": "none",
+ "ci_detail": "no check runs visible",
+ "tested_at_ist": "2026-11-29 11:42 IST",
+ "files": {
+  "all": [
+   "CHANGELOG.md",
+   "boltons/strutils.py",
+   "tests/test_strutils.py"
+  ],
+  "package_py": [
+   "boltons/strutils.py"
+  ],
+  "compiled": [],
+  "other": [
+   "CHANGELOG.md",
+   "tests/test_strutils.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_strutils.py, tests/test_fileutils.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 46,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.1,
+   "pytest_summary": "46 passed in 0.63s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 72,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.1,
+   "pytest_summary": "72 passed in 0.65s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 46,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.1,
+   "pytest_summary": "46 passed in 0.66s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 72,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.1,
+   "pytest_summary": "72 passed in 0.69s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 46,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.1,
+   "pytest_summary": "46 passed in 0.61s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 72,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.1,
+   "pytest_summary": "72 passed in 0.64s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "boltons-856/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 13,
+  "changed_lines_covered": 12,
+  "files": [
+   {
+    "file": "boltons/strutils.py",
+    "changed_lines_total": 13,
+    "changed_lines_covered": 12
+   }
+  ],
+  "seconds": 2.1,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "4bfa5c12e42dec674396086e6ce34b3b4a5449f8",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 5.2 GB (of 15.6 GB).",
+   "Setup check: free disk 88.0 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] lookup failed.",
+   "Query: boltons python setup install instructions https://github.com/mahmoud/boltons site:github.com/mahmoud/boltons",
+   "Query: boltons python documentation install https://github.com/mahmoud/boltons site:github.com/mahmoud/boltons",
+   "Query: boltons python install requirements https://pypi.org/project/boltons/ https://github.com/mahmoud/boltons site:pypi.org",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.7"
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.md",
+   "tox.ini",
+   "setup.cfg",
+   ".github/workflows/publish.yml",
+   ".github/workflows/tests.yaml",
+   "docs/Makefile"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.7"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 0 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.7",
+   "install_deps": "Nothing extra to install; the project's own install covers it."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 0
+  }
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "pr_sha": "c05858580e5bd369202b0a94a9f14ae967fc157d",
+  "merge_commit": "c05858580e5bd369202b0a94a9f14ae967fc157d",
+  "merge_parents": [
+   "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "4bfa5c12e42dec674396086e6ce34b3b4a5449f8"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "master @ d31d821d56c8 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit c05858580e5b (refs/pull/856/merge) of head 4bfa5c12e42d"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "Fixes #855. `bytes2human(2**1024)` raises while probing the B unit even though its Y-scaled value is finite.",
+    "source_quote": "Fixes #855. `bytes2human(2**1024)` raises while probing the B unit even though its Y-scaled value is finite.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C2",
+    "text": "After choosing a unit, the unscaled `float(nbytes)` conversion can independently overflow.",
+    "source_quote": "After choosing a unit, the unscaled `float(nbytes)` conversion can independently overflow.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "Skip overflowing unit probes only for exact built-in integers, then divide before conversion if the final unscaled conversion overflows.",
+    "source_quote": "Skip overflowing unit probes only for exact built-in integers, then divide before conversion if the final unscaled conversion overflows.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C4",
+    "text": "Ordinary inputs keep the previous arithmetic and rounding order.",
+    "source_quote": "Ordinary inputs keep the previous arithmetic and rounding order.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C5",
+    "text": "Non-finite floats and custom conversion errors retain their existing behavior;",
+    "source_quote": "Non-finite floats and custom conversion errors retain their existing behavior;",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C6",
+    "text": "a count whose Y-scaled result still overflows continues to raise.",
+    "source_quote": "a count whose Y-scaled result still overflows continues to raise.",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_retried": {
+   "why": [
+    "empty probe: the code has no test statements (only imports, comments or a docstring)",
+    "empty probe: the code has no test statements (only imports, comments or a docstring)",
+    "empty probe: the code has no test statements (only imports, comments or a docstring)",
+    "empty probe: the code has no test statements (only imports, comments or a docstring)"
+   ]
+  },
+  "model_claims_filled": [
+   {
+    "id": "probe1",
+    "claims": [
+     "C3",
+     "C4",
+     "C5",
+     "C6"
+    ]
+   }
+  ],
+  "diff_targets": [
+   "boltons.strutils.bytes2human",
+   "boltons.strutils.ellipsize"
+  ],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe1.py",
+    "source": "model",
+    "sha256": "baf3a8629b62f89fbd4c3183197cb6af99ce01102234c71c1026e4aec13d1264",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-11-29T06:14:31.646552+00:00",
+    "inputs_sha256": "84f625d1d3ecea126709265f2430edc9622a6ed66a540f02f2886de1f2f38cc9",
+    "inputs": {
+     "title_chars": 69,
+     "body_chars": 2673,
+     "base_files": {
+      "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3"
+     }
+    }
+   },
+   {
+    "path": "diff-probes/diff-api.py",
+    "source": "diff",
+    "sha256": "351244a4295eacd7909f28c74e49e6dc70fca353bb677824c8d6cdd8213ab840",
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "frozen_at": "2026-11-29T06:14:31.650297+00:00",
+    "inputs_sha256": "70147a63e87bd68f061c0dc601749d0fb0d73eab54a86d3a366756c5d882c333",
+    "inputs": {
+     "title_chars": 0,
+     "body_chars": 0,
+     "base_files": {
+      "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-11-29T06:14:31.857257+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_strutils.py",
+   "tests/test_fileutils.py"
+  ],
+  "pr": [
+   "tests/test_strutils.py",
+   "tests/test_fileutils.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "boltons",
+   "expected": "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "installed": "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "ok": true
+  },
+  "pr": {
+   "dist": "boltons",
+   "expected": "c05858580e5bd369202b0a94a9f14ae967fc157d",
+   "installed": "c05858580e5bd369202b0a94a9f14ae967fc157d",
+   "ok": true
+  }
+ },
+ "base_head_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+ "comparison": {
+  "same": 46,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.test_strutils::test_bytes2human_large_integers[0--1-binary-boundary]",
+   "tests.test_strutils::test_bytes2human_large_integers[0--1-decimal]",
+   "tests.test_strutils::test_bytes2human_large_integers[0--1-large-Y]",
+   "tests.test_strutils::test_bytes2human_large_integers[0--1-rounded]",
+   "tests.test_strutils::test_bytes2human_large_integers[0-1-binary-boundary]",
+   "tests.test_strutils::test_bytes2human_large_integers[0-1-decimal]",
+   "tests.test_strutils::test_bytes2human_large_integers[0-1-large-Y]",
+   "tests.test_strutils::test_bytes2human_large_integers[0-1-rounded]",
+   "tests.test_strutils::test_bytes2human_large_integers[2--1-binary-boundary]",
+   "tests.test_strutils::test_bytes2human_large_integers[2--1-decimal]",
+   "tests.test_strutils::test_bytes2human_large_integers[2--1-large-Y]",
+   "tests.test_strutils::test_bytes2human_large_integers[2--1-rounded]",
+   "tests.test_strutils::test_bytes2human_large_integers[2-1-binary-boundary]",
+   "tests.test_strutils::test_bytes2human_large_integers[2-1-decimal]",
+   "tests.test_strutils::test_bytes2human_large_integers[2-1-large-Y]",
+   "tests.test_strutils::test_bytes2human_large_integers[2-1-rounded]",
+   "tests.test_strutils::test_bytes2human_large_integers[5--1-binary-boundary]",
+   "tests.test_strutils::test_bytes2human_large_integers[5--1-decimal]",
+   "tests.test_strutils::test_bytes2human_large_integers[5--1-large-Y]",
+   "tests.test_strutils::test_bytes2human_large_integers[5--1-rounded]",
+   "tests.test_strutils::test_bytes2human_large_integers[5-1-binary-boundary]",
+   "tests.test_strutils::test_bytes2human_large_integers[5-1-decimal]",
+   "tests.test_strutils::test_bytes2human_large_integers[5-1-large-Y]",
+   "tests.test_strutils::test_bytes2human_large_integers[5-1-rounded]"
+  ],
+  "new_tests_passing": 2,
+  "new_tests_passing_ids": [
+   "tests.test_strutils::test_bytes2human_custom_float_overflow",
+   "tests.test_strutils::test_bytes2human_unrepresentable_yottabytes"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 70,
+   "pr": 72
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.test_strutils::test_bytes2human_large_integers[0--1-binary-boundary]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[0--1-decimal]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[0--1-large-Y]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[0--1-rounded]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[0-1-binary-boundary]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[0-1-decimal]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[0-1-large-Y]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[0-1-rounded]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[2--1-binary-boundary]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[2--1-decimal]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[2--1-large-Y]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[2--1-rounded]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[2-1-binary-boundary]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[2-1-decimal]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[2-1-large-Y]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[2-1-rounded]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[5--1-binary-boundary]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[5--1-decimal]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[5--1-large-Y]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[5--1-rounded]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[5-1-binary-boundary]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[5-1-decimal]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[5-1-large-Y]": "OverflowError: integer division result too large for a float",
+   "tests.test_strutils::test_bytes2human_large_integers[5-1-rounded]": "OverflowError: integer division result too large for a float"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-probe1",
+    "source": "model",
+    "path": "model-probes/model-probe1.py",
+    "sha256": "baf3a8629b62f89fbd4c3183197cb6af99ce01102234c71c1026e4aec13d1264",
+    "target": "mahmoud/boltons#856",
+    "about": "Testing bytes2human overflow fixes",
+    "claims": [
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "Skip overflowing unit probes only for exact built-in integers, then divide before conversion if the final unscaled conversion overflows.",
+      "covers": [
+       "c3.*"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C4",
+      "source": "PR description",
+      "text": "Ordinary inputs keep the previous arithmetic and rounding order.",
+      "covers": [
+       "c4.*"
+      ],
+      "expect": "same"
+     },
+     {
+      "id": "C5",
+      "source": "PR description",
+      "text": "Non-finite floats and custom conversion errors retain their existing behavior;",
+      "covers": [
+       "c5.*"
+      ],
+      "expect": "same"
+     },
+     {
+      "id": "C6",
+      "source": "PR description",
+      "text": "a count whose Y-scaled result still overflows continues to raise.",
+      "covers": [
+       "c6.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe1-main-1.jsonl",
+      "probe-model-probe1-main-2.jsonl",
+      "probe-model-probe1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe1-pr-1.jsonl",
+      "probe-model-probe1-pr-2.jsonl",
+      "probe-model-probe1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c3.bigint_result": null,
+       "c3.bigint_exc": "OverflowError",
+       "c4.small_result": "1K",
+       "c4.zero_result": "0B",
+       "c4.neg_result": "-1K",
+       "c4.float_result": "1K",
+       "c4.round_result": "1023B",
+       "c5.inf_exc": "ValueError",
+       "c5.nan_exc": "ValueError",
+       "c5.str_exc": "TypeError",
+       "c6.huge_result": null,
+       "c6.huge_exc": "OverflowError"
+      },
+      {
+       "c3.bigint_result": null,
+       "c3.bigint_exc": "OverflowError",
+       "c4.small_result": "1K",
+       "c4.zero_result": "0B",
+       "c4.neg_result": "-1K",
+       "c4.float_result": "1K",
+       "c4.round_result": "1023B",
+       "c5.inf_exc": "ValueError",
+       "c5.nan_exc": "ValueError",
+       "c5.str_exc": "TypeError",
+       "c6.huge_result": null,
+       "c6.huge_exc": "OverflowError"
+      },
+      {
+       "c3.bigint_result": null,
+       "c3.bigint_exc": "OverflowError",
+       "c4.small_result": "1K",
+       "c4.zero_result": "0B",
+       "c4.neg_result": "-1K",
+       "c4.float_result": "1K",
+       "c4.round_result": "1023B",
+       "c5.inf_exc": "ValueError",
+       "c5.nan_exc": "ValueError",
+       "c5.str_exc": "TypeError",
+       "c6.huge_result": null,
+       "c6.huge_exc": "OverflowError"
+      }
+     ],
+     "pr": [
+      {
+       "c3.bigint_result": "148701690847778306279806249814990056013126020165939445905577185931594065716040437354516831449615635058979872379019297305045458524554490570779083058110239462578297084044745987394268640983429773687023919578235143720606774870687788008815709894034865808301204510545414391282376534881468416Y",
+       "c3.bigint_exc": null,
+       "c4.small_result": "1K",
+       "c4.zero_result": "0B",
+       "c4.neg_result": "-1K",
+       "c4.float_result": "1K",
+       "c4.round_result": "1023B",
+       "c5.inf_exc": "ValueError",
+       "c5.nan_exc": "ValueError",
+       "c5.str_exc": "TypeError",
+       "c6.huge_result": null,
+       "c6.huge_exc": "OverflowError"
+      },
+      {
+       "c3.bigint_result": "148701690847778306279806249814990056013126020165939445905577185931594065716040437354516831449615635058979872379019297305045458524554490570779083058110239462578297084044745987394268640983429773687023919578235143720606774870687788008815709894034865808301204510545414391282376534881468416Y",
+       "c3.bigint_exc": null,
+       "c4.small_result": "1K",
+       "c4.zero_result": "0B",
+       "c4.neg_result": "-1K",
+       "c4.float_result": "1K",
+       "c4.round_result": "1023B",
+       "c5.inf_exc": "ValueError",
+       "c5.nan_exc": "ValueError",
+       "c5.str_exc": "TypeError",
+       "c6.huge_result": null,
+       "c6.huge_exc": "OverflowError"
+      },
+      {
+       "c3.bigint_result": "148701690847778306279806249814990056013126020165939445905577185931594065716040437354516831449615635058979872379019297305045458524554490570779083058110239462578297084044745987394268640983429773687023919578235143720606774870687788008815709894034865808301204510545414391282376534881468416Y",
+       "c3.bigint_exc": null,
+       "c4.small_result": "1K",
+       "c4.zero_result": "0B",
+       "c4.neg_result": "-1K",
+       "c4.float_result": "1K",
+       "c4.round_result": "1023B",
+       "c5.inf_exc": "ValueError",
+       "c5.nan_exc": "ValueError",
+       "c5.str_exc": "TypeError",
+       "c6.huge_result": null,
+       "c6.huge_exc": "OverflowError"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c3.bigint_exc",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C3",
+      "main": "OverflowError",
+      "pr": null,
+      "diffs": [
+       {
+        "field": "",
+        "main": "OverflowError",
+        "pr": null
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.bigint_exc\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.bigint_exc\""
+       }
+      }
+     },
+     {
+      "name": "c3.bigint_result",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C3",
+      "main": null,
+      "pr": "148701690847778306279806249814990056013126020165939445905577185931594065716040437354516831449615635058979872379019297305045458524554490570779083058110239462578297084044745987394268640983429773687023919578235143720606774870687788008815709894034865808301204510545414391282376534881468416Y",
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": "148701690847778306279806249814990056013126020165939445905577185931594065716040437354516831449615635058979872379019297305045458524554490570779083058110239462578297084044745987394268640983429773687023919578235143720606774870687788008815709894034865808301204510545414391282376534881468416Y"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.bigint_result\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.bigint_result\""
+       }
+      }
+     },
+     {
+      "name": "c4.float_result",
+      "state": "same",
+      "label": "proven",
+      "claim": "C4",
+      "main": "1K",
+      "pr": "1K",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c4.float_result\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c4.float_result\""
+       }
+      }
+     },
+     {
+      "name": "c4.neg_result",
+      "state": "same",
+      "label": "proven",
+      "claim": "C4",
+      "main": "-1K",
+      "pr": "-1K",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c4.neg_result\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c4.neg_result\""
+       }
+      }
+     },
+     {
+      "name": "c4.round_result",
+      "state": "same",
+      "label": "proven",
+      "claim": "C4",
+      "main": "1023B",
+      "pr": "1023B",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c4.round_result\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c4.round_result\""
+       }
+      }
+     },
+     {
+      "name": "c4.small_result",
+      "state": "same",
+      "label": "proven",
+      "claim": "C4",
+      "main": "1K",
+      "pr": "1K",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4.small_result\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4.small_result\""
+       }
+      }
+     },
+     {
+      "name": "c4.zero_result",
+      "state": "same",
+      "label": "proven",
+      "claim": "C4",
+      "main": "0B",
+      "pr": "0B",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c4.zero_result\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c4.zero_result\""
+       }
+      }
+     },
+     {
+      "name": "c5.inf_exc",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C5",
+      "main": "ValueError",
+      "pr": "ValueError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c5.inf_exc\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c5.inf_exc\""
+       }
+      }
+     },
+     {
+      "name": "c5.nan_exc",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C5",
+      "main": "ValueError",
+      "pr": "ValueError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c5.nan_exc\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c5.nan_exc\""
+       }
+      }
+     },
+     {
+      "name": "c5.str_exc",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C5",
+      "main": "TypeError",
+      "pr": "TypeError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c5.str_exc\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c5.str_exc\""
+       }
+      }
+     },
+     {
+      "name": "c6.huge_exc",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C6",
+      "main": "OverflowError",
+      "pr": "OverflowError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c6.huge_exc\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c6.huge_exc\""
+       }
+      }
+     },
+     {
+      "name": "c6.huge_result",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C6",
+      "main": null,
+      "pr": null,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"c6.huge_result\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"c6.huge_result\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "baf3a8629b62f89fbd4c3183197cb6af99ce01102234c71c1026e4aec13d1264",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-11-29T06:14:31.646552+00:00",
+     "inputs_sha256": "84f625d1d3ecea126709265f2430edc9622a6ed66a540f02f2886de1f2f38cc9",
+     "inputs": {
+      "title_chars": 69,
+      "body_chars": 2673,
+      "base_files": {
+       "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-11-29T06:14:31.857257+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "boltons/strutils.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 2 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe1.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "diff-api",
+    "source": "diff",
+    "path": "diff-probes/diff-api.py",
+    "sha256": "351244a4295eacd7909f28c74e49e6dc70fca353bb677824c8d6cdd8213ab840",
+    "target": "mahmoud/boltons#856",
+    "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-diff-api-main-1.jsonl",
+      "probe-diff-api-main-2.jsonl",
+      "probe-diff-api-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-diff-api-pr-1.jsonl",
+      "probe-diff-api-pr-2.jsonl",
+      "probe-diff-api-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "boltons.strutils.bytes2human.input0": "1B",
+       "boltons.strutils.bytes2human.input1": "0B",
+       "boltons.strutils.bytes2human.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input2": "-1B",
+       "boltons.strutils.bytes2human.input3": "2B",
+       "boltons.strutils.bytes2human.input4": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input7": "1B",
+       "boltons.strutils.bytes2human.input8": "0B",
+       "boltons.strutils.bytes2human.input9": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input10": [],
+       "boltons.strutils.ellipsize.input11": {},
+       "boltons.strutils.ellipsize.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input4": "abc",
+       "boltons.strutils.ellipsize.input5": [
+        1,
+        2,
+        3
+       ],
+       "boltons.strutils.ellipsize.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input9": ""
+      },
+      {
+       "boltons.strutils.bytes2human.input0": "1B",
+       "boltons.strutils.bytes2human.input1": "0B",
+       "boltons.strutils.bytes2human.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input2": "-1B",
+       "boltons.strutils.bytes2human.input3": "2B",
+       "boltons.strutils.bytes2human.input4": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input7": "1B",
+       "boltons.strutils.bytes2human.input8": "0B",
+       "boltons.strutils.bytes2human.input9": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input10": [],
+       "boltons.strutils.ellipsize.input11": {},
+       "boltons.strutils.ellipsize.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input4": "abc",
+       "boltons.strutils.ellipsize.input5": [
+        1,
+        2,
+        3
+       ],
+       "boltons.strutils.ellipsize.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input9": ""
+      },
+      {
+       "boltons.strutils.bytes2human.input0": "1B",
+       "boltons.strutils.bytes2human.input1": "0B",
+       "boltons.strutils.bytes2human.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input2": "-1B",
+       "boltons.strutils.bytes2human.input3": "2B",
+       "boltons.strutils.bytes2human.input4": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input7": "1B",
+       "boltons.strutils.bytes2human.input8": "0B",
+       "boltons.strutils.bytes2human.input9": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input10": [],
+       "boltons.strutils.ellipsize.input11": {},
+       "boltons.strutils.ellipsize.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input4": "abc",
+       "boltons.strutils.ellipsize.input5": [
+        1,
+        2,
+        3
+       ],
+       "boltons.strutils.ellipsize.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input9": ""
+      }
+     ],
+     "pr": [
+      {
+       "boltons.strutils.bytes2human.input0": "1B",
+       "boltons.strutils.bytes2human.input1": "0B",
+       "boltons.strutils.bytes2human.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input2": "-1B",
+       "boltons.strutils.bytes2human.input3": "2B",
+       "boltons.strutils.bytes2human.input4": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input7": "1B",
+       "boltons.strutils.bytes2human.input8": "0B",
+       "boltons.strutils.bytes2human.input9": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input10": [],
+       "boltons.strutils.ellipsize.input11": {},
+       "boltons.strutils.ellipsize.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input4": "abc",
+       "boltons.strutils.ellipsize.input5": [
+        1,
+        2,
+        3
+       ],
+       "boltons.strutils.ellipsize.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input9": ""
+      },
+      {
+       "boltons.strutils.bytes2human.input0": "1B",
+       "boltons.strutils.bytes2human.input1": "0B",
+       "boltons.strutils.bytes2human.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input2": "-1B",
+       "boltons.strutils.bytes2human.input3": "2B",
+       "boltons.strutils.bytes2human.input4": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input7": "1B",
+       "boltons.strutils.bytes2human.input8": "0B",
+       "boltons.strutils.bytes2human.input9": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input10": [],
+       "boltons.strutils.ellipsize.input11": {},
+       "boltons.strutils.ellipsize.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input4": "abc",
+       "boltons.strutils.ellipsize.input5": [
+        1,
+        2,
+        3
+       ],
+       "boltons.strutils.ellipsize.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input9": ""
+      },
+      {
+       "boltons.strutils.bytes2human.input0": "1B",
+       "boltons.strutils.bytes2human.input1": "0B",
+       "boltons.strutils.bytes2human.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input2": "-1B",
+       "boltons.strutils.bytes2human.input3": "2B",
+       "boltons.strutils.bytes2human.input4": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.bytes2human.input7": "1B",
+       "boltons.strutils.bytes2human.input8": "0B",
+       "boltons.strutils.bytes2human.input9": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input10": [],
+       "boltons.strutils.ellipsize.input11": {},
+       "boltons.strutils.ellipsize.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input4": "abc",
+       "boltons.strutils.ellipsize.input5": [
+        1,
+        2,
+        3
+       ],
+       "boltons.strutils.ellipsize.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.strutils.ellipsize.input9": ""
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "boltons.strutils.bytes2human.input0",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "1B",
+      "pr": "1B",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input0\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.strutils.bytes2human.input1",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "0B",
+      "pr": "0B",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input1\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.strutils.bytes2human.input10",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input10\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.bytes2human.input11",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input11\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.bytes2human.input2",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "-1B",
+      "pr": "-1B",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input2\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.strutils.bytes2human.input3",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "2B",
+      "pr": "2B",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input3\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.strutils.bytes2human.input4",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input4\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.bytes2human.input5",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input5\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.bytes2human.input6",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input6\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.bytes2human.input7",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "1B",
+      "pr": "1B",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input7\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.strutils.bytes2human.input8",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "0B",
+      "pr": "0B",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input8\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.strutils.bytes2human.input9",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"boltons.strutils.bytes2human.input9\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input0",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input0\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input1",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input1\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input10",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": [],
+      "pr": [],
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input10\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input11",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {},
+      "pr": {},
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 16,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 16,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input11\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input2",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 17,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 17,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input2\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input3",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 18,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 18,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input3\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input4",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "abc",
+      "pr": "abc",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 19,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 19,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input4\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input5",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": [
+       1,
+       2,
+       3
+      ],
+      "pr": [
+       1,
+       2,
+       3
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 20,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 20,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input5\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input6",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 21,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 21,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input6\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input7",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 22,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 22,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input7\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input8",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 23,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 23,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input8\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.ellipsize.input9",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "",
+      "pr": "",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 24,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 24,
+        "quote": "\"observation\": \"boltons.strutils.ellipsize.input9\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     }
+    ],
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "freeze": {
+     "sha256": "351244a4295eacd7909f28c74e49e6dc70fca353bb677824c8d6cdd8213ab840",
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "frozen_at": "2026-11-29T06:14:31.650297+00:00",
+     "inputs_sha256": "70147a63e87bd68f061c0dc601749d0fb0d73eab54a86d3a366756c5d882c333",
+     "inputs": {
+      "title_chars": 0,
+      "body_chars": 0,
+      "base_files": {
+       "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-11-29T06:14:31.857257+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "boltons/strutils.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate",
+     "exit": 0,
+     "data": "probe-cov-diff-api.json",
+     "changed_lines_touched": 2
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "not_testable",
+    "not_testable",
+    "not_testable",
+    "not_testable",
+    "not_testable"
+   ],
+   "flagged": [],
+   "proven_claims": [
+    "C3",
+    "C4"
+   ],
+   "reason": "probe: claim(s) C3, C4 proven; probe: 5 probe(s) could not run on either side; uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-probe1": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 2,
+    "adequacy": "adequate"
+   },
+   "diff-api": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 2,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "diff-api"
+  ]
+ },
+ "verdict": "verified",
+ "reason": "24 test(s) fail on main and pass on the PR; 70 test(s) ran on main, 72 on the PR; 2 new test(s) pass, 46 unchanged; probe: claim(s) C3, C4 proven; probe: 5 probe(s) could not run on either side",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "24 test(s) fail on main and pass on the PR; 70 test(s) ran on main, 72 on the PR; 2 new test(s) pass, 46 unchanged; probe: claim(s) C3, C4 proven; probe: 5 probe(s) could not run on either side",
+ "changed_lines_total": 13,
+ "changed_lines_covered": 12,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "12 of 13 changed executable line(s) ran (92%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "boltons/strutils.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "CHANGELOG.md",
+   "tests/test_strutils.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 159.0,
+  "tests": 6.6
+ },
+ "cost": {
+  "ai_calls": 3,
+  "failed_ai_calls": 0,
+  "input_tokens": 32220,
+  "output_tokens": 26971,
+  "thinking_tokens": 25843,
+  "cost_usd": 0.03394,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.03394,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 159.0,
+   "tests": 6.6
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.0106,
+  "total_cost_usd": 0.04454,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-11-29/748f814/boltons-856"
+ }
+}
