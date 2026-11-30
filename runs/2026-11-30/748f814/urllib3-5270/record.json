@@ -1,0 +1,562 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-urllib3-urllib3-5270-293027d2f027-2026-11-30",
+ "date_ist": "2026-11-30 11:41 IST",
+ "run_date": "2026-11-30",
+ "who": "ops/daily_run.py",
+ "repo": "urllib3/urllib3",
+ "library": "urllib3",
+ "pr": {
+  "repo": "urllib3/urllib3",
+  "number": 5270,
+  "url": "https://github.com/urllib3/urllib3/pull/5270",
+  "title": "Reject a string passed where Retry expects a collection",
+  "base_sha": "3db5970fcc56666ed5e7d450816ece9cce55589f",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "293027d2f0275c827b43212091ac072bb5e8dabd",
+  "merge_commit": "004cb516b604944677e7133bcad57730f1d77e40",
+  "tested_main_sha": "3db5970fcc56666ed5e7d450816ece9cce55589f",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "RavSinghChandan",
+ "base_ref": "main",
+ "updated_at_utc": "2026-11-30T04:47:02Z",
+ "updated_at_ist": "2026-11-30 10:17 IST",
+ "ci_state": "passing",
+ "ci_detail": "37 check runs completed without failure",
+ "tested_at_ist": "2026-11-30 11:41 IST",
+ "files": {
+  "all": [
+   "changelog/5270.bugfix.rst",
+   "src/urllib3/util/retry.py",
+   "test/test_retry.py"
+  ],
+  "package_py": [
+   "src/urllib3/util/retry.py"
+  ],
+  "compiled": [],
+  "other": [
+   "changelog/5270.bugfix.rst",
+   "test/test_retry.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: test/test_retry.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 75,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.3,
+   "pytest_summary": "75 passed in 2.81s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 79,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.6,
+   "pytest_summary": "79 passed in 2.93s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 75,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.6,
+   "pytest_summary": "75 passed in 3.02s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 79,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.6,
+   "pytest_summary": "79 passed in 2.98s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 75,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.5,
+   "pytest_summary": "75 passed in 2.80s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 79,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.4,
+   "pytest_summary": "79 passed in 2.86s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "urllib3-5270/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 3,
+  "changed_lines_covered": 3,
+  "files": [
+   {
+    "file": "src/urllib3/util/retry.py",
+    "changed_lines_total": 3,
+    "changed_lines_covered": 3
+   }
+  ],
+  "seconds": 7.4,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "293027d2f0275c827b43212091ac072bb5e8dabd",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "model_provider_fallback": "the AI answered but no probe was usable, so only fixed probes ran",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 12.5 GB (of 15.6 GB).",
+   "Setup check: free disk 87.7 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] lookup failed.",
+   "Query: urllib3 python setup install instructions https://github.com/urllib3/urllib3 site:github.com/urllib3/urllib3",
+   "Query: urllib3 python documentation install https://github.com/urllib3/urllib3 site:github.com/urllib3/urllib3",
+   "Query: urllib3 python install requirements https://pypi.org/project/urllib3/ https://github.com/urllib3/urllib3 site:pypi.org",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: install trustme>=1.2.1 (listed in the test extra) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.10",
+   "Installed trustme 1.2.1 from pyproject (listed in the test extra) on main and pr."
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.md",
+   "noxfile.py",
+   "setup.cfg",
+   ".github/workflows/lint.yml",
+   ".github/workflows/changelog.yml",
+   ".github/workflows/scorecards.yml",
+   ".github/workflows/codeql.yml",
+   ".github/workflows/ci.yml",
+   ".github/workflows/publish.yml",
+   ".github/workflows/downstream.yml",
+   "docs/contributing.rst",
+   "docs/Makefile",
+   "changelog/README.rst"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "trustme>=1.2.1",
+     "name": "trustme",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "trustme>=1.2.1"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.10"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 1 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.10",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: trustme>=1.2.1."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 1
+  },
+  "installs": [
+   {
+    "package": "trustme",
+    "requirement": "trustme>=1.2.1",
+    "version": "1.2.1",
+    "versions": {
+     "main": "1.2.1",
+     "pr": "1.2.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "3db5970fcc56666ed5e7d450816ece9cce55589f",
+  "pr_sha": "004cb516b604944677e7133bcad57730f1d77e40",
+  "merge_commit": "004cb516b604944677e7133bcad57730f1d77e40",
+  "merge_parents": [
+   "3db5970fcc56666ed5e7d450816ece9cce55589f",
+   "293027d2f0275c827b43212091ac072bb5e8dabd"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ 3db5970fcc56 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit 004cb516b604 (refs/pull/5270/merge) of head 293027d2f027"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [
+   "probe 'probe1' rejected: cannot bind urllib3.util.retry.Retry: Retry() was called with **mapping, so its keywords cannot be checked; the probe is not run"
+  ],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "Retry's collection parameters are annotated Collection, and a string satisfies that, so passing one is accepted and then behaves as a sequence of characters.",
+    "source_quote": "Retry's collection parameters are annotated Collection, and a string satisfies that, so passing one is accepted and then behaves as a sequence of characters.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C2",
+    "text": "status_forcelist=\"500\" raises at request time, not construction:",
+    "source_quote": "status_forcelist=\"500\" raises at request time, not construction:",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "allowed_methods=\"GET,POST\" is quieter and worse. The membership test becomes substring containment, so \"E\" and \"T,P\" are treated as allowed methods while \"DELETE\" is not. Nothing is raised and nothing is logged; retries simply apply to the wrong requests.",
+    "source_quote": "allowed_methods=\"GET,POST\" is quieter and worse. The membership test becomes substring containment, so \"E\" and \"T,P\" are treated as allowed methods while \"DELETE\" is not. Nothing is raised and nothing is logged; retries simply apply to the wrong requests.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C4",
+    "text": "The three collection parameters now reject a string at construction, naming the parameter and showing the list the caller probably meant.",
+    "source_quote": "The three collection parameters now reject a string at construction, naming the parameter and showing the list the caller probably meant.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C5",
+    "text": "Collections of every other kind are unaffected, including None, the empty-list deprecation path, tuples and frozensets, which the tests assert.",
+    "source_quote": "Collections of every other kind are unaffected, including None, the empty-list deprecation path, tuples and frozensets, which the tests assert.",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ],
+   "kept_first_answer": "the retry linked no claim either"
+  },
+  "diff_targets": [],
+  "frozen": []
+ },
+ "test_extras": [
+  "pytest-socket>=0.7.0",
+  "pytest-timeout>=2.3.1",
+  "pytest-memray>=1.11.0 ; python_full_version < '3.16' and implementation_name == 'cpython' and sys_platform != 'win32'",
+  "pytest-xdist>=3.8.0",
+  "pytest-pyodide>=0.58.4"
+ ],
+ "pr_side_started_at": "2026-11-30T06:12:37.036529+00:00",
+ "test_targets": {
+  "main": [
+   "test/test_retry.py"
+  ],
+  "pr": [
+   "test/test_retry.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "urllib3",
+   "expected": "3db5970fcc56666ed5e7d450816ece9cce55589f",
+   "installed": "3db5970fcc56666ed5e7d450816ece9cce55589f",
+   "ok": true
+  },
+  "pr": {
+   "dist": "urllib3",
+   "expected": "004cb516b604944677e7133bcad57730f1d77e40",
+   "installed": "004cb516b604944677e7133bcad57730f1d77e40",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-socket>=0.7.0",
+   "pytest-timeout>=2.3.1",
+   "pytest-memray>=1.11.0 ; python_full_version < '3.16' and implementation_name == 'cpython' and sys_platform != 'win32'",
+   "pytest-xdist>=3.8.0",
+   "pytest-pyodide>=0.58.4"
+  ],
+  "installed": true
+ },
+ "pytest_plugins_off": [
+  "asyncio"
+ ],
+ "plugin_retry": {
+  "detection_fired": true,
+  "kind": "startup",
+  "plugins": [
+   "asyncio"
+  ],
+  "plugin_list_read": true,
+  "plugin_list_why": "",
+  "flags": "-p no:asyncio",
+  "outcome": "worked",
+  "main_error": "",
+  "pr_error": ""
+ },
+ "collection_plugin_note": "Setup: pytest plugin asyncio was turned off. Pytest stopped at startup the same way on both sides, and the traceback pointed into that third-party plugin (AttributeError: module 'pytest' has no attribute 'pyodide_options_stack'). The tests were run again with the plugin turned off. This does not change how the verdict is chosen. Detection fired. Pytest stopped at startup the same way on both sides. Plugin chosen: asyncio. The installed pytest plugin list was read. Retry flags: -p no:asyncio. Outcome: worked.",
+ "base_head_sha": "3db5970fcc56666ed5e7d450816ece9cce55589f",
+ "comparison": {
+  "same": 75,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "test.test_retry.TestRetry::test_string_collection_is_rejected[allowed_methods]",
+   "test.test_retry.TestRetry::test_string_collection_is_rejected[remove_headers_on_redirect]",
+   "test.test_retry.TestRetry::test_string_collection_is_rejected[status_forcelist]"
+  ],
+  "new_tests_passing": 1,
+  "new_tests_passing_ids": [
+   "test.test_retry.TestRetry::test_collections_are_still_accepted"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 78,
+   "pr": 79
+  },
+  "messages": {},
+  "base_messages": {
+   "test.test_retry.TestRetry::test_string_collection_is_rejected[allowed_methods]": "Failed: DID NOT RAISE TypeError",
+   "test.test_retry.TestRetry::test_string_collection_is_rejected[remove_headers_on_redirect]": "Failed: DID NOT RAISE TypeError",
+   "test.test_retry.TestRetry::test_string_collection_is_rejected[status_forcelist]": "Failed: DID NOT RAISE TypeError"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "none",
+  "items": []
+ },
+ "probe_changed_line_coverage": {
+  "status": "no probes",
+  "probes": {}
+ },
+ "verdict": "could_not_verify",
+ "reason": "not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 3 test(s) fail on main and pass on the PR; 78 test(s) ran on main, 79 on the PR; 1 new test(s) pass, 75 unchanged",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "3 test(s) fail on main and pass on the PR; 78 test(s) ran on main, 79 on the PR; 1 new test(s) pass, 75 unchanged",
+ "changed_lines_total": 3,
+ "changed_lines_covered": 3,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "3 of 3 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "verdict_before_ai_probe_gate": "verified",
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "src/urllib3/util/retry.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "changelog/5270.bugfix.rst",
+   "test/test_retry.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 146.7,
+  "tests": 27.0
+ },
+ "cost": {
+  "ai_calls": 3,
+  "failed_ai_calls": 0,
+  "input_tokens": 11969,
+  "output_tokens": 15726,
+  "thinking_tokens": 14035,
+  "cost_usd": 0.017744,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.017744,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 146.7,
+   "tests": 27.0
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.00978,
+  "total_cost_usd": 0.027524,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-11-30/748f814/urllib3-5270"
+ }
+}
