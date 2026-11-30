@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-11-30 on 748f814
 
-7 report(s) in this folder: 0 need attention, 7 could not be verified, 0 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+8 report(s) in this folder: 0 need attention, 8 could not be verified, 0 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -11,6 +11,7 @@
 - **COULD NOT VERIFY**: prettytable/prettytable#565: Use the table's start and end in paginate(). Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; cross-run settled differs claim(s) C2 as proven (1 new or changed test(s) fail on the base and pass on the PR: tests.test_prettytable::test_paginate_uses_table_start_and_end); 1 test(s) fail on main and pass on the PR; 285 test(s) ran on main, 285 on the PR; 0 new test(s) pass, 284 unchanged; probe model-probe1 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count
 - **COULD NOT VERIFY**: pytest-dev/pytest#15454: junitxml: use forward slashes in the testcase file attribute. Tests produced no results on both sides (collection failed; see pytest logs); probe: 1 observation(s) ignored as noise (they change between runs of the same side); probe: 5 probe(s) could not run on either side
 - **COULD NOT VERIFY**: pytest-dev/pytest#15502: Mark multi-line expressions with carets in tracebacks. Tests produced no results on both sides (collection failed; see pytest logs); rejected: claim pattern(s) C4 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C6 match none of this probe's observation names, so the probe is not counted
+- **COULD NOT VERIFY**: Textualize/rich#3614: BUG-3430 fix legacy window bug. Install failed (1); see setup-main.log
 
 ## All reports
 
@@ -23,3 +24,4 @@
 | COULD NOT VERIFY | prettytable/prettytable#565: Use the table's start and end in paginate() | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; cross-run settled differs claim(s) C2 as proven (1 new or changed test(s) fail on the base and pass on the PR: tests.test_prettytable::test_paginate_uses_table_start_and_end); 1 test(s) fail on main and pass on the PR; 285 test(s) ran on main, 285 on the PR; 0 new test(s) pass, 284 unchanged; probe model-probe1 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count | [PDF](prettytable-565/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15454: junitxml: use forward slashes in the testcase file attribute | Tests produced no results on both sides (collection failed; see pytest logs); probe: 1 observation(s) ignored as noise (they change between runs of the same side); probe: 5 probe(s) could not run on either side | [PDF](pytest-15454/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15502: Mark multi-line expressions with carets in tracebacks | Tests produced no results on both sides (collection failed; see pytest logs); rejected: claim pattern(s) C4 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C6 match none of this probe's observation names, so the probe is not counted | [PDF](pytest-15502/REPORT.pdf) |
+| COULD NOT VERIFY | Textualize/rich#3614: BUG-3430 fix legacy window bug | Install failed (1); see setup-main.log | [PDF](rich-3614/REPORT.pdf) |
