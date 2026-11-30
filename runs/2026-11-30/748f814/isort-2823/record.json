@@ -1,0 +1,952 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-PyCQA-isort-2823-37136c8e2caf-2026-11-30",
+ "date_ist": "2026-11-30 11:33 IST",
+ "run_date": "2026-11-30",
+ "who": "ops/daily_run.py",
+ "repo": "PyCQA/isort",
+ "library": "isort",
+ "pr": {
+  "repo": "PyCQA/isort",
+  "number": 2823,
+  "url": "https://github.com/PyCQA/isort/pull/2823",
+  "title": "Require one character for ? in known-module patterns",
+  "base_sha": "5b4633e874f42e1c35e96eedab4147b9f996d7d7",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "37136c8e2caf4da18bc0b2c5929fb7f0a67536b7",
+  "merge_commit": "9cc3c41217583f4907f2dc445b5895db1a4de1e1",
+  "tested_main_sha": "5b4633e874f42e1c35e96eedab4147b9f996d7d7",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "Gambit-Checkmate",
+ "base_ref": "main",
+ "updated_at_utc": "2026-11-30T00:16:44Z",
+ "updated_at_ist": "2026-11-30 05:46 IST",
+ "ci_state": "passing",
+ "ci_detail": "1 check runs completed without failure",
+ "tested_at_ist": "2026-11-30 11:33 IST",
+ "files": {
+  "all": [
+   "CHANGELOG.md",
+   "docs/configuration/custom_sections_and_ordering.md",
+   "isort/settings.py",
+   "tests/unit/test_place.py"
+  ],
+  "package_py": [
+   "isort/settings.py"
+  ],
+  "compiled": [],
+  "other": [
+   "CHANGELOG.md",
+   "docs/configuration/custom_sections_and_ordering.md",
+   "tests/unit/test_place.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/unit/test_place.py, tests/unit/test_settings.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 66,
+   "failed": 0,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.2,
+   "pytest_summary": "66 passed, 1 skipped in 0.68s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 91,
+   "failed": 0,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.2,
+   "pytest_summary": "91 passed, 1 skipped in 0.74s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 66,
+   "failed": 0,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.1,
+   "pytest_summary": "66 passed, 1 skipped in 0.69s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 91,
+   "failed": 0,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.2,
+   "pytest_summary": "91 passed, 1 skipped in 0.74s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 66,
+   "failed": 0,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.1,
+   "pytest_summary": "66 passed, 1 skipped in 0.67s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 91,
+   "failed": 0,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.2,
+   "pytest_summary": "91 passed, 1 skipped in 0.73s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "isort-2823/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 1,
+  "changed_lines_covered": 1,
+  "files": [
+   {
+    "file": "isort/settings.py",
+    "changed_lines_total": 1,
+    "changed_lines_covered": 1
+   }
+  ],
+  "seconds": 2.1,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "37136c8e2caf4da18bc0b2c5929fb7f0a67536b7",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 12.2 GB (of 15.6 GB).",
+   "Setup check: free disk 87.7 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] lookup failed.",
+   "Query: isort python setup install instructions https://github.com/PyCQA/isort site:github.com/PyCQA/isort",
+   "Query: isort python documentation install https://github.com/PyCQA/isort site:github.com/PyCQA/isort",
+   "Query: isort python install requirements https://pypi.org/project/isort/ https://github.com/PyCQA/isort site:pypi.org",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: mypy-extensions is noted, installed with the project.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.11.0, >=3.10.0"
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "Dockerfile",
+   "README.md",
+   "tox.ini",
+   "example_isort_sorting_plugin/pyproject.toml",
+   ".github/workflows/release.yml",
+   ".github/workflows/continuous-integration.yml",
+   ".github/workflows/build.yml",
+   "example_isort_formatting_plugin/pyproject.toml",
+   "example_shared_isort_profile/pyproject.toml"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "mypy-extensions>=1.1.0",
+     "name": "mypy-extensions",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.11.0, >=3.10.0"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 1 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.11.0, >=3.10.0",
+   "install_deps": "Nothing extra to install; the project's own install covers it. 1 more come with the project install."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 0
+  }
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "5b4633e874f42e1c35e96eedab4147b9f996d7d7",
+  "pr_sha": "9cc3c41217583f4907f2dc445b5895db1a4de1e1",
+  "merge_commit": "9cc3c41217583f4907f2dc445b5895db1a4de1e1",
+  "merge_parents": [
+   "5b4633e874f42e1c35e96eedab4147b9f996d7d7",
+   "37136c8e2caf4da18bc0b2c5929fb7f0a67536b7"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ 5b4633e874f4 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit 9cc3c4121758 (refs/pull/2823/merge) of head 37136c8e2caf"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "`?` in known-module patterns will match exactly one character instead of zero-or-one.",
+    "source_quote": "Translate `?` to exactly one character",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C2",
+    "text": "Other pattern behavior and section precedence are retained when translating `?` to exactly one character.",
+    "source_quote": "retaining the other pattern behavior and section precedence",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ],
+   "kept_first_answer": "the retry linked no claim either"
+  },
+  "model_claims_filled": [
+   {
+    "id": "probe-c1-c2",
+    "claims": [
+     "C1",
+     "C2"
+    ]
+   }
+  ],
+  "diff_targets": [],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe-c1-c2.py",
+    "source": "model",
+    "sha256": "46c7ed60d3919eca9f82976cf9e8f69c249893e8130d9bd3776f9c9595f4317c",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-11-30T06:05:43.527783+00:00",
+    "inputs_sha256": "a103eac4ae370ce4f67cb6a22c8d366aed4c5b4653545f9cc7db28869a973df2",
+    "inputs": {
+     "title_chars": 52,
+     "body_chars": 2186,
+     "base_files": {
+      "isort/settings.py": "b54d6e6aaaba2dba4760394e53661e0b711bb78ee55f0ddeed0904dfacc8ca23"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-11-30T06:05:43.728090+00:00",
+ "test_targets": {
+  "main": [
+   "tests/unit/test_place.py",
+   "tests/unit/test_settings.py"
+  ],
+  "pr": [
+   "tests/unit/test_place.py",
+   "tests/unit/test_settings.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "isort",
+   "expected": "5b4633e874f42e1c35e96eedab4147b9f996d7d7",
+   "installed": "5b4633e874f42e1c35e96eedab4147b9f996d7d7",
+   "ok": true
+  },
+  "pr": {
+   "dist": "isort",
+   "expected": "9cc3c41217583f4907f2dc445b5895db1a4de1e1",
+   "installed": "9cc3c41217583f4907f2dc445b5895db1a4de1e1",
+   "ok": true
+  }
+ },
+ "base_head_sha": "5b4633e874f42e1c35e96eedab4147b9f996d7d7",
+ "comparison": {
+  "same": 67,
+  "same_skipped_both": 1,
+  "regressions": [],
+  "fixed": [
+   "tests.unit.test_place::test_known_question_mark_import_grouping",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_*?-acme_-False]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_??-acme_-False]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_??-acme_a-False]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_v?-acme_v-False]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_v?-acme_v.child-False]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_*?-acme_-False]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_??-acme_-False]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_??-acme_a-False]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_v?-acme_v-False]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_v?-acme_v.child-False]"
+  ],
+  "new_tests_passing": 14,
+  "new_tests_passing_ids": [
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_*?-acme_a-True]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_*?-acme_abc-True]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_??-acme_ab-True]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_v?-acme_v1-True]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_v?-acme_v1.child-True]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_v?-acme_v12-False]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_v?-acme_v\\u03c0-True]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_*?-acme_a-True]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_*?-acme_abc-True]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_??-acme_ab-True]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_v?-acme_v1-True]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_v?-acme_v1.child-True]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_v?-acme_v12-False]",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_v?-acme_v\\u03c0-True]"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 77,
+   "pr": 91
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.unit.test_place::test_known_question_mark_import_grouping": "AssertionError: assert 'import acme_...ort acme_v1\\n' == 'import acme_...ort acme_v1\\n'",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_*?-acme_-False]": "AssertionError: assert 'CUSTOM' == 'THIRDPARTY'",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_??-acme_-False]": "AssertionError: assert 'CUSTOM' == 'THIRDPARTY'",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_??-acme_a-False]": "AssertionError: assert 'CUSTOM' == 'THIRDPARTY'",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_v?-acme_v-False]": "AssertionError: assert 'CUSTOM' == 'THIRDPARTY'",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_v?-acme_v.child-False]": "AssertionError: assert 'CUSTOM' == 'THIRDPARTY'",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_*?-acme_-False]": "AssertionError: assert 'FIRSTPARTY' == 'THIRDPARTY'",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_??-acme_-False]": "AssertionError: assert 'FIRSTPARTY' == 'THIRDPARTY'",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_??-acme_a-False]": "AssertionError: assert 'FIRSTPARTY' == 'THIRDPARTY'",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_v?-acme_v-False]": "AssertionError: assert 'FIRSTPARTY' == 'THIRDPARTY'",
+   "tests.unit.test_place::test_known_question_mark_requires_one_character[FIRSTPARTY-acme_v?-acme_v.child-False]": "AssertionError: assert 'FIRSTPARTY' == 'THIRDPARTY'"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "uninformative",
+  "items": [
+   {
+    "id": "model-probe-c1-c2-rewrite",
+    "source": "model",
+    "path": "model-probes/model-probe-c1-c2-rewrite.py",
+    "sha256": "e04fada3170b436c7ae3fc21a63bfe98db964105fe23f61f639ed09fa5b998d6",
+    "target": "PyCQA/isort#2823",
+    "about": "Probe to test claims C1 and C2 regarding the translation of '?' in known-module patterns.",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": "`?` in known-module patterns will match exactly one character instead of zero-or-one.",
+      "covers": [
+       "c1.*"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C2",
+      "source": "PR description",
+      "text": "Other pattern behavior and section precedence are retained when translating `?` to exactly one character.",
+      "covers": [
+       "c2.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe-c1-c2-rewrite-main-1.jsonl",
+      "probe-model-probe-c1-c2-rewrite-main-2.jsonl",
+      "probe-model-probe-c1-c2-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe-c1-c2-rewrite-pr-1.jsonl",
+      "probe-model-probe-c1-c2-rewrite-pr-2.jsonl",
+      "probe-model-probe-c1-c2-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "config_error": "ValueError"
+      },
+      {
+       "config_error": "ValueError"
+      },
+      {
+       "config_error": "ValueError"
+      }
+     ],
+     "pr": [
+      {
+       "config_error": "ValueError"
+      },
+      {
+       "config_error": "ValueError"
+      },
+      {
+       "config_error": "ValueError"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "config_error",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "ValueError",
+      "pr": "ValueError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c1-c2-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"config_error\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c1-c2-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"config_error\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "e04fada3170b436c7ae3fc21a63bfe98db964105fe23f61f639ed09fa5b998d6",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-11-30T06:06:04.954791+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "46c7ed60d3919eca9f82976cf9e8f69c249893e8130d9bd3776f9c9595f4317c",
+     "verified": true,
+     "pr_started_at": "2026-11-30T06:06:04.954814+00:00"
+    },
+    "rewrite_of": "model-probe-c1-c2",
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 1,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "isort/settings.py",
+       "changed_lines_total": 1,
+       "changed_lines_covered": 0
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate",
+     "exit": 0,
+     "data": "probe-cov-model-probe-c1-c2-rewrite.json"
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)"
+   }
+  ],
+  "summary": {
+   "labels": [],
+   "flagged": [],
+   "proven_claims": [],
+   "reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  },
+  "rewrite": {
+   "before": [
+    {
+     "id": "model-probe-c1-c2",
+     "source": "model",
+     "path": "model-probes/model-probe-c1-c2.py",
+     "sha256": "46c7ed60d3919eca9f82976cf9e8f69c249893e8130d9bd3776f9c9595f4317c",
+     "target": "PyCQA/isort#2823",
+     "about": "Probe to test claims C1 and C2 regarding the translation of '?' in known-module patterns.",
+     "claims": [
+      {
+       "id": "C1",
+       "source": "PR description",
+       "text": "`?` in known-module patterns will match exactly one character instead of zero-or-one.",
+       "covers": [
+        "c1.*"
+       ],
+       "expect": "differs"
+      },
+      {
+       "id": "C2",
+       "source": "PR description",
+       "text": "Other pattern behavior and section precedence are retained when translating `?` to exactly one character.",
+       "covers": [
+        "c2.*"
+       ],
+       "expect": "same"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.2,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-probe-c1-c2-main-1.jsonl",
+       "probe-model-probe-c1-c2-main-2.jsonl",
+       "probe-model-probe-c1-c2-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-probe-c1-c2-pr-1.jsonl",
+       "probe-model-probe-c1-c2-pr-2.jsonl",
+       "probe-model-probe-c1-c2-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "ambiguous output",
+         "reason": "the JSON object's keys are not observation ids",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "ambiguous output",
+         "reason": "the JSON object's keys are not observation ids",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "ambiguous output",
+         "reason": "the JSON object's keys are not observation ids",
+         "exit_code": 0
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "ambiguous output",
+         "reason": "the JSON object's keys are not observation ids",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "ambiguous output",
+         "reason": "the JSON object's keys are not observation ids",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "ambiguous output",
+         "reason": "the JSON object's keys are not observation ids",
+         "exit_code": 0
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "ambiguous output",
+        "reason": "the JSON object's keys are not observation ids",
+        "exit_code": 0
+       },
+       "pr": {
+        "crash": "ambiguous output",
+        "reason": "the JSON object's keys are not observation ids",
+        "exit_code": 0
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-probe-c1-c2-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-probe-c1-c2-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "46c7ed60d3919eca9f82976cf9e8f69c249893e8130d9bd3776f9c9595f4317c",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-11-30T06:05:43.527783+00:00",
+      "inputs_sha256": "a103eac4ae370ce4f67cb6a22c8d366aed4c5b4653545f9cc7db28869a973df2",
+      "inputs": {
+       "title_chars": 52,
+       "body_chars": 2186,
+       "base_files": {
+        "isort/settings.py": "b54d6e6aaaba2dba4760394e53661e0b711bb78ee55f0ddeed0904dfacc8ca23"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-11-30T06:05:43.728090+00:00"
+     }
+    }
+   ],
+   "probes": [
+    {
+     "probe": "model-probe-c1-c2",
+     "error": "{\"crash\": \"ambiguous output\", \"reason\": \"the JSON object's keys are not observation ids\", \"exit_code\": 0}",
+     "parse_error": "ambiguous output: the JSON object's keys are not observation ids",
+     "rejected_probe": "model-probes/model-probe-c1-c2.rejected.py",
+     "rejected_stdout": [
+      "model-probe-c1-c2.rejected-main-1.stdout",
+      "model-probe-c1-c2.rejected-main-2.stdout",
+      "model-probe-c1-c2.rejected-main-3.stdout",
+      "model-probe-c1-c2.rejected-pr-1.stdout",
+      "model-probe-c1-c2.rejected-pr-2.stdout",
+      "model-probe-c1-c2.rejected-pr-3.stdout"
+     ],
+     "result": "rewritten once for unparsed output"
+    }
+   ]
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-probe-c1-c2-rewrite": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 1,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "model-probe-c1-c2-rewrite"
+  ]
+ },
+ "verdict": "could_not_verify",
+ "reason": "not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; cross-run settled differs claim(s) C1 as proven (11 new or changed test(s) fail on the base and pass on the PR: tests.unit.test_place::test_known_question_mark_import_grouping, tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_*?-acme_-False], tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_??-acme_-False] (+8 more)); 11 test(s) fail on main and pass on the PR; 77 test(s) ran on main, 91 on the PR; 14 new test(s) pass, 67 unchanged (1 of them skipped on both sides); probe model-probe-c1-c2-rewrite is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "cross-run settled differs claim(s) C1 as proven (11 new or changed test(s) fail on the base and pass on the PR: tests.unit.test_place::test_known_question_mark_import_grouping, tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_*?-acme_-False], tests.unit.test_place::test_known_question_mark_requires_one_character[CUSTOM-acme_??-acme_-False] (+8 more)); 11 test(s) fail on main and pass on the PR; 77 test(s) ran on main, 91 on the PR; 14 new test(s) pass, 67 unchanged (1 of them skipped on both sides); probe model-probe-c1-c2-rewrite is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count",
+ "changed_lines_total": 1,
+ "changed_lines_covered": 1,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "1 of 1 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "verdict_before_ai_probe_gate": "verified",
+ "probe_rewrite_cap": {
+  "with_rewrite": "could_not_verify",
+  "without_rewrite": "could_not_verify",
+  "final": "could_not_verify"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "isort/settings.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "CHANGELOG.md",
+   "docs/configuration/custom_sections_and_ordering.md",
+   "tests/unit/test_place.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 135.9,
+  "tests": 7.0
+ },
+ "cost": {
+  "ai_calls": 4,
+  "failed_ai_calls": 0,
+  "input_tokens": 21820,
+  "output_tokens": 25928,
+  "thinking_tokens": 23938,
+  "cost_usd": 0.029881,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.029881,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 135.9,
+   "tests": 7.0
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.00906,
+  "total_cost_usd": 0.038941,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-11-30/748f814/isort-2823"
+ }
+}
