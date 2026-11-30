@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-11-30 on 748f814
 
-12 report(s) in this folder: 1 need attention, 9 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+13 report(s) in this folder: 1 need attention, 9 could not be verified, 3 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -31,3 +31,4 @@
 | COULD NOT VERIFY | urllib3/urllib3#5270: Reject a string passed where Retry expects a collection | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 3 test(s) fail on main and pass on the PR; 78 test(s) ran on main, 79 on the PR; 1 new test(s) pass, 75 unchanged | [PDF](urllib3-5270/REPORT.pdf) |
 | VERIFIED | andialbrecht/sqlparse#903: Fix grouping of comment-separated identifiers | 140 test(s) fail on main and pass on the PR; 349 test(s) ran on main, 394 on the PR; 45 new test(s) pass, 211 unchanged (2 of them skipped on both sides); probe: 4 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.is_identifier (C1); c1.parsed_token_type (C1); c2.is_identifier (C2); c2.parsed_token_type (C2); probe: claim(s) C1, C2 proven | [PDF](sqlparse-903/REPORT.pdf) |
 | VERIFIED | andialbrecht/sqlparse#905: Fix grouping of WITHIN GROUP aggregates | 20 test(s) fail on main and pass on the PR; 126 test(s) ran on main, 143 on the PR; 17 new test(s) pass, 106 unchanged; probe: 3 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.within_group_grouped_before_alias (C1); c2.listagg_within_group_alias_not_split (C2); c3.handles_over_comments_nested_param (C3); probe: claim(s) C4 proven | [PDF](sqlparse-905/REPORT.pdf) |
+| VERIFIED | urllib3/urllib3#5405: Preserve rootless paths in URLs without an authority | 3 test(s) fail on main and pass on the PR; 598 test(s) ran on main, 598 on the PR; 0 new test(s) pass, 601 unchanged (6 of them skipped on both sides); probe: 2 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c3.http_host_has_double_slash (C3); c3.https_host_has_double_slash (C3); probe: claim(s) C1, C2, C3, C4 proven | [PDF](urllib3-5405/REPORT.pdf) |
