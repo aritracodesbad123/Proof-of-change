@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-11-30 on 748f814
 
-9 report(s) in this folder: 0 need attention, 8 could not be verified, 1 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+10 report(s) in this folder: 0 need attention, 8 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -26,3 +26,4 @@
 | COULD NOT VERIFY | pytest-dev/pytest#15502: Mark multi-line expressions with carets in tracebacks | Tests produced no results on both sides (collection failed; see pytest logs); rejected: claim pattern(s) C4 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C6 match none of this probe's observation names, so the probe is not counted | [PDF](pytest-15502/REPORT.pdf) |
 | COULD NOT VERIFY | Textualize/rich#3614: BUG-3430 fix legacy window bug | Install failed (1); see setup-main.log | [PDF](rich-3614/REPORT.pdf) |
 | VERIFIED | andialbrecht/sqlparse#903: Fix grouping of comment-separated identifiers | 140 test(s) fail on main and pass on the PR; 349 test(s) ran on main, 394 on the PR; 45 new test(s) pass, 211 unchanged (2 of them skipped on both sides); probe: 4 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.is_identifier (C1); c1.parsed_token_type (C1); c2.is_identifier (C2); c2.parsed_token_type (C2); probe: claim(s) C1, C2 proven | [PDF](sqlparse-903/REPORT.pdf) |
+| VERIFIED | andialbrecht/sqlparse#905: Fix grouping of WITHIN GROUP aggregates | 20 test(s) fail on main and pass on the PR; 126 test(s) ran on main, 143 on the PR; 17 new test(s) pass, 106 unchanged; probe: 3 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.within_group_grouped_before_alias (C1); c2.listagg_within_group_alias_not_split (C2); c3.handles_over_comments_nested_param (C3); probe: claim(s) C4 proven | [PDF](sqlparse-905/REPORT.pdf) |
