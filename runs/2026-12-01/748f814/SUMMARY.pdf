@@ -1,94 +1,93 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document http://www.reportlab.com
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Length 4627 >>
-stream
-BT
-/F1 11 Tf
-14 TL
-50 800 Td
-(SUMMARY) Tj T*
-() Tj T*
-(# Proof-of-Change go/no-go: 2026-12-01 on 748f814) Tj T*
-() Tj T*
-(4 report\(s\) in this folder: 1 need attention, 2 could not be verified, 1 verified. Built from e) Tj T*
-(very record.json stored in this folder, so a later one-PR run cannot narrow it.) Tj T*
-() Tj T*
-(## Needs a decision first) Tj T*
-() Tj T*
-(- **NEEDS ATTENTION**: encode/httpx#3854: Normalize dot segments in URL paths per RFC 3986, inc) Tj T*
-(luding percent-encoded forms. Probe: 2 observation\(s\) need attention: c6.path_as_is differs alt) Tj T*
-(hough the claim says it does not \(C6\); c7.path_value differs although the claim says it does no) Tj T*
-(t \(C7\); probe: 2 observation\(s\) shown as advisory only \(the probe input may not reach the chang) Tj T*
-(ed code; the tests already prove the change\): c1.percent_encoded_mixed \(C1\); c14.pytest_exitcod) Tj T*
-(e \(C14\); probe: claim\(s\) C1, C10, C12, C13, C15, C17 proven; tests: 10 test\(s\) fail on main and) Tj T*
-( pass on the PR; 663 test\(s\) ran on main, 666 on the PR; 3 new test\(s\) pass, 653 unchanged) Tj T*
-(- **COULD NOT VERIFY**: PyCQA/isort#2814: fix: group imports by configured known-package prefix) Tj T*
-( in separate_packages. Could not verify: probe line coverage after the setup rerun does not sho) Tj T*
-(w a changed line ran) Tj T*
-(- **COULD NOT VERIFY**: Delgan/loguru#1561: Fix incorrect caller location in async logger.catch) Tj T*
-(\(\) usages. Could not verify: pytest did not run tests/exceptions/source/modern/decorate_async_g) Tj T*
-(enerator.py on the base, so that changed test file is not a pass \(2 test\(s\) fail on main and pa) Tj T*
-(ss on the PR; 95 test\(s\) ran on main, 95 on the PR; 0 new test\(s\) pass, 93 unchanged; probe: 1 ) Tj T*
-(unchanged sub-check\(s\) of an input where the claim's change was seen, shown as advisory only: c) Tj T*
-(3.function \(C3\); probe: claim\(s\) C3 proven\); Limitation: pytest could not collect tests/excepti) Tj T*
-(ons/source/modern/decorate_async_generator.py. That changed test file is not a pass, and this r) Tj T*
-(esult does not cover it.) Tj T*
-() Tj T*
-(## All reports) Tj T*
-() Tj T*
-(| Verdict | Subject | Why | Report |) Tj T*
-(|---|---|---|---|) Tj T*
-(| NEEDS ATTENTION | encode/httpx#3854: Normalize dot segments in URL paths per RFC 3986, includ) Tj T*
-(ing percent-encoded forms | Probe: 2 observation\(s\) need attention: c6.path_as_is differs altho) Tj T*
-(ugh the claim says it does not \(C6\); c7.path_value differs although the claim says it does not ) Tj T*
-(\(C7\); probe: 2 observation\(s\) shown as advisory only \(the probe input may not reach the changed) Tj T*
-( code; the tests already prove the change\): c1.percent_encoded_mixed \(C1\); c14.pytest_exitcode ) Tj T*
-(\(C14\); probe: claim\(s\) C1, C10, C12, C13, C15, C17 proven; tests: 10 test\(s\) fail on main and p) Tj T*
-(ass on the PR; 663 test\(s\) ran on main, 666 on the PR; 3 new test\(s\) pass, 653 unchanged | [PDF) Tj T*
-(]\(httpx-3854/REPORT.pdf\) |) Tj T*
-(| COULD NOT VERIFY | PyCQA/isort#2814: fix: group imports by configured known-package prefix in) Tj T*
-( separate_packages | Could not verify: probe line coverage after the setup rerun does not show ) Tj T*
-(a changed line ran | [PDF]\(isort-2814/REPORT.pdf\) |) Tj T*
-(| COULD NOT VERIFY | Delgan/loguru#1561: Fix incorrect caller location in async logger.catch\(\) ) Tj T*
-(usages | Could not verify: pytest did not run tests/exceptions/source/modern/decorate_async_gen) Tj T*
-(erator.py on the base, so that changed test file is not a pass \(2 test\(s\) fail on main and pass) Tj T*
-( on the PR; 95 test\(s\) ran on main, 95 on the PR; 0 new test\(s\) pass, 93 unchanged; probe: 1 un) Tj T*
-(changed sub-check\(s\) of an input where the claim's change was seen, shown as advisory only: c3.) Tj T*
-(function \(C3\); probe: claim\(s\) C3 proven\); Limitation: pytest could not collect tests/exception) Tj T*
-(s/source/modern/decorate_async_generator.py. That changed test file is not a pass, and this res) Tj T*
-(ult does not cover it. | [PDF]\(loguru-1561/REPORT.pdf\) |) Tj T*
-(| VERIFIED | mahmoud/boltons#858: Handle sized Stats inputs without truth testing | 8 test\(s\) f) Tj T*
-(ail on main and pass on the PR; 18 test\(s\) ran on main, 63 on the PR; 45 new test\(s\) pass, 10 u) Tj T*
-(nchanged; probe: 1 observation\(s\) shown as advisory only \(the probe input may not reach the cha) Tj T*
-(nged code; the tests already prove the change\): c1.mean.value \(C1\); probe: claim\(s\) C1 proven |) Tj T*
-( [PDF]\(boltons-858/REPORT.pdf\) |) Tj T*
-() Tj T*
-(Written 2026-12-01 12:11 IST) Tj T*
-ET
-endstream
+<<
+/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+>>
+endobj
+7 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20261201121221+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261201121221+05'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+  /Subject (\(unspecified\)) /Title (SUMMARY) /Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Count 2 /Kids [ 4 0 R 5 0 R ] /Type /Pages
+>>
+endobj
+9 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1727
+>>
+stream
+Gau`R>>O9='Ro4H*/TG&Lnmbn4&8NNBd<nMP*sj6];jZ)8Ni9U);>2'ilCMme#!:pRI,N*D5/ShcfI7G3W:"3i5[Ru+9hPu6iGF6`s"[/VeJ*+^Ocjni9,YIhq@6\Vs2jiDQesGE1p\U7!sMtS]Von9[T(4:03p*?#@[IGdc)n]"%0`:qQVql-n>TgCa5<_*8.iq(d9pN1]:)h-T4=jcZr3.(9Tlo4s`k9Mi,a\.tN((4HKeP/S,E?I-+ro00Yn[r"..eSp%OR!:RT3mC+/lQU0>]KO/_X_->"brX+WG$?)&c@m1ejQHkO#&;:+6p(dTki9L<dL_441fK?G-Q$.)M^3t7/!s/CVh.?rL3d:uhhDXF9,'dGVa0e>C_;"gd"%&$r[nd8WOP4JcX!,mj?Oh2M@.:d>.6j170We7[)\+2_&n1VHRg)\f"7UAG4t%E+^?7P&i0o0^a(*1&JJ&ZFk>ij7i&5HmOYs:[<=,]5/+b@35:)%hnQ\p5MfWe+8:=u!=rmmW`8tBk]L+S5$W/kP(`d$+iLBP)Q1XuWGDHDGQg*);[GHbG^)6I\Dd+lm1\7f,Xoe[=K_sSastYk8.^nU>Bf+\@d=&e81O%aVI`?Uk>^h9d'g?[0p,rm.lSW0+tBf2M43uZSg+%[":8Kc82A("'uiqD+o%uoBTJ0K+m>/VmR^;a8inUUSZQ#ZBM80@kiJ$nA3eLXGg@WO1SfLU_h6[S3JQ2IKn>Q5N(H<,@!l&4!]-H8d!2+MW"bLh#E!lGRC7-3b@o/Gd1LukfQ3_+F.gQ&HUK(qZ%EWANT7[tBA2:24u/tDRQ\o\Zj[4O3WnOJIgu?qou#7>Q@<qu33q!g]"[<orb'MVmNTL\4]G@3U`ilsUleQid,Ejl:\Dq9*Wn^6`U4CEC9R'tO;SQZHaP0TeFG)%75fp=>N7Qp^G&YG2pU@DbLJUXhtZ^6@efKaS*lg$g#2I)>ut5N\p/AiE@O*E+Vq`3JYdZF9:3r-TNT4m6BB;3):HIG8aqANbKB""i^qs5P3,0joGl2d@)i\UJScb+X?WU]_D5X'Q9sLn+H[_U)Dar"\ee>lh$&?[:R\.?`YMN02A#e'^j3\64)LBFl[V'p8PHF9_@`$lctTnY5$T!+n:&2H7cB&`,a_BE"4L`u)Brfs:aL^+@k);"%]6!>d\;gBiA.d\^+Wh</sR/=iAuAqBWg14]&X$<;a&+n&6V0GpRSIAnNDnHL1'&TLRke[k_)KADETj'Wkqcj?1n=mYkcI.6HVb7e_Cm/mqe:rCK%Fpb0%Ffj`=_NoK9'5V<W>=q$ppiZ%=D6I[$aTKYbm1f#*^Z\t#"7a;7b_*cUaC8hm.7P7XXMB1M1/PS5F*[pecNoD,,IY?8r3+[CP1.qLT)1+(pM'r9(Q[C!cjik:eu`m<u1SX:$-d3GS@P*HEqFQ5!!j1UMdnU=!bS0c9^8BS%uhFH&)]m\H0'7?W#A6AdX\18o`WVQ;OFGA,8aTnEGHLC,MkasELHM6+U`p)hbE5Ms0JesRZ1]'>S#"GRlCu:r=d+t:VD'?89:[]ac?Jfkn.G<X5hPe,aA:la;D)J@QQ>Gl*T??-I9"(#.VJ;LP?ao3bIue?!cBb>KI<]aY1\C&sN:??1c>nDC,&QVHQdS9CrAQ#CPYuCq]3\,kFRp9:%SA>IlIoET3cm/Jetcg?FT)BJ?#uQYg2D]3rgF@(C;$J5Q^dOCImr67;)n=eLJt*L~>endstream
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 911
+>>
+stream
+Gat=i>>O!-'Z],..?;?ag8W>^oS3(DPu^7=)Cs5/YYN86:)f840"06WM%@@bUgsW9#S\^cluW&ro<[J/6]YHcUC?'R#kl1?f7S#Cm]gmCiAlk7`_FA,=n_^=F*t%G+8![-2OneT/K<d:f&6Z8_Q8XVPd.kF;KKZQ"Kk$]!t84(CR?tB0W<6tWFmeb0V3k1O>/A<M7Bjb"d:'69M]%-lrbhcmZ#u?cCUTUK(';(+/(-&Zfb6),?l71&LC+%0g:/RP&hU@h=V]MI,9\mN34Za\Y*D^McFY&PG#cJ:R!W+IF*,6ar**2K1;Z"F<WXh6N`7u>YDK$$IeAR,2ZR#0#O[H=``ZM>'1EgbUVku0,E.fMX>JVEPi-E@@_>E/Ta9(o/&(()TahTaHU_QNOKM&$4guhRB$V\9ZF#a*Fg?01O-n2<^^"^'M+io=f\Y.@D^557<'1VSdqr0NlWKQW)2ZVJQSZ'Q*Nj_gfSM#^Fi8/^Ltej/p!;%gn<uee+(DdBkXX."UVlScUXdZVrn(t?,-,?g@!n>G^;8.)kU"?)+u`Qa7`c8L0AWI&,JZg9(eArc2WsJ9Br^`L9+h$9d4<*7cbsGolIC60`=MGeua6)>.=MOZsA1=mPo_a[(?9G5")NCCK0V_NQUQ@G!oMrVf^[eS?Zok/;5WIMCP2+4sFH2b5+`-J>HcqD_!NB6Vpt3>(j%oA]TP4And8/fBtG"]0!1]Cc*EKiH/`mDa5Qb"Ks$/F^IZ"'[n?AG/`\XEU"!A_J`"X+hEjFbn^SWMaMR-`AM>?+lYU9^n==d!/d6cF8Q_%dU-)2o_msMn+Rkss5<DF6W_fjDRNsf[-MP'/q*J;*BnT?]XN!kp\Nk?%Q5)/$l]W3)>9uf`fMh!n[]amlSul0C.Oh,Qf4]ud.dhl!!O_~>endstream
 endobj
 xref
-0 6
+0 11
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000004920 00000 n 
+0000000073 00000 n 
+0000000114 00000 n 
+0000000221 00000 n 
+0000000333 00000 n 
+0000000536 00000 n 
+0000000740 00000 n 
+0000000808 00000 n 
+0000001085 00000 n 
+0000001150 00000 n 
+0000002968 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<<
+/ID 
+[<ab9075f0b3016391cb4fc49c85f2711e><ab9075f0b3016391cb4fc49c85f2711e>]
+% ReportLab generated PDF document -- digest (http://www.reportlab.com)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 11
+>>
 startxref
-4990
+3970
 %%EOF
