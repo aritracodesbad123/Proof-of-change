@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-01 on 748f814
 
-8 report(s) in this folder: 1 need attention, 5 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+9 report(s) in this folder: 1 need attention, 5 could not be verified, 3 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -23,3 +23,4 @@
 | COULD NOT VERIFY | pytest-dev/pytest#15516: Fix Pytester.popen() ignoring an explicit env | Tests produced no results on both sides (collection failed; see pytest logs) | [PDF](pytest-15516/REPORT.pdf) |
 | VERIFIED | mahmoud/boltons#858: Handle sized Stats inputs without truth testing | 8 test(s) fail on main and pass on the PR; 18 test(s) ran on main, 63 on the PR; 45 new test(s) pass, 10 unchanged; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.mean.value (C1); probe: claim(s) C1 proven | [PDF](boltons-858/REPORT.pdf) |
 | VERIFIED | Delgan/loguru#1562: Fix thread-unsafe AsyncSink scheduling when enqueue=True | 33 test(s) ran on main, 37 on the PR; 4 new test(s) pass, 33 unchanged; probe: claim(s) C1, C5, C6, C7 proven | [PDF](loguru-1562/REPORT.pdf) |
+| VERIFIED | Textualize/rich#4014: Fix `@auto` to be safe with `tuple`-valued attributes | 1 test(s) fail on main and pass on the PR; 48 test(s) ran on main, 48 on the PR; 0 new test(s) pass, 47 unchanged; probe: 2 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.exception (C1); c1.exception_type (C1); probe: claim(s) C1 proven | [PDF](rich-4014/REPORT.pdf) |
