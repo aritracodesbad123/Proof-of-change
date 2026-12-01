@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-01 on 748f814
 
-6 report(s) in this folder: 1 need attention, 3 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+7 report(s) in this folder: 1 need attention, 4 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -8,6 +8,7 @@
 - **COULD NOT VERIFY**: PyCQA/isort#2814: fix: group imports by configured known-package prefix in separate_packages. Could not verify: probe line coverage after the setup rerun does not show a changed line ran
 - **COULD NOT VERIFY**: Delgan/loguru#1561: Fix incorrect caller location in async logger.catch() usages. Could not verify: pytest did not run tests/exceptions/source/modern/decorate_async_generator.py on the base, so that changed test file is not a pass (2 test(s) fail on main and pass on the PR; 95 test(s) ran on main, 95 on the PR; 0 new test(s) pass, 93 unchanged; probe: 1 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c3.function (C3); probe: claim(s) C3 proven); Limitation: pytest could not collect tests/exceptions/source/modern/decorate_async_generator.py. That changed test file is not a pass, and this result does not cover it.
 - **COULD NOT VERIFY**: pytest-dev/pytest#15474: pytester: honor explicit env in popen(). Tests produced no results on both sides (collection failed; see pytest logs)
+- **COULD NOT VERIFY**: pytest-dev/pytest#15501: pytester: feed bytes stdin from a temporary file. Tests produced no results on both sides (collection failed; see pytest logs)
 
 ## All reports
 
@@ -17,5 +18,6 @@
 | COULD NOT VERIFY | PyCQA/isort#2814: fix: group imports by configured known-package prefix in separate_packages | Could not verify: probe line coverage after the setup rerun does not show a changed line ran | [PDF](isort-2814/REPORT.pdf) |
 | COULD NOT VERIFY | Delgan/loguru#1561: Fix incorrect caller location in async logger.catch() usages | Could not verify: pytest did not run tests/exceptions/source/modern/decorate_async_generator.py on the base, so that changed test file is not a pass (2 test(s) fail on main and pass on the PR; 95 test(s) ran on main, 95 on the PR; 0 new test(s) pass, 93 unchanged; probe: 1 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c3.function (C3); probe: claim(s) C3 proven); Limitation: pytest could not collect tests/exceptions/source/modern/decorate_async_generator.py. That changed test file is not a pass, and this result does not cover it. | [PDF](loguru-1561/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15474: pytester: honor explicit env in popen() | Tests produced no results on both sides (collection failed; see pytest logs) | [PDF](pytest-15474/REPORT.pdf) |
+| COULD NOT VERIFY | pytest-dev/pytest#15501: pytester: feed bytes stdin from a temporary file | Tests produced no results on both sides (collection failed; see pytest logs) | [PDF](pytest-15501/REPORT.pdf) |
 | VERIFIED | mahmoud/boltons#858: Handle sized Stats inputs without truth testing | 8 test(s) fail on main and pass on the PR; 18 test(s) ran on main, 63 on the PR; 45 new test(s) pass, 10 unchanged; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.mean.value (C1); probe: claim(s) C1 proven | [PDF](boltons-858/REPORT.pdf) |
 | VERIFIED | Delgan/loguru#1562: Fix thread-unsafe AsyncSink scheduling when enqueue=True | 33 test(s) ran on main, 37 on the PR; 4 new test(s) pass, 33 unchanged; probe: claim(s) C1, C5, C6, C7 proven | [PDF](loguru-1562/REPORT.pdf) |
