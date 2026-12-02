@@ -1,0 +1,1181 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-urllib3-urllib3-5301-10b4ce3a85df-2026-12-02",
+ "date_ist": "2026-12-02 11:41 IST",
+ "run_date": "2026-12-02",
+ "who": "ops/daily_run.py",
+ "repo": "urllib3/urllib3",
+ "library": "urllib3",
+ "pr": {
+  "repo": "urllib3/urllib3",
+  "number": 5301,
+  "url": "https://github.com/urllib3/urllib3/pull/5301",
+  "title": "Handle typed buffers correctly in HTTPResponse.readinto",
+  "base_sha": "7f472743b8d563366296a4355e5066c36f64c3b8",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "10b4ce3a85df71149f6c2e1fddf18c740bdcfd6b",
+  "merge_commit": "6116894db5d384d85fd710e59671416f5339c160",
+  "tested_main_sha": "7f472743b8d563366296a4355e5066c36f64c3b8",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "mikamikasuki",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-02T01:29:29Z",
+ "updated_at_ist": "2026-12-02 06:59 IST",
+ "ci_state": "passing",
+ "ci_detail": "37 check runs completed without failure",
+ "tested_at_ist": "2026-12-02 11:41 IST",
+ "files": {
+  "all": [
+   "changelog/5301.bugfix.rst",
+   "src/urllib3/response.py",
+   "test/test_response.py"
+  ],
+  "package_py": [
+   "src/urllib3/response.py"
+  ],
+  "compiled": [],
+  "other": [
+   "changelog/5301.bugfix.rst",
+   "test/test_response.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: test/test_response.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 214,
+   "failed": 0,
+   "error": 0,
+   "skipped": 50,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.6,
+   "pytest_summary": "214 passed, 50 skipped in 3.17s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 234,
+   "failed": 0,
+   "error": 0,
+   "skipped": 50,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.6,
+   "pytest_summary": "234 passed, 50 skipped in 3.23s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 214,
+   "failed": 0,
+   "error": 0,
+   "skipped": 50,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.5,
+   "pytest_summary": "214 passed, 50 skipped in 3.13s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 234,
+   "failed": 0,
+   "error": 0,
+   "skipped": 50,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.7,
+   "pytest_summary": "234 passed, 50 skipped in 3.28s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 214,
+   "failed": 0,
+   "error": 0,
+   "skipped": 50,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.6,
+   "pytest_summary": "214 passed, 50 skipped in 3.21s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 234,
+   "failed": 0,
+   "error": 0,
+   "skipped": 50,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.7,
+   "pytest_summary": "234 passed, 50 skipped in 3.30s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "urllib3-5301/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 6,
+  "changed_lines_covered": 6,
+  "files": [
+   {
+    "file": "src/urllib3/response.py",
+    "changed_lines_total": 6,
+    "changed_lines_covered": 6
+   }
+  ],
+  "seconds": 6.8,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "10b4ce3a85df71149f6c2e1fddf18c740bdcfd6b",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 11.5 GB (of 15.6 GB).",
+   "Setup check: free disk 87.1 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: urllib3 python setup install instructions https://github.com/urllib3/urllib3 site:github.com/urllib3/urllib3",
+   "Query: urllib3 python documentation install https://github.com/urllib3/urllib3 site:github.com/urllib3/urllib3",
+   "Query: urllib3 python install requirements https://pypi.org/project/urllib3/ https://github.com/urllib3/urllib3 site:pypi.org",
+   "Source: Client Challenge \u2014 https://pypi.org/project/urllib3/",
+   "Source: urllib3/docs/user-guide.rst at main \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/blob/main/docs/user-guide.rst",
+   "Source: urllib3 installation requires setuptools >= 36.2.5 \u00b7 Issue #1753 \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/issues/1753",
+   "Source: urllib3/docs/advanced-usage.rst at main \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/blob/master/docs/advanced-usage.rst",
+   "Source: GitHub - urllib3/urllib3: urllib3 is a user-friendly HTTP client library for Python \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3",
+   "Source: No module named 'urllib3.packages.six' \u00b7 Issue #1518 \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/issues/1518",
+   "Source: urllib3/CHANGES.rst at main \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/blob/main/CHANGES.rst",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: install trustme>=1.2.1 (listed in the test extra) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.10",
+   "Setup plan: refused setuptools: its PyPI page does not link to this GitHub repository",
+   "Installed trustme 1.2.1 from pyproject (listed in the test extra) on main and pr."
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.md",
+   "noxfile.py",
+   "setup.cfg",
+   ".github/workflows/lint.yml",
+   ".github/workflows/changelog.yml",
+   ".github/workflows/scorecards.yml",
+   ".github/workflows/codeql.yml",
+   ".github/workflows/ci.yml",
+   ".github/workflows/publish.yml",
+   ".github/workflows/downstream.yml",
+   "docs/contributing.rst",
+   "docs/Makefile",
+   "changelog/README.rst"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "trustme>=1.2.1",
+     "name": "trustme",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "trustme>=1.2.1"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.10"
+   },
+   "system": [],
+   "refused": [
+    {
+     "name": "setuptools",
+     "reason": "its PyPI page does not link to this GitHub repository"
+    }
+   ],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 1 setup item(s) in the project's files and the web lookup. Refused: setuptools (its PyPI page does not link to this GitHub repository).",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.10",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: trustme>=1.2.1."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 1
+  },
+  "installs": [
+   {
+    "package": "trustme",
+    "requirement": "trustme>=1.2.1",
+    "version": "1.2.1",
+    "versions": {
+     "main": "1.2.1",
+     "pr": "1.2.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "7f472743b8d563366296a4355e5066c36f64c3b8",
+  "pr_sha": "6116894db5d384d85fd710e59671416f5339c160",
+  "merge_commit": "6116894db5d384d85fd710e59671416f5339c160",
+  "merge_parents": [
+   "7f472743b8d563366296a4355e5066c36f64c3b8",
+   "10b4ce3a85df71149f6c2e1fddf18c740bdcfd6b"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ 7f472743b8d5 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit 6116894db5d3 (refs/pull/5301/merge) of head 10b4ce3a85df"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "readinto() treats typed memoryview lengths as byte counts and consumes response data before rejecting invalid buffers.",
+    "source_quote": "readinto() treats typed memoryview lengths as byte counts and consumes response data before rejecting invalid buffers.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C2",
+    "text": "Validate a writable contiguous byte view before reading, then fill it using its byte size.",
+    "source_quote": "Validate a writable contiguous byte view before reading, then fill it using its byte size.",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [],
+  "diff_targets": [],
+  "frozen": [
+   {
+    "path": "model-probes/model-p1.py",
+    "source": "model",
+    "sha256": "69c302cc13b598302a01698a0ff170022efc47a775a6b23218225fb4ae6afdbf",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-02T06:13:24.097135+00:00",
+    "inputs_sha256": "4e199d91645355977b824506a843f4ad0c2db1975ed9007c7b95d15d01e25205",
+    "inputs": {
+     "title_chars": 55,
+     "body_chars": 335,
+     "base_files": {
+      "src/urllib3/response.py": "393374bb4b74f9517ad29441f4e03150a7d33ee49f4bbec935ff66db43dcd369"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [
+  "pytest-socket>=0.7.0",
+  "pytest-timeout>=2.3.1",
+  "pytest-memray>=1.11.0 ; python_full_version < '3.16' and implementation_name == 'cpython' and sys_platform != 'win32'",
+  "pytest-xdist>=3.8.0",
+  "pytest-pyodide>=0.58.4"
+ ],
+ "pr_side_started_at": "2026-12-02T06:13:24.274537+00:00",
+ "test_targets": {
+  "main": [
+   "test/test_response.py"
+  ],
+  "pr": [
+   "test/test_response.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "urllib3",
+   "expected": "7f472743b8d563366296a4355e5066c36f64c3b8",
+   "installed": "7f472743b8d563366296a4355e5066c36f64c3b8",
+   "ok": true
+  },
+  "pr": {
+   "dist": "urllib3",
+   "expected": "6116894db5d384d85fd710e59671416f5339c160",
+   "installed": "6116894db5d384d85fd710e59671416f5339c160",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-socket>=0.7.0",
+   "pytest-timeout>=2.3.1",
+   "pytest-memray>=1.11.0 ; python_full_version < '3.16' and implementation_name == 'cpython' and sys_platform != 'win32'",
+   "pytest-xdist>=3.8.0",
+   "pytest-pyodide>=0.58.4"
+  ],
+  "installed": true
+ },
+ "pytest_plugins_off": [
+  "asyncio"
+ ],
+ "plugin_retry": {
+  "detection_fired": true,
+  "kind": "startup",
+  "plugins": [
+   "asyncio"
+  ],
+  "plugin_list_read": true,
+  "plugin_list_why": "",
+  "flags": "-p no:asyncio",
+  "outcome": "worked",
+  "main_error": "",
+  "pr_error": ""
+ },
+ "collection_plugin_note": "Setup: pytest plugin asyncio was turned off. Pytest stopped at startup the same way on both sides, and the traceback pointed into that third-party plugin (AttributeError: module 'pytest' has no attribute 'pyodide_options_stack'). The tests were run again with the plugin turned off. This does not change how the verdict is chosen. Detection fired. Pytest stopped at startup the same way on both sides. Plugin chosen: asyncio. The installed pytest plugin list was read. Retry flags: -p no:asyncio. Outcome: worked.",
+ "base_head_sha": "7f472743b8d563366296a4355e5066c36f64c3b8",
+ "comparison": {
+  "same": 264,
+  "same_skipped_both": 50,
+  "regressions": [],
+  "fixed": [
+   "test.test_response.TestResponse::test_readinto_rejects_invalid_buffer_before_reading[False]",
+   "test.test_response.TestResponse::test_readinto_rejects_invalid_buffer_before_reading[True]",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[False-H]",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[False-I]",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[False-d]",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[True-H]",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[True-I]",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[True-d]",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[False-\\x00\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\x08\\t\\n\\x0b\\x0c\\r\\x0e\\x0f\\x10\\x11\\x12\\x13\\x14\\x15\\x16\\x17\\x18\\x19\\x1a\\x1b\\x1c\\x1d\\x1e\\x1f-I]",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[False-\\x00\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\x08\\t\\n\\x0b\\x0c\\r\\x0e\\x0f\\x10\\x11\\x12\\x13\\x14\\x15\\x16\\x17\\x18\\x19\\x1a\\x1b\\x1c\\x1d\\x1e\\x1f-d]",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[False-short-I]",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[False-short-d]",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[True-\\x00\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\x08\\t\\n\\x0b\\x0c\\r\\x0e\\x0f\\x10\\x11\\x12\\x13\\x14\\x15\\x16\\x17\\x18\\x19\\x1a\\x1b\\x1c\\x1d\\x1e\\x1f-I]",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[True-\\x00\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\x08\\t\\n\\x0b\\x0c\\r\\x0e\\x0f\\x10\\x11\\x12\\x13\\x14\\x15\\x16\\x17\\x18\\x19\\x1a\\x1b\\x1c\\x1d\\x1e\\x1f-d]",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[True-short-I]",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[True-short-d]"
+  ],
+  "new_tests_passing": 4,
+  "new_tests_passing_ids": [
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[False-\\x00\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\x08\\t\\n\\x0b\\x0c\\r\\x0e\\x0f\\x10\\x11\\x12\\x13\\x14\\x15\\x16\\x17\\x18\\x19\\x1a\\x1b\\x1c\\x1d\\x1e\\x1f-B]",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[False-short-B]",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[True-\\x00\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\x08\\t\\n\\x0b\\x0c\\r\\x0e\\x0f\\x10\\x11\\x12\\x13\\x14\\x15\\x16\\x17\\x18\\x19\\x1a\\x1b\\x1c\\x1d\\x1e\\x1f-B]",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[True-short-B]"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 230,
+   "pr": 234
+  },
+  "messages": {},
+  "base_messages": {
+   "test.test_response.TestResponse::test_readinto_rejects_invalid_buffer_before_reading[False]": "Failed: DID NOT RAISE TypeError",
+   "test.test_response.TestResponse::test_readinto_rejects_invalid_buffer_before_reading[True]": "AssertionError: assert b'o world' == b'hello world'",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[False-H]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[False-I]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[False-d]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[True-H]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[True-I]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_offset_typed_memoryview[True-d]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[False-\\x00\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\x08\\t\\n\\x0b\\x0c\\r\\x0e\\x0f\\x10\\x11\\x12\\x13\\x14\\x15\\x16\\x17\\x18\\x19\\x1a\\x1b\\x1c\\x1d\\x1e\\x1f-I]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[False-\\x00\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\x08\\t\\n\\x0b\\x0c\\r\\x0e\\x0f\\x10\\x11\\x12\\x13\\x14\\x15\\x16\\x17\\x18\\x19\\x1a\\x1b\\x1c\\x1d\\x1e\\x1f-d]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[False-short-I]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[False-short-d]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[True-\\x00\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\x08\\t\\n\\x0b\\x0c\\r\\x0e\\x0f\\x10\\x11\\x12\\x13\\x14\\x15\\x16\\x17\\x18\\x19\\x1a\\x1b\\x1c\\x1d\\x1e\\x1f-I]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[True-\\x00\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\x08\\t\\n\\x0b\\x0c\\r\\x0e\\x0f\\x10\\x11\\x12\\x13\\x14\\x15\\x16\\x17\\x18\\x19\\x1a\\x1b\\x1c\\x1d\\x1e\\x1f-d]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[True-short-I]": "ValueError: memoryview assignment: lvalue and rvalue have different structures",
+   "test.test_response.TestResponse::test_readinto_with_typed_memoryview[True-short-d]": "ValueError: memoryview assignment: lvalue and rvalue have different structures"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-p1",
+    "source": "model",
+    "path": "model-probes/model-p1.py",
+    "sha256": "69c302cc13b598302a01698a0ff170022efc47a775a6b23218225fb4ae6afdbf",
+    "target": "urllib3/urllib3#5301",
+    "about": "Test readinto with various buffers to validate the fix for C2",
+    "claims": [
+     {
+      "id": "C2",
+      "source": "PR description",
+      "text": "Validate a writable contiguous byte view before reading, then fill it using its byte size.",
+      "covers": [
+       "c2.valid_bytearray.*",
+       "c2.valid_memview_bytes.*",
+       "c2.invalid_memview_formatI.*",
+       "c2.readonly_memview_bytes.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-p1-main-1.jsonl",
+      "probe-model-p1-main-2.jsonl",
+      "probe-model-p1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-p1-pr-1.jsonl",
+      "probe-model-p1-pr-2.jsonl",
+      "probe-model-p1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c2.valid_bytearray.read_calls": 1,
+       "c2.valid_bytearray.bytes_read": 5,
+       "c2.valid_bytearray.return_value": 5,
+       "c2.valid_memview_bytes.read_calls": 1,
+       "c2.valid_memview_bytes.bytes_read": 5,
+       "c2.valid_memview_bytes.return_value": 5,
+       "c2.invalid_memview_formatI.read_calls": 1,
+       "c2.invalid_memview_formatI.bytes_read": 5,
+       "c2.invalid_memview_formatI.return_value": "ValueError",
+       "c2.readonly_memview_bytes.read_calls": 2,
+       "c2.readonly_memview_bytes.bytes_read": 10,
+       "c2.readonly_memview_bytes.return_value": "AttributeError"
+      },
+      {
+       "c2.valid_bytearray.read_calls": 1,
+       "c2.valid_bytearray.bytes_read": 5,
+       "c2.valid_bytearray.return_value": 5,
+       "c2.valid_memview_bytes.read_calls": 1,
+       "c2.valid_memview_bytes.bytes_read": 5,
+       "c2.valid_memview_bytes.return_value": 5,
+       "c2.invalid_memview_formatI.read_calls": 1,
+       "c2.invalid_memview_formatI.bytes_read": 5,
+       "c2.invalid_memview_formatI.return_value": "ValueError",
+       "c2.readonly_memview_bytes.read_calls": 2,
+       "c2.readonly_memview_bytes.bytes_read": 10,
+       "c2.readonly_memview_bytes.return_value": "AttributeError"
+      },
+      {
+       "c2.valid_bytearray.read_calls": 1,
+       "c2.valid_bytearray.bytes_read": 5,
+       "c2.valid_bytearray.return_value": 5,
+       "c2.valid_memview_bytes.read_calls": 1,
+       "c2.valid_memview_bytes.bytes_read": 5,
+       "c2.valid_memview_bytes.return_value": 5,
+       "c2.invalid_memview_formatI.read_calls": 1,
+       "c2.invalid_memview_formatI.bytes_read": 5,
+       "c2.invalid_memview_formatI.return_value": "ValueError",
+       "c2.readonly_memview_bytes.read_calls": 2,
+       "c2.readonly_memview_bytes.bytes_read": 10,
+       "c2.readonly_memview_bytes.return_value": "AttributeError"
+      }
+     ],
+     "pr": [
+      {
+       "c2.valid_bytearray.read_calls": 1,
+       "c2.valid_bytearray.bytes_read": 5,
+       "c2.valid_bytearray.return_value": 5,
+       "c2.valid_memview_bytes.read_calls": 1,
+       "c2.valid_memview_bytes.bytes_read": 5,
+       "c2.valid_memview_bytes.return_value": 5,
+       "c2.invalid_memview_formatI.read_calls": 2,
+       "c2.invalid_memview_formatI.bytes_read": 10,
+       "c2.invalid_memview_formatI.return_value": "AttributeError",
+       "c2.readonly_memview_bytes.read_calls": 0,
+       "c2.readonly_memview_bytes.bytes_read": 0,
+       "c2.readonly_memview_bytes.return_value": "TypeError"
+      },
+      {
+       "c2.valid_bytearray.read_calls": 1,
+       "c2.valid_bytearray.bytes_read": 5,
+       "c2.valid_bytearray.return_value": 5,
+       "c2.valid_memview_bytes.read_calls": 1,
+       "c2.valid_memview_bytes.bytes_read": 5,
+       "c2.valid_memview_bytes.return_value": 5,
+       "c2.invalid_memview_formatI.read_calls": 2,
+       "c2.invalid_memview_formatI.bytes_read": 10,
+       "c2.invalid_memview_formatI.return_value": "AttributeError",
+       "c2.readonly_memview_bytes.read_calls": 0,
+       "c2.readonly_memview_bytes.bytes_read": 0,
+       "c2.readonly_memview_bytes.return_value": "TypeError"
+      },
+      {
+       "c2.valid_bytearray.read_calls": 1,
+       "c2.valid_bytearray.bytes_read": 5,
+       "c2.valid_bytearray.return_value": 5,
+       "c2.valid_memview_bytes.read_calls": 1,
+       "c2.valid_memview_bytes.bytes_read": 5,
+       "c2.valid_memview_bytes.return_value": 5,
+       "c2.invalid_memview_formatI.read_calls": 2,
+       "c2.invalid_memview_formatI.bytes_read": 10,
+       "c2.invalid_memview_formatI.return_value": "AttributeError",
+       "c2.readonly_memview_bytes.read_calls": 0,
+       "c2.readonly_memview_bytes.bytes_read": 0,
+       "c2.readonly_memview_bytes.return_value": "TypeError"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c2.invalid_memview_formatI.bytes_read",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C2",
+      "main": 5,
+      "pr": 10,
+      "diffs": [
+       {
+        "field": "",
+        "main": 5,
+        "pr": 10
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2.invalid_memview_formatI.bytes_read\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2.invalid_memview_formatI.bytes_read\""
+       }
+      }
+     },
+     {
+      "name": "c2.invalid_memview_formatI.read_calls",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C2",
+      "main": 1,
+      "pr": 2,
+      "diffs": [
+       {
+        "field": "",
+        "main": 1,
+        "pr": 2
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c2.invalid_memview_formatI.read_calls\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c2.invalid_memview_formatI.read_calls\""
+       }
+      }
+     },
+     {
+      "name": "c2.invalid_memview_formatI.return_value",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C2",
+      "main": "ValueError",
+      "pr": "AttributeError",
+      "diffs": [
+       {
+        "field": "",
+        "main": "ValueError",
+        "pr": "AttributeError"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c2.invalid_memview_formatI.return_value\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c2.invalid_memview_formatI.return_value\""
+       }
+      }
+     },
+     {
+      "name": "c2.readonly_memview_bytes.bytes_read",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C2",
+      "main": 10,
+      "pr": 0,
+      "diffs": [
+       {
+        "field": "",
+        "main": 10,
+        "pr": 0
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c2.readonly_memview_bytes.bytes_read\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c2.readonly_memview_bytes.bytes_read\""
+       }
+      }
+     },
+     {
+      "name": "c2.readonly_memview_bytes.read_calls",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C2",
+      "main": 2,
+      "pr": 0,
+      "diffs": [
+       {
+        "field": "",
+        "main": 2,
+        "pr": 0
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c2.readonly_memview_bytes.read_calls\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c2.readonly_memview_bytes.read_calls\""
+       }
+      }
+     },
+     {
+      "name": "c2.readonly_memview_bytes.return_value",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C2",
+      "main": "AttributeError",
+      "pr": "TypeError",
+      "diffs": [
+       {
+        "field": "",
+        "main": "AttributeError",
+        "pr": "TypeError"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c2.readonly_memview_bytes.return_value\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c2.readonly_memview_bytes.return_value\""
+       }
+      }
+     },
+     {
+      "name": "c2.valid_bytearray.bytes_read",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C2",
+      "main": 5,
+      "pr": 5,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c2.valid_bytearray.bytes_read\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c2.valid_bytearray.bytes_read\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c2.valid_bytearray.read_calls",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C2",
+      "main": 1,
+      "pr": 1,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c2.valid_bytearray.read_calls\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c2.valid_bytearray.read_calls\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c2.valid_bytearray.return_value",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C2",
+      "main": 5,
+      "pr": 5,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c2.valid_bytearray.return_value\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c2.valid_bytearray.return_value\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c2.valid_memview_bytes.bytes_read",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C2",
+      "main": 5,
+      "pr": 5,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c2.valid_memview_bytes.bytes_read\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c2.valid_memview_bytes.bytes_read\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c2.valid_memview_bytes.read_calls",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C2",
+      "main": 1,
+      "pr": 1,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c2.valid_memview_bytes.read_calls\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c2.valid_memview_bytes.read_calls\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c2.valid_memview_bytes.return_value",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C2",
+      "main": 5,
+      "pr": 5,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"c2.valid_memview_bytes.return_value\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"c2.valid_memview_bytes.return_value\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "69c302cc13b598302a01698a0ff170022efc47a775a6b23218225fb4ae6afdbf",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-02T06:13:24.097135+00:00",
+     "inputs_sha256": "4e199d91645355977b824506a843f4ad0c2db1975ed9007c7b95d15d01e25205",
+     "inputs": {
+      "title_chars": 55,
+      "body_chars": 335,
+      "base_files": {
+       "src/urllib3/response.py": "393374bb4b74f9517ad29441f4e03150a7d33ee49f4bbec935ff66db43dcd369"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-02T06:13:24.274537+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "src/urllib3/response.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 2 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-p1.json"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human"
+   ],
+   "flagged": [
+    {
+     "probe": "model-p1",
+     "name": "c2.valid_bytearray.bytes_read",
+     "label": "needs_human",
+     "claim": "C2"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c2.valid_bytearray.read_calls",
+     "label": "needs_human",
+     "claim": "C2"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c2.valid_bytearray.return_value",
+     "label": "needs_human",
+     "claim": "C2"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c2.valid_memview_bytes.bytes_read",
+     "label": "needs_human",
+     "claim": "C2"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c2.valid_memview_bytes.read_calls",
+     "label": "needs_human",
+     "claim": "C2"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c2.valid_memview_bytes.return_value",
+     "label": "needs_human",
+     "claim": "C2"
+    }
+   ],
+   "proven_claims": [
+    "C2"
+   ],
+   "reason": "probe: 6 observation(s) need attention: c2.valid_bytearray.bytes_read does not differ although the claim says it does (C2); c2.valid_bytearray.read_calls does not differ although the claim says it does (C2); c2.valid_bytearray.return_value does not differ although the claim says it does (C2); c2.valid_memview_bytes.bytes_read does not differ although the claim says it does (C2); probe: claim(s) C2 proven",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-p1": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 2,
+    "adequacy": "adequate"
+   }
+  },
+  "not_adequate": []
+ },
+ "verdict": "verified",
+ "reason": "16 test(s) fail on main and pass on the PR; 230 test(s) ran on main, 234 on the PR; 4 new test(s) pass, 264 unchanged (50 of them skipped on both sides); probe: 6 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c2.valid_bytearray.bytes_read (C2); c2.valid_bytearray.read_calls (C2); c2.valid_bytearray.return_value (C2); c2.valid_memview_bytes.bytes_read (C2) (+2 more); probe: claim(s) C2 proven",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "16 test(s) fail on main and pass on the PR; 230 test(s) ran on main, 234 on the PR; 4 new test(s) pass, 264 unchanged (50 of them skipped on both sides); probe: 6 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c2.valid_bytearray.bytes_read (C2); c2.valid_bytearray.read_calls (C2); c2.valid_bytearray.return_value (C2); c2.valid_memview_bytes.bytes_read (C2) (+2 more); probe: claim(s) C2 proven",
+ "changed_lines_total": 6,
+ "changed_lines_covered": 6,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "6 of 6 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "src/urllib3/response.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "changelog/5301.bugfix.rst",
+   "test/test_response.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 147.5,
+  "tests": 27.7
+ },
+ "cost": {
+  "ai_calls": 2,
+  "failed_ai_calls": 0,
+  "input_tokens": 13664,
+  "output_tokens": 10974,
+  "thinking_tokens": 9954,
+  "cost_usd": 0.013976,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.013976,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 147.5,
+   "tests": 27.7
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.009833,
+  "total_cost_usd": 0.023809,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-02/748f814/urllib3-5301"
+ }
+}
