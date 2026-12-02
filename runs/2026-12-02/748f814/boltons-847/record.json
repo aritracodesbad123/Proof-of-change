@@ -1,0 +1,3410 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-mahmoud-boltons-847-88b730a5b428-2026-12-02",
+ "date_ist": "2026-12-02 11:22 IST",
+ "run_date": "2026-12-02",
+ "who": "ops/daily_run.py",
+ "repo": "mahmoud/boltons",
+ "library": "boltons",
+ "pr": {
+  "repo": "mahmoud/boltons",
+  "number": 847,
+  "url": "https://github.com/mahmoud/boltons/pull/847",
+  "title": "formatutils: reject empty nested field in get_format_args",
+  "base_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "88b730a5b428e8bd340ea79f7d98539599d0e7b3",
+  "merge_commit": "aba0de5e47c1a0b5eedcf5ccad4368defb21f62a",
+  "tested_main_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "tony1233200",
+ "base_ref": "master",
+ "updated_at_utc": "2026-11-27T16:39:57Z",
+ "updated_at_ist": "2026-11-27 22:09 IST",
+ "ci_state": "not checked (chosen PR)",
+ "ci_detail": "chosen by name; selection filters not applied",
+ "tested_at_ist": "2026-12-02 11:22 IST",
+ "files": {
+  "all": [
+   "boltons/formatutils.py",
+   "tests/test_formatutils.py"
+  ],
+  "package_py": [
+   "boltons/formatutils.py"
+  ],
+  "compiled": [],
+  "other": [
+   "tests/test_formatutils.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_formatutils.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 5,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 0.9,
+   "pytest_summary": "5 passed in 0.47s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 6,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 0.9,
+   "pytest_summary": "6 passed in 0.46s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 5,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 0.9,
+   "pytest_summary": "5 passed in 0.46s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 6,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 0.9,
+   "pytest_summary": "6 passed in 0.46s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 5,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 0.9,
+   "pytest_summary": "5 passed in 0.47s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 6,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 0.9,
+   "pytest_summary": "6 passed in 0.47s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "boltons-847/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 2,
+  "changed_lines_covered": 2,
+  "files": [
+   {
+    "file": "boltons/formatutils.py",
+    "changed_lines_total": 2,
+    "changed_lines_covered": 2
+   }
+  ],
+  "seconds": 1.7,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "88b730a5b428e8bd340ea79f7d98539599d0e7b3",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "state": "open",
+ "mergeable": true,
+ "mergeable_state": "unstable",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 6.7 GB (of 15.6 GB).",
+   "Setup check: free disk 87.1 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: boltons python setup install instructions https://github.com/mahmoud/boltons site:github.com/mahmoud/boltons",
+   "Query: boltons python documentation install https://github.com/mahmoud/boltons site:github.com/mahmoud/boltons",
+   "Query: boltons python install requirements https://pypi.org/project/boltons/ https://github.com/mahmoud/boltons site:pypi.org",
+   "Source: boltons/README.md at master \u00b7 mahmoud/boltons \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/blob/master/README.md",
+   "Source: GitHub - mahmoud/boltons: \ud83d\udd29 Like builtins, but boltons. 250+ constructs, recipes, and snippets which extend (and rely on nothing but) the Python standard library. Nothing like Michael Bolton. \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons",
+   "Source: GitHub - mahmoud/boltons at 4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/tree/4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.7"
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.md",
+   "tox.ini",
+   "setup.cfg",
+   ".github/workflows/publish.yml",
+   ".github/workflows/tests.yaml",
+   "docs/Makefile"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.7"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 0 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.7",
+   "install_deps": "Nothing extra to install; the project's own install covers it."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 0
+  }
+ },
+ "chosen": {
+  "pr": 847,
+  "head_sha": "88b730a5b428e8bd340ea79f7d98539599d0e7b3",
+  "base_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "install": null,
+  "test_cmd": null
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "pr_sha": "aba0de5e47c1a0b5eedcf5ccad4368defb21f62a",
+  "merge_commit": "aba0de5e47c1a0b5eedcf5ccad4368defb21f62a",
+  "merge_parents": [
+   "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "88b730a5b428e8bd340ea79f7d98539599d0e7b3"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "master @ d31d821d56c8 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit aba0de5e47c1 (refs/pull/847/merge) of head 88b730a5b428"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "get_format_args(\"{}\") raises ValueError: encountered anonymous positional argument.",
+    "source_quote": "`get_format_args(\"{}\")` raises `ValueError: encountered anonymous positional argument`",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C2",
+    "text": "get_format_args(\"{x:{}} \") silently returned an argument with an empty name.",
+    "source_quote": "`get_format_args(\"{x:{}} \")` silently returned an argument with an empty name.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "The PR applies the same anonymous-arg check to replacement fields nested inside a format spec.",
+    "source_quote": "This applies the same anonymous-arg check to replacement fields nested inside a format spec, matching the existing TODO: positional and anon args not allowed here.",
+    "testable": true,
+    "expect": "differs",
+    "quote_match": "loose"
+   },
+   {
+    "id": "C4",
+    "text": "Before fix, get_format_args(\"{x:{}}\") returned ([], [(\"x\", str), (\"\", str)]).",
+    "source_quote": "`get_format_args(\"{x:{}}\")` returned `([], [(\"x\", str), (\"\", str)])`",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C5",
+    "text": "After fix, get_format_args(\"{x:{}}\") raises ValueError like the top-level case.",
+    "source_quote": "after fix it raises `ValueError` like the top-level case.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C7",
+    "text": "get_format_args(\"{x:{width}}\") still parses (does not raise).",
+    "source_quote": "`\"{x:{width}}\"` still parses",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_loose_quote_matches": [
+   {
+    "claim": "C3",
+    "source_quote": "This applies the same anonymous-arg check to replacement fields nested inside a format spec, matching the existing TODO: positional and anon args not allowed here."
+   }
+  ],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ],
+   "kept_first_answer": "the retry linked no claim either"
+  },
+  "model_claims_filled": [
+   {
+    "id": "p1",
+    "claims": [
+     "C1"
+    ]
+   },
+   {
+    "id": "p2",
+    "claims": [
+     "C3"
+    ]
+   },
+   {
+    "id": "p3",
+    "claims": [
+     "C5"
+    ]
+   },
+   {
+    "id": "p4",
+    "claims": [
+     "C7"
+    ]
+   }
+  ],
+  "diff_targets": [
+   "boltons.formatutils.get_format_args"
+  ],
+  "frozen": [
+   {
+    "path": "model-probes/model-p1.py",
+    "source": "model",
+    "sha256": "911de790069a59d784700b8dbfda6b35bae914243e3b43f58ececb3b5b7d3624",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-02T05:53:33.551333+00:00",
+    "inputs_sha256": "203b78d4eb22ebc71d3cc6b8b609687161c11a2107324046630bfddc9c5e4c87",
+    "inputs": {
+     "title_chars": 57,
+     "body_chars": 642,
+     "base_files": {
+      "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-p2.py",
+    "source": "model",
+    "sha256": "05799b5fec40f2630082e9c5cdb14fe174f1c74d4a727610aef6ac04c7405e9f",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-02T05:53:33.551457+00:00",
+    "inputs_sha256": "203b78d4eb22ebc71d3cc6b8b609687161c11a2107324046630bfddc9c5e4c87",
+    "inputs": {
+     "title_chars": 57,
+     "body_chars": 642,
+     "base_files": {
+      "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-p3.py",
+    "source": "model",
+    "sha256": "6ea24ceb260c61bb1018b969f0e1f8d1343e06b76ce465b3dd81770abf1922e9",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-02T05:53:33.551529+00:00",
+    "inputs_sha256": "203b78d4eb22ebc71d3cc6b8b609687161c11a2107324046630bfddc9c5e4c87",
+    "inputs": {
+     "title_chars": 57,
+     "body_chars": 642,
+     "base_files": {
+      "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-p4.py",
+    "source": "model",
+    "sha256": "3db24e6f4042738487aae51162e68ef6ab44f0a7434c53634b959e42a8cdff91",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-02T05:53:33.551602+00:00",
+    "inputs_sha256": "203b78d4eb22ebc71d3cc6b8b609687161c11a2107324046630bfddc9c5e4c87",
+    "inputs": {
+     "title_chars": 57,
+     "body_chars": 642,
+     "base_files": {
+      "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+     }
+    }
+   },
+   {
+    "path": "diff-probes/diff-api.py",
+    "source": "diff",
+    "sha256": "81c9bbf962add3f6eafd452cf04c81fcbf29c78764318cf59200518c1b291bb5",
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "frozen_at": "2026-12-02T05:53:33.553617+00:00",
+    "inputs_sha256": "7e5edce5777c6e43831874beaf0e16c9b1d52c7223517167bdf5c4f85d57a6f4",
+    "inputs": {
+     "title_chars": 0,
+     "body_chars": 0,
+     "base_files": {
+      "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-12-02T05:53:33.730136+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_formatutils.py"
+  ],
+  "pr": [
+   "tests/test_formatutils.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "boltons",
+   "expected": "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "installed": "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "ok": true
+  },
+  "pr": {
+   "dist": "boltons",
+   "expected": "aba0de5e47c1a0b5eedcf5ccad4368defb21f62a",
+   "installed": "aba0de5e47c1a0b5eedcf5ccad4368defb21f62a",
+   "ok": true
+  }
+ },
+ "base_head_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+ "comparison": {
+  "same": 5,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.test_formatutils::test_get_fstr_args_nested_anon"
+  ],
+  "new_tests_passing": 0,
+  "new_tests_passing_ids": [],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 6,
+   "pr": 6
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.test_formatutils::test_get_fstr_args_nested_anon": "Failed: DID NOT RAISE ValueError"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-p1-rewrite",
+    "source": "model",
+    "path": "model-probes/model-p1-rewrite.py",
+    "sha256": "640c9b5c1a9a7ce95321c190d9b895f3626d679a5f1177508cd4048b32a655fa",
+    "target": "mahmoud/boltons#847",
+    "about": "C1 - {} raises",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": "get_format_args(\"{}\") raises ValueError: encountered anonymous positional argument.",
+      "covers": [
+       "c1.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": false
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-p1-rewrite-main-1.jsonl",
+      "probe-model-p1-rewrite-main-2.jsonl",
+      "probe-model-p1-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-p1-rewrite-pr-1.jsonl",
+      "probe-model-p1-rewrite-pr-2.jsonl",
+      "probe-model-p1-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      }
+     ],
+     "pr": [
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "probe.error",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "crash": "non-json output",
+       "exit_code": 1
+      },
+      "pr": {
+       "crash": "non-json output",
+       "exit_code": 1
+      },
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"probe.error\""
+       },
+       "pr": {
+        "file": "probe-model-p1-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"probe.error\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "640c9b5c1a9a7ce95321c190d9b895f3626d679a5f1177508cd4048b32a655fa",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-02T05:53:56.086110+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "911de790069a59d784700b8dbfda6b35bae914243e3b43f58ececb3b5b7d3624",
+     "verified": true,
+     "pr_started_at": "2026-12-02T05:53:56.086134+00:00"
+    },
+    "rewrite_of": "model-p1",
+    "probe_changed_line_coverage": {
+     "status": "not measured",
+     "why": "coverage produced no data (exit 1); see probe-coverage.log",
+     "adequacy": "not_adequate",
+     "note": "the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate"
+    },
+    "status": "crashed",
+    "uninformative_reason": "the probe crashed or printed no parsed output on every main-side run"
+   },
+   {
+    "id": "model-p2",
+    "source": "model",
+    "path": "model-probes/model-p2.py",
+    "sha256": "05799b5fec40f2630082e9c5cdb14fe174f1c74d4a727610aef6ac04c7405e9f",
+    "target": "mahmoud/boltons#847",
+    "about": "C3 - nested checks",
+    "claims": [
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "The PR applies the same anonymous-arg check to replacement fields nested inside a format spec.",
+      "covers": [
+       "c3.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": false
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-p2-main-1.jsonl",
+      "probe-model-p2-main-2.jsonl",
+      "probe-model-p2-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-p2-pr-1.jsonl",
+      "probe-model-p2-pr-2.jsonl",
+      "probe-model-p2-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      }
+     ],
+     "pr": [
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "probe.error",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "crash": "non-json output",
+       "exit_code": 1
+      },
+      "pr": {
+       "crash": "non-json output",
+       "exit_code": 1
+      },
+      "citations": {
+       "main": {
+        "file": "probe-model-p2-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"probe.error\""
+       },
+       "pr": {
+        "file": "probe-model-p2-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"probe.error\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "05799b5fec40f2630082e9c5cdb14fe174f1c74d4a727610aef6ac04c7405e9f",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-02T05:53:33.551457+00:00",
+     "inputs_sha256": "203b78d4eb22ebc71d3cc6b8b609687161c11a2107324046630bfddc9c5e4c87",
+     "inputs": {
+      "title_chars": 57,
+      "body_chars": 642,
+      "base_files": {
+       "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-02T05:53:33.730136+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "not measured",
+     "why": "coverage produced no data (exit 1); see probe-coverage.log",
+     "adequacy": "not_adequate",
+     "note": "the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate"
+    },
+    "status": "crashed",
+    "uninformative_reason": "the probe crashed or printed no parsed output on every main-side run"
+   },
+   {
+    "id": "model-p3-rewrite",
+    "source": "model",
+    "path": "model-probes/model-p3-rewrite.py",
+    "sha256": "b75acfac8800bee84db549f2d7a4ba0358fcda32938c5af750a989fdeb2a07a1",
+    "target": "mahmoud/boltons#847",
+    "about": "C5 - nested empty raises after fix",
+    "claims": [
+     {
+      "id": "C5",
+      "source": "PR description",
+      "text": "After fix, get_format_args(\"{x:{}}\") raises ValueError like the top-level case.",
+      "covers": [
+       "c5.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-p3-rewrite-main-1.jsonl",
+      "probe-model-p3-rewrite-main-2.jsonl",
+      "probe-model-p3-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-p3-rewrite-pr-1.jsonl",
+      "probe-model-p3-rewrite-pr-2.jsonl",
+      "probe-model-p3-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c5.result": null,
+       "c5.exception": "ModuleNotFoundError: No module named 'formatutils'"
+      },
+      {
+       "c5.result": null,
+       "c5.exception": "ModuleNotFoundError: No module named 'formatutils'"
+      },
+      {
+       "c5.result": null,
+       "c5.exception": "ModuleNotFoundError: No module named 'formatutils'"
+      }
+     ],
+     "pr": [
+      {
+       "c5.result": null,
+       "c5.exception": "ModuleNotFoundError: No module named 'formatutils'"
+      },
+      {
+       "c5.result": null,
+       "c5.exception": "ModuleNotFoundError: No module named 'formatutils'"
+      },
+      {
+       "c5.result": null,
+       "c5.exception": "ModuleNotFoundError: No module named 'formatutils'"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c5.exception",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C5",
+      "main": "ModuleNotFoundError: No module named 'formatutils'",
+      "pr": "ModuleNotFoundError: No module named 'formatutils'",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-p3-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c5.exception\""
+       },
+       "pr": {
+        "file": "probe-model-p3-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c5.exception\""
+       }
+      }
+     },
+     {
+      "name": "c5.result",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C5",
+      "main": null,
+      "pr": null,
+      "citations": {
+       "main": {
+        "file": "probe-model-p3-rewrite-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c5.result\""
+       },
+       "pr": {
+        "file": "probe-model-p3-rewrite-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c5.result\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "b75acfac8800bee84db549f2d7a4ba0358fcda32938c5af750a989fdeb2a07a1",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-02T05:54:08.244153+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "6ea24ceb260c61bb1018b969f0e1f8d1343e06b76ce465b3dd81770abf1922e9",
+     "verified": true,
+     "pr_started_at": "2026-12-02T05:54:08.244173+00:00"
+    },
+    "rewrite_of": "model-p3",
+    "probe_changed_line_coverage": {
+     "status": "not measured",
+     "why": "coverage produced no data (exit 0); see probe-coverage.log",
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate"
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)"
+   },
+   {
+    "id": "model-p4-rewrite",
+    "source": "model",
+    "path": "model-probes/model-p4-rewrite.py",
+    "sha256": "2d48ebff82eeff721ea88aa337734341f5d4dbd71794747fa37291c5ffeb1e35",
+    "target": "mahmoud/boltons#847",
+    "about": "C7 - width nested still parses",
+    "claims": [
+     {
+      "id": "C7",
+      "source": "PR description",
+      "text": "get_format_args(\"{x:{width}}\") still parses (does not raise).",
+      "covers": [
+       "c7.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": false
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-p4-rewrite-main-1.jsonl",
+      "probe-model-p4-rewrite-main-2.jsonl",
+      "probe-model-p4-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-p4-rewrite-pr-1.jsonl",
+      "probe-model-p4-rewrite-pr-2.jsonl",
+      "probe-model-p4-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      }
+     ],
+     "pr": [
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "probe.error",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "crash": "non-json output",
+       "exit_code": 1
+      },
+      "pr": {
+       "crash": "non-json output",
+       "exit_code": 1
+      },
+      "citations": {
+       "main": {
+        "file": "probe-model-p4-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"probe.error\""
+       },
+       "pr": {
+        "file": "probe-model-p4-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"probe.error\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "2d48ebff82eeff721ea88aa337734341f5d4dbd71794747fa37291c5ffeb1e35",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-02T05:54:13.219878+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "3db24e6f4042738487aae51162e68ef6ab44f0a7434c53634b959e42a8cdff91",
+     "verified": true,
+     "pr_started_at": "2026-12-02T05:54:13.219901+00:00"
+    },
+    "rewrite_of": "model-p4",
+    "probe_changed_line_coverage": {
+     "status": "not measured",
+     "why": "coverage produced no data (exit 1); see probe-coverage.log",
+     "adequacy": "not_adequate",
+     "note": "the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate"
+    },
+    "status": "crashed",
+    "uninformative_reason": "the probe crashed or printed no parsed output on every main-side run"
+   },
+   {
+    "id": "diff-api",
+    "source": "diff",
+    "path": "diff-probes/diff-api.py",
+    "sha256": "81c9bbf962add3f6eafd452cf04c81fcbf29c78764318cf59200518c1b291bb5",
+    "target": "mahmoud/boltons#847",
+    "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-diff-api-main-1.jsonl",
+      "probe-diff-api-main-2.jsonl",
+      "probe-diff-api-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-diff-api-pr-1.jsonl",
+      "probe-diff-api-pr-2.jsonl",
+      "probe-diff-api-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "boltons.formatutils.get_format_args.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input4": [
+        [],
+        []
+       ],
+       "boltons.formatutils.get_format_args.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input9": [
+        [],
+        []
+       ]
+      },
+      {
+       "boltons.formatutils.get_format_args.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input4": [
+        [],
+        []
+       ],
+       "boltons.formatutils.get_format_args.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input9": [
+        [],
+        []
+       ]
+      },
+      {
+       "boltons.formatutils.get_format_args.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input4": [
+        [],
+        []
+       ],
+       "boltons.formatutils.get_format_args.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input9": [
+        [],
+        []
+       ]
+      }
+     ],
+     "pr": [
+      {
+       "boltons.formatutils.get_format_args.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input4": [
+        [],
+        []
+       ],
+       "boltons.formatutils.get_format_args.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input9": [
+        [],
+        []
+       ]
+      },
+      {
+       "boltons.formatutils.get_format_args.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input4": [
+        [],
+        []
+       ],
+       "boltons.formatutils.get_format_args.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input9": [
+        [],
+        []
+       ]
+      },
+      {
+       "boltons.formatutils.get_format_args.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input4": [
+        [],
+        []
+       ],
+       "boltons.formatutils.get_format_args.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.formatutils.get_format_args.input9": [
+        [],
+        []
+       ]
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "boltons.formatutils.get_format_args.input0",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input0\""
+       }
+      }
+     },
+     {
+      "name": "boltons.formatutils.get_format_args.input1",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input1\""
+       }
+      }
+     },
+     {
+      "name": "boltons.formatutils.get_format_args.input10",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input10\""
+       }
+      }
+     },
+     {
+      "name": "boltons.formatutils.get_format_args.input11",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input11\""
+       }
+      }
+     },
+     {
+      "name": "boltons.formatutils.get_format_args.input2",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input2\""
+       }
+      }
+     },
+     {
+      "name": "boltons.formatutils.get_format_args.input3",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input3\""
+       }
+      }
+     },
+     {
+      "name": "boltons.formatutils.get_format_args.input4",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": [
+       [],
+       []
+      ],
+      "pr": [
+       [],
+       []
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input4\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.formatutils.get_format_args.input5",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input5\""
+       }
+      }
+     },
+     {
+      "name": "boltons.formatutils.get_format_args.input6",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input6\""
+       }
+      }
+     },
+     {
+      "name": "boltons.formatutils.get_format_args.input7",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input7\""
+       }
+      }
+     },
+     {
+      "name": "boltons.formatutils.get_format_args.input8",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input8\""
+       }
+      }
+     },
+     {
+      "name": "boltons.formatutils.get_format_args.input9",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": [
+       [],
+       []
+      ],
+      "pr": [
+       [],
+       []
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"boltons.formatutils.get_format_args.input9\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     }
+    ],
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "freeze": {
+     "sha256": "81c9bbf962add3f6eafd452cf04c81fcbf29c78764318cf59200518c1b291bb5",
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "frozen_at": "2026-12-02T05:53:33.553617+00:00",
+     "inputs_sha256": "7e5edce5777c6e43831874beaf0e16c9b1d52c7223517167bdf5c4f85d57a6f4",
+     "inputs": {
+      "title_chars": 0,
+      "body_chars": 0,
+      "base_files": {
+       "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-02T05:53:33.730136+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "boltons/formatutils.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 0
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate",
+     "exit": 0,
+     "data": "probe-cov-diff-api.json"
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)"
+   }
+  ],
+  "summary": {
+   "labels": [],
+   "flagged": [],
+   "proven_claims": [],
+   "reason": "the probe crashed or printed no parsed output on every main-side run; the probe crashed or printed no parsed output on every main-side run; uninformative: every observation is probe-broken (the same exception or skip value on both sides); the probe crashed or printed no parsed output on every main-side run; uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  },
+  "rewrite": {
+   "before": [
+    {
+     "id": "model-p1",
+     "source": "model",
+     "path": "model-probes/model-p1.py",
+     "sha256": "911de790069a59d784700b8dbfda6b35bae914243e3b43f58ececb3b5b7d3624",
+     "target": "mahmoud/boltons#847",
+     "about": "C1 - {} raises",
+     "claims": [
+      {
+       "id": "C1",
+       "source": "PR description",
+       "text": "get_format_args(\"{}\") raises ValueError: encountered anonymous positional argument.",
+       "covers": [
+        "c1.*"
+       ],
+       "expect": "same"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-p1-main-1.jsonl",
+       "probe-model-p1-main-2.jsonl",
+       "probe-model-p1-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-p1-pr-1.jsonl",
+       "probe-model-p1-pr-2.jsonl",
+       "probe-model-p1-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 1
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 1
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-p1-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-p1-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "911de790069a59d784700b8dbfda6b35bae914243e3b43f58ececb3b5b7d3624",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-02T05:53:33.551333+00:00",
+      "inputs_sha256": "203b78d4eb22ebc71d3cc6b8b609687161c11a2107324046630bfddc9c5e4c87",
+      "inputs": {
+       "title_chars": 57,
+       "body_chars": 642,
+       "base_files": {
+        "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-02T05:53:33.730136+00:00"
+     }
+    },
+    {
+     "id": "model-p2",
+     "source": "model",
+     "path": "model-probes/model-p2.py",
+     "sha256": "05799b5fec40f2630082e9c5cdb14fe174f1c74d4a727610aef6ac04c7405e9f",
+     "target": "mahmoud/boltons#847",
+     "about": "C3 - nested checks",
+     "claims": [
+      {
+       "id": "C3",
+       "source": "PR description",
+       "text": "The PR applies the same anonymous-arg check to replacement fields nested inside a format spec.",
+       "covers": [
+        "c3.*"
+       ],
+       "expect": "differs"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-p2-main-1.jsonl",
+       "probe-model-p2-main-2.jsonl",
+       "probe-model-p2-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-p2-pr-1.jsonl",
+       "probe-model-p2-pr-2.jsonl",
+       "probe-model-p2-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 1
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 1
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-p2-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-p2-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "05799b5fec40f2630082e9c5cdb14fe174f1c74d4a727610aef6ac04c7405e9f",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-02T05:53:33.551457+00:00",
+      "inputs_sha256": "203b78d4eb22ebc71d3cc6b8b609687161c11a2107324046630bfddc9c5e4c87",
+      "inputs": {
+       "title_chars": 57,
+       "body_chars": 642,
+       "base_files": {
+        "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-02T05:53:33.730136+00:00"
+     }
+    },
+    {
+     "id": "model-p3",
+     "source": "model",
+     "path": "model-probes/model-p3.py",
+     "sha256": "6ea24ceb260c61bb1018b969f0e1f8d1343e06b76ce465b3dd81770abf1922e9",
+     "target": "mahmoud/boltons#847",
+     "about": "C5 - nested empty raises after fix",
+     "claims": [
+      {
+       "id": "C5",
+       "source": "PR description",
+       "text": "After fix, get_format_args(\"{x:{}}\") raises ValueError like the top-level case.",
+       "covers": [
+        "c5.*"
+       ],
+       "expect": "differs"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-p3-main-1.jsonl",
+       "probe-model-p3-main-2.jsonl",
+       "probe-model-p3-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-p3-pr-1.jsonl",
+       "probe-model-p3-pr-2.jsonl",
+       "probe-model-p3-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 1
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 1
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-p3-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-p3-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "6ea24ceb260c61bb1018b969f0e1f8d1343e06b76ce465b3dd81770abf1922e9",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-02T05:53:33.551529+00:00",
+      "inputs_sha256": "203b78d4eb22ebc71d3cc6b8b609687161c11a2107324046630bfddc9c5e4c87",
+      "inputs": {
+       "title_chars": 57,
+       "body_chars": 642,
+       "base_files": {
+        "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-02T05:53:33.730136+00:00"
+     }
+    },
+    {
+     "id": "model-p4",
+     "source": "model",
+     "path": "model-probes/model-p4.py",
+     "sha256": "3db24e6f4042738487aae51162e68ef6ab44f0a7434c53634b959e42a8cdff91",
+     "target": "mahmoud/boltons#847",
+     "about": "C7 - width nested still parses",
+     "claims": [
+      {
+       "id": "C7",
+       "source": "PR description",
+       "text": "get_format_args(\"{x:{width}}\") still parses (does not raise).",
+       "covers": [
+        "c7.*"
+       ],
+       "expect": "same"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-p4-main-1.jsonl",
+       "probe-model-p4-main-2.jsonl",
+       "probe-model-p4-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-p4-pr-1.jsonl",
+       "probe-model-p4-pr-2.jsonl",
+       "probe-model-p4-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 1
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 1
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-p4-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-p4-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "3db24e6f4042738487aae51162e68ef6ab44f0a7434c53634b959e42a8cdff91",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-02T05:53:33.551602+00:00",
+      "inputs_sha256": "203b78d4eb22ebc71d3cc6b8b609687161c11a2107324046630bfddc9c5e4c87",
+      "inputs": {
+       "title_chars": 57,
+       "body_chars": 642,
+       "base_files": {
+        "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-02T05:53:33.730136+00:00"
+     }
+    },
+    {
+     "id": "diff-api",
+     "source": "diff",
+     "path": "diff-probes/diff-api.py",
+     "sha256": "81c9bbf962add3f6eafd452cf04c81fcbf29c78764318cf59200518c1b291bb5",
+     "target": "mahmoud/boltons#847",
+     "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+     "claims": [],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": true
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-diff-api-main-1.jsonl",
+       "probe-diff-api-main-2.jsonl",
+       "probe-diff-api-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-diff-api-pr-1.jsonl",
+       "probe-diff-api-pr-2.jsonl",
+       "probe-diff-api-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "boltons.formatutils.get_format_args.input0": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input1": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input10": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input11": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input2": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input3": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input4": [
+         [],
+         []
+        ],
+        "boltons.formatutils.get_format_args.input5": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input6": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input7": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input8": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input9": [
+         [],
+         []
+        ]
+       },
+       {
+        "boltons.formatutils.get_format_args.input0": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input1": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input10": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input11": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input2": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input3": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input4": [
+         [],
+         []
+        ],
+        "boltons.formatutils.get_format_args.input5": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input6": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input7": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input8": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input9": [
+         [],
+         []
+        ]
+       },
+       {
+        "boltons.formatutils.get_format_args.input0": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input1": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input10": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input11": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input2": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input3": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input4": [
+         [],
+         []
+        ],
+        "boltons.formatutils.get_format_args.input5": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input6": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input7": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input8": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input9": [
+         [],
+         []
+        ]
+       }
+      ],
+      "pr": [
+       {
+        "boltons.formatutils.get_format_args.input0": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input1": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input10": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input11": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input2": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input3": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input4": [
+         [],
+         []
+        ],
+        "boltons.formatutils.get_format_args.input5": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input6": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input7": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input8": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input9": [
+         [],
+         []
+        ]
+       },
+       {
+        "boltons.formatutils.get_format_args.input0": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input1": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input10": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input11": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input2": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input3": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input4": [
+         [],
+         []
+        ],
+        "boltons.formatutils.get_format_args.input5": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input6": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input7": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input8": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input9": [
+         [],
+         []
+        ]
+       },
+       {
+        "boltons.formatutils.get_format_args.input0": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input1": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input10": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input11": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input2": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input3": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input4": [
+         [],
+         []
+        ],
+        "boltons.formatutils.get_format_args.input5": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input6": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input7": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input8": {
+         "raises": "TypeError"
+        },
+        "boltons.formatutils.get_format_args.input9": [
+         [],
+         []
+        ]
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "boltons.formatutils.get_format_args.input0",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "raises": "TypeError"
+       },
+       "pr": {
+        "raises": "TypeError"
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input0\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input0\""
+        }
+       }
+      },
+      {
+       "name": "boltons.formatutils.get_format_args.input1",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "raises": "TypeError"
+       },
+       "pr": {
+        "raises": "TypeError"
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 2,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input1\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 2,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input1\""
+        }
+       }
+      },
+      {
+       "name": "boltons.formatutils.get_format_args.input10",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "raises": "TypeError"
+       },
+       "pr": {
+        "raises": "TypeError"
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 3,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input10\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 3,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input10\""
+        }
+       }
+      },
+      {
+       "name": "boltons.formatutils.get_format_args.input11",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "raises": "TypeError"
+       },
+       "pr": {
+        "raises": "TypeError"
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 4,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input11\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 4,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input11\""
+        }
+       }
+      },
+      {
+       "name": "boltons.formatutils.get_format_args.input2",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "raises": "TypeError"
+       },
+       "pr": {
+        "raises": "TypeError"
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 5,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input2\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 5,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input2\""
+        }
+       }
+      },
+      {
+       "name": "boltons.formatutils.get_format_args.input3",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "raises": "TypeError"
+       },
+       "pr": {
+        "raises": "TypeError"
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 6,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input3\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 6,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input3\""
+        }
+       }
+      },
+      {
+       "name": "boltons.formatutils.get_format_args.input4",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": [
+        [],
+        []
+       ],
+       "pr": [
+        [],
+        []
+       ],
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 7,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input4\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 7,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input4\""
+        }
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+      },
+      {
+       "name": "boltons.formatutils.get_format_args.input5",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "raises": "TypeError"
+       },
+       "pr": {
+        "raises": "TypeError"
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 8,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input5\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 8,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input5\""
+        }
+       }
+      },
+      {
+       "name": "boltons.formatutils.get_format_args.input6",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "raises": "TypeError"
+       },
+       "pr": {
+        "raises": "TypeError"
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 9,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input6\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 9,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input6\""
+        }
+       }
+      },
+      {
+       "name": "boltons.formatutils.get_format_args.input7",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "raises": "TypeError"
+       },
+       "pr": {
+        "raises": "TypeError"
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 10,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input7\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 10,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input7\""
+        }
+       }
+      },
+      {
+       "name": "boltons.formatutils.get_format_args.input8",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "raises": "TypeError"
+       },
+       "pr": {
+        "raises": "TypeError"
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 11,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input8\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 11,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input8\""
+        }
+       }
+      },
+      {
+       "name": "boltons.formatutils.get_format_args.input9",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": [
+        [],
+        []
+       ],
+       "pr": [
+        [],
+        []
+       ],
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 12,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input9\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 12,
+         "quote": "\"observation\": \"boltons.formatutils.get_format_args.input9\""
+        }
+       },
+       "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+      }
+     ],
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "freeze": {
+      "sha256": "81c9bbf962add3f6eafd452cf04c81fcbf29c78764318cf59200518c1b291bb5",
+      "generator": {
+       "kind": "diff",
+       "label": "diff (auto-derived from base-side code, model-free)",
+       "model": null,
+       "provider": null,
+       "provenance": "auto-derived",
+       "blind": false
+      },
+      "frozen_at": "2026-12-02T05:53:33.553617+00:00",
+      "inputs_sha256": "7e5edce5777c6e43831874beaf0e16c9b1d52c7223517167bdf5c4f85d57a6f4",
+      "inputs": {
+       "title_chars": 0,
+       "body_chars": 0,
+       "base_files": {
+        "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-02T05:53:33.730136+00:00"
+     }
+    }
+   ],
+   "probes": [
+    {
+     "probe": "model-p1",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 1}",
+     "result": "rewritten once (still crashes on main)"
+    },
+    {
+     "probe": "model-p2",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 1}",
+     "result": "not rewritten: rewrite rejected: code does not parse: unexpected character after line continuation character (line 1)"
+    },
+    {
+     "probe": "model-p3",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 1}",
+     "result": "rewritten once"
+    },
+    {
+     "probe": "model-p4",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 1}",
+     "result": "rewritten once (still crashes on main)"
+    }
+   ]
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "partly measured",
+  "side": "main",
+  "probes": {
+   "model-p1-rewrite": {
+    "status": "not measured",
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": "not_adequate"
+   },
+   "model-p2": {
+    "status": "not measured",
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": "not_adequate"
+   },
+   "model-p3-rewrite": {
+    "status": "not measured",
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": "not_adequate"
+   },
+   "model-p4-rewrite": {
+    "status": "not measured",
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": "not_adequate"
+   },
+   "diff-api": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 2,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "diff-api",
+   "model-p1-rewrite",
+   "model-p2",
+   "model-p3-rewrite",
+   "model-p4-rewrite"
+  ]
+ },
+ "verdict": "could_not_verify",
+ "reason": "could not verify: claim(s) C3 expect a difference but no observation matches (1 test(s) fail on main and pass on the PR; 6 test(s) ran on main, 6 on the PR; 0 new test(s) pass, 5 unchanged; probe model-p1-rewrite is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count; probe model-p2 is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count; probe model-p3-rewrite is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; probe model-p4-rewrite is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count)",
+ "verdict_before_coverage_gate": "could_not_verify",
+ "reason_before_coverage_gate": "could not verify: claim(s) C3 expect a difference but no observation matches (1 test(s) fail on main and pass on the PR; 6 test(s) ran on main, 6 on the PR; 0 new test(s) pass, 5 unchanged; probe model-p1-rewrite is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count; probe model-p2 is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count; probe model-p3-rewrite is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; probe model-p4-rewrite is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count)",
+ "changed_lines_total": 2,
+ "changed_lines_covered": 2,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "2 of 2 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "probe_rewrite_cap": {
+  "with_rewrite": "could_not_verify",
+  "without_rewrite": "could_not_verify",
+  "final": "could_not_verify"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "boltons/formatutils.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "tests/test_formatutils.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 102.6,
+  "tests": 5.4
+ },
+ "cost": {
+  "ai_calls": 7,
+  "failed_ai_calls": 0,
+  "input_tokens": 10880,
+  "output_tokens": 14283,
+  "thinking_tokens": 12426,
+  "cost_usd": 0.016119,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.016119,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 102.6,
+   "tests": 5.4
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.00684,
+  "total_cost_usd": 0.022959,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-02/748f814/boltons-847"
+ }
+}
