@@ -1,0 +1,3827 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-pyinvoke-invoke-1104-7181afc158f2-2026-12-03",
+ "date_ist": "2026-12-03 12:02 IST",
+ "run_date": "2026-12-03",
+ "who": "ops/daily_run.py",
+ "repo": "pyinvoke/invoke",
+ "library": "invoke",
+ "pr": {
+  "repo": "pyinvoke/invoke",
+  "number": 1104,
+  "url": "https://github.com/pyinvoke/invoke/pull/1104",
+  "title": "Honor selected collections during shell completion",
+  "base_sha": "6a71e680c535ba6520e935c497099fbca011d03c",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "7181afc158f267cb99aef4ce841b2128120a82f3",
+  "merge_commit": "d82ee130223513939c5c1a222ebaf8ff776b63ce",
+  "tested_main_sha": "6a71e680c535ba6520e935c497099fbca011d03c",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "2836048681",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-02T10:14:51Z",
+ "updated_at_ist": "2026-12-02 15:44 IST",
+ "ci_state": "passing",
+ "ci_detail": "1 check runs completed without failure",
+ "tested_at_ist": "2026-12-03 12:02 IST",
+ "files": {
+  "all": [
+   "invoke/completion/complete.py",
+   "invoke/program.py",
+   "sites/www/changelog.rst",
+   "tests/completion.py"
+  ],
+  "package_py": [
+   "invoke/completion/complete.py",
+   "invoke/program.py"
+  ],
+  "compiled": [],
+  "other": [
+   "sites/www/changelog.rst",
+   "tests/completion.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/program.py, tests/runners.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 198,
+   "failed": 114,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 2.5,
+   "pytest_summary": "114 failed, 198 passed, 5 skipped, 5 warnings in 1.86s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 198,
+   "failed": 114,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 2.5,
+   "pytest_summary": "114 failed, 198 passed, 5 skipped, 5 warnings in 1.79s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 198,
+   "failed": 114,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 2.5,
+   "pytest_summary": "114 failed, 198 passed, 5 skipped, 5 warnings in 1.81s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 198,
+   "failed": 114,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 2.5,
+   "pytest_summary": "114 failed, 198 passed, 5 skipped, 5 warnings in 1.88s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 198,
+   "failed": 114,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 2.5,
+   "pytest_summary": "114 failed, 198 passed, 5 skipped, 5 warnings in 1.81s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 198,
+   "failed": 114,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 2.5,
+   "pytest_summary": "114 failed, 198 passed, 5 skipped, 5 warnings in 1.81s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "invoke-1104/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 20,
+  "changed_lines_covered": 3,
+  "files": [
+   {
+    "file": "invoke/completion/complete.py",
+    "changed_lines_total": 11,
+    "changed_lines_covered": 1
+   },
+   {
+    "file": "invoke/program.py",
+    "changed_lines_total": 9,
+    "changed_lines_covered": 2
+   }
+  ],
+  "seconds": 4.5,
+  "exit": 1,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "7181afc158f267cb99aef4ce841b2128120a82f3",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 11.6 GB (of 15.6 GB).",
+   "Setup check: free disk 86.8 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: invoke python setup install instructions https://github.com/pyinvoke/invoke site:github.com/pyinvoke/invoke",
+   "Query: invoke python documentation install https://github.com/pyinvoke/invoke site:github.com/pyinvoke/invoke",
+   "Query: invoke python install requirements https://pypi.org/project/invoke/ https://github.com/pyinvoke/invoke site:pypi.org",
+   "Source: invoke-common-tasks \u00b7 PyPI \u2014 https://pypi.org/project/invoke-common-tasks/",
+   "Source: invoke \u00b7 PyPI \u2014 https://pypi.org/project/invoke/",
+   "Source: ImportError: cannot import name yaml2 \u00b7 Issue #319 \u00b7 pyinvoke/invoke \u00b7 GitHub \u2014 https://github.com/pyinvoke/invoke/issues/319",
+   "Source: invoke fail in Python 3.10 while parsing yaml configuration. \u00b7 Issue #820 \u00b7 pyinvoke/invoke \u00b7 GitHub \u2014 https://github.com/pyinvoke/invoke/issues/820",
+   "Source: invoke.tasks.call raises \"RuntimeError: maximum recursion depth exceeded while calling a Python object\" \u00b7 Issue #257 \u00b7 pyinvoke/invoke \u00b7 GitHub \u2014 https://github.com/pyinvoke/invoke/issues/257",
+   "Source: invoke/invoke/runners.py at main \u00b7 pyinvoke/invoke \u00b7 GitHub \u2014 https://github.com/pyinvoke/invoke/blob/master/invoke/runners.py",
+   "Source: Dealing with virtual environments \u00b7 Issue #838 \u00b7 pyinvoke/invoke \u00b7 GitHub \u2014 https://github.com/pyinvoke/invoke/issues/838",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.9",
+   "Installed icecream 2.3.0 from project (named by the error and listed in the project) on main and pr.",
+   "Before rerun: needs_attention: needs attention: flagged claim(s) C3, C4, C5; no tests ran (tests produced no results on both sides (collection failed; see pytest logs))",
+   "After rerun: needs_attention: probe: 24 observation(s) need attention: c3.has_A does not differ although the claim says it does (C3); c3.has_B does not differ although the claim says it does (C3); c3.lines does not differ although the claim says it does (C3); c3.output does not differ although the claim says it does (C3); probe model-c3-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c4-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c5-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c6-probe has no measured line coverage (no coverage data); it does not count as covering the change; tests: 312 test(s) ran on main, 349 on the PR; 0 new test(s) pass, 203 unchanged (5 of them skipped on both sides); 114 test failure(s) pre-existing and identical on both sides; Limitation: tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-c foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection=foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-cfoo], tests/completion.py::ShellCompletion::collection_in_completion_input_does_not_require_default_tasks, tests/completion.py::ShellCompletion::collection_input_allows_other_core_flags, tests/completion.py::ShellCompletion::partial_flag_keeps_collection_from_completion_input, tests/completion.py::ShellCompletion::incomplete_core_flag_keeps_collection_from_completion_input (+29 more) did not run on the base. They are not a new pass, and this result does not cover them."
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.rst"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.9"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 0 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.9",
+   "install_deps": "Nothing extra to install; the project's own install covers it."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 0
+  },
+  "installs": [
+   {
+    "package": "icecream",
+    "requirement": "icecream>=2.1",
+    "version": "2.3.0",
+    "versions": {
+     "main": "2.3.0",
+     "pr": "2.3.0"
+    },
+    "source": "project",
+    "reason": "named by the error and listed in the project",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ],
+  "gap_retry": {
+   "reran": true,
+   "rounds": [
+    {
+     "round": 1,
+     "verdict": "needs_attention",
+     "reason": "needs attention: flagged claim(s) C3, C4, C5; no tests ran (tests produced no results on both sides (collection failed; see pytest logs))"
+    },
+    {
+     "round": 2,
+     "verdict": "needs_attention",
+     "reason": "probe: 24 observation(s) need attention: c3.has_A does not differ although the claim says it does (C3); c3.has_B does not differ although the claim says it does (C3); c3.lines does not differ although the claim says it does (C3); c3.output does not differ although the claim says it does (C3); probe model-c3-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c4-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c5-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c6-probe has no measured line coverage (no coverage data); it does not count as covering the change; tests: 312 test(s) ran on main, 349 on the PR; 0 new test(s) pass, 203 unchanged (5 of them skipped on both sides); 114 test failure(s) pre-existing and identical on both sides; Limitation: tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-c foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection=foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-cfoo], tests/completion.py::ShellCompletion::collection_in_completion_input_does_not_require_default_tasks, tests/completion.py::ShellCompletion::collection_input_allows_other_core_flags, tests/completion.py::ShellCompletion::partial_flag_keeps_collection_from_completion_input, tests/completion.py::ShellCompletion::incomplete_core_flag_keeps_collection_from_completion_input (+29 more) did not run on the base. They are not a new pass, and this result does not cover them."
+    }
+   ],
+   "installed": [
+    {
+     "package": "icecream",
+     "requirement": "icecream>=2.1",
+     "version": "2.3.0",
+     "versions": {
+      "main": "2.3.0",
+      "pr": "2.3.0"
+     },
+     "source": "project",
+     "reason": "named by the error and listed in the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ]
+  }
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "6a71e680c535ba6520e935c497099fbca011d03c",
+  "pr_sha": "d82ee130223513939c5c1a222ebaf8ff776b63ce",
+  "merge_commit": "d82ee130223513939c5c1a222ebaf8ff776b63ce",
+  "merge_parents": [
+   "6a71e680c535ba6520e935c497099fbca011d03c",
+   "7181afc158f267cb99aef4ce841b2128120a82f3"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ 6a71e680c535 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit d82ee1302235 (refs/pull/1104/merge) of head 7181afc158f2"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "Invoke currently loads the default task collection before considering that command's `-c`/`--collection` option.",
+    "source_quote": "Invoke currently loads the default task collection before considering that command's `-c`/`--collection` option.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C2",
+    "text": "Completion therefore suggests the wrong tasks, or fails if there is no default task file.",
+    "source_quote": "Completion therefore suggests the wrong tasks, or fails if there is no default task file.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "Recover the collection with the existing core argument parser before loading tasks.",
+    "source_quote": "Recover the collection with the existing core argument parser before loading tasks.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C4",
+    "text": "This supports spaced, equals-delimited and attached collection arguments without adding shell-specific parsers.",
+    "source_quote": "This supports spaced, equals-delimited and attached collection arguments without adding shell-specific parsers.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C5",
+    "text": "An explicit collection on the completion process still takes precedence.",
+    "source_quote": "An explicit collection on the completion process still takes precedence.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C6",
+    "text": "Task-local `-c` flags remain task arguments,",
+    "source_quote": "Task-local `-c` flags remain task arguments,",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C7",
+    "text": "incomplete core flags retain the collection already parsed.",
+    "source_quote": "incomplete core flags retain the collection already parsed.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C8",
+    "text": "The generated shell scripts and ordinary task execution are unchanged.",
+    "source_quote": "The generated shell scripts and ordinary task execution are unchanged.",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [],
+  "diff_targets": [
+   "invoke.completion.complete.complete"
+  ],
+  "frozen": [
+   {
+    "path": "model-probes/model-c3-probe.py",
+    "source": "model",
+    "sha256": "38c95ae2426fe9da0b9fad989ecdcc8f4d9f6955eec60ef5bba5d7fe05c7631a",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-03T06:34:24.653220+00:00",
+    "inputs_sha256": "75433e500ef63fc36be58b2f86c40b5072484a73709c3ce29d60d66ddddb6954",
+    "inputs": {
+     "title_chars": 50,
+     "body_chars": 3712,
+     "base_files": {
+      "invoke/completion/complete.py": "8f74efda836b2b2b901cf8b9b5abc0518379be8f2fe2f001365fd3f6dff460e6",
+      "invoke/program.py": "6bbdff7de79c7593fc126e9562416eb0c1ff39c4115d3380dc67b8c77ef3a5eb"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-c4-probe.py",
+    "source": "model",
+    "sha256": "06ce32278686763068d75e8fa06dc87f697bf45f783fdbe02cfaf2075f0b3c9e",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-03T06:34:24.653374+00:00",
+    "inputs_sha256": "75433e500ef63fc36be58b2f86c40b5072484a73709c3ce29d60d66ddddb6954",
+    "inputs": {
+     "title_chars": 50,
+     "body_chars": 3712,
+     "base_files": {
+      "invoke/completion/complete.py": "8f74efda836b2b2b901cf8b9b5abc0518379be8f2fe2f001365fd3f6dff460e6",
+      "invoke/program.py": "6bbdff7de79c7593fc126e9562416eb0c1ff39c4115d3380dc67b8c77ef3a5eb"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-c5-probe.py",
+    "source": "model",
+    "sha256": "d0cd6d54608f3b5ec76a0fa7a75c8d5bf3ed706676c1a378781ebfadf0ed8ecf",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-03T06:34:24.653474+00:00",
+    "inputs_sha256": "75433e500ef63fc36be58b2f86c40b5072484a73709c3ce29d60d66ddddb6954",
+    "inputs": {
+     "title_chars": 50,
+     "body_chars": 3712,
+     "base_files": {
+      "invoke/completion/complete.py": "8f74efda836b2b2b901cf8b9b5abc0518379be8f2fe2f001365fd3f6dff460e6",
+      "invoke/program.py": "6bbdff7de79c7593fc126e9562416eb0c1ff39c4115d3380dc67b8c77ef3a5eb"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-c6-probe.py",
+    "source": "model",
+    "sha256": "a0a76666a0ca8c0016864ccbb090f3d4ab7473f27edc5846925501d3514b434e",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-03T06:34:24.653557+00:00",
+    "inputs_sha256": "75433e500ef63fc36be58b2f86c40b5072484a73709c3ce29d60d66ddddb6954",
+    "inputs": {
+     "title_chars": 50,
+     "body_chars": 3712,
+     "base_files": {
+      "invoke/completion/complete.py": "8f74efda836b2b2b901cf8b9b5abc0518379be8f2fe2f001365fd3f6dff460e6",
+      "invoke/program.py": "6bbdff7de79c7593fc126e9562416eb0c1ff39c4115d3380dc67b8c77ef3a5eb"
+     }
+    }
+   },
+   {
+    "path": "diff-probes/diff-api.py",
+    "source": "diff",
+    "sha256": "6c3a31be2348d444d6779af1ca17760051fc96cb99052fa6f33ecf165424bd3f",
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "frozen_at": "2026-12-03T06:34:24.658620+00:00",
+    "inputs_sha256": "1bbc6744e65f3cd14480c5a40ba9e4984e4f49a631a9365267012a57af3e79c8",
+    "inputs": {
+     "title_chars": 0,
+     "body_chars": 0,
+     "base_files": {
+      "invoke/completion/complete.py": "8f74efda836b2b2b901cf8b9b5abc0518379be8f2fe2f001365fd3f6dff460e6",
+      "invoke/program.py": "6bbdff7de79c7593fc126e9562416eb0c1ff39c4115d3380dc67b8c77ef3a5eb"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [
+  "pytest-relaxed>=2"
+ ],
+ "pr_side_started_at": "2026-12-03T06:34:24.857944+00:00",
+ "test_targets": {
+  "main": [
+   "tests/program.py",
+   "tests/runners.py"
+  ],
+  "pr": [
+   "tests/program.py",
+   "tests/runners.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "invoke",
+   "expected": "6a71e680c535ba6520e935c497099fbca011d03c",
+   "installed": "6a71e680c535ba6520e935c497099fbca011d03c",
+   "ok": true
+  },
+  "pr": {
+   "dist": "invoke",
+   "expected": "d82ee130223513939c5c1a222ebaf8ff776b63ce",
+   "installed": "d82ee130223513939c5c1a222ebaf8ff776b63ce",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-relaxed>=2"
+  ],
+  "installed": true
+ },
+ "base_head_sha": "6a71e680c535ba6520e935c497099fbca011d03c",
+ "base_new_tests": {
+  "ids": [
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection foo]",
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection=foo]",
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-c foo]",
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-cfoo]",
+   "tests/completion.py::ShellCompletion::collection_in_completion_input_does_not_require_default_tasks",
+   "tests/completion.py::ShellCompletion::collection_input_allows_other_core_flags",
+   "tests/completion.py::ShellCompletion::explicit_collection_takes_precedence_over_completion_input",
+   "tests/completion.py::ShellCompletion::incomplete_core_flag_keeps_collection_from_completion_input",
+   "tests/completion.py::ShellCompletion::incomplete_escape_remains_invalid_completion_input",
+   "tests/completion.py::ShellCompletion::incomplete_quote_keeps_collection_from_completion_input",
+   "tests/completion.py::ShellCompletion::partial_flag_keeps_collection_from_completion_input",
+   "tests/completion.py::ShellCompletion::task_collection_flag_does_not_select_a_collection"
+  ],
+  "passed_on_base": [],
+  "failed_on_base": [],
+  "not_collected": [
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection foo]",
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection=foo]",
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-c foo]",
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-cfoo]",
+   "tests/completion.py::ShellCompletion::collection_in_completion_input_does_not_require_default_tasks",
+   "tests/completion.py::ShellCompletion::collection_input_allows_other_core_flags",
+   "tests/completion.py::ShellCompletion::explicit_collection_takes_precedence_over_completion_input",
+   "tests/completion.py::ShellCompletion::incomplete_core_flag_keeps_collection_from_completion_input",
+   "tests/completion.py::ShellCompletion::incomplete_escape_remains_invalid_completion_input",
+   "tests/completion.py::ShellCompletion::incomplete_quote_keeps_collection_from_completion_input",
+   "tests/completion.py::ShellCompletion::partial_flag_keeps_collection_from_completion_input",
+   "tests/completion.py::ShellCompletion::task_collection_flag_does_not_select_a_collection"
+  ],
+  "collection_failed": [],
+  "discovery_empty": [],
+  "shared_ids": [
+   "tests/completion.py::CompletionScriptPrinter::only_accepts_certain_shells",
+   "tests/completion.py::CompletionScriptPrinter::prints_for_custom_binary_names",
+   "tests/completion.py::CompletionScriptPrinter::default_binary_names_is_completing_argv_0",
+   "tests/completion.py::CompletionScriptPrinter::bash_works",
+   "tests/completion.py::CompletionScriptPrinter::fish_works",
+   "tests/completion.py::ShellCompletion::no_input_means_just_task_names",
+   "tests/completion.py::ShellCompletion::custom_binary_name_completes",
+   "tests/completion.py::ShellCompletion::aliased_custom_binary_name_completes",
+   "tests/completion.py::ShellCompletion::no_input_with_no_tasks_yields_empty_response",
+   "tests/completion.py::ShellCompletion::task_name_completion_includes_aliases",
+   "tests/completion.py::ShellCompletion::top_level_with_dash_means_core_options",
+   "tests/completion.py::ShellCompletion::bare_double_dash_shows_only_long_core_options",
+   "tests/completion.py::ShellCompletion::task_names_only_complete_other_task_names",
+   "tests/completion.py::ShellCompletion::task_name_completion_includes_tasks_already_seen",
+   "tests/completion.py::ShellCompletion::per_task_flags_complete_with_single_dashes",
+   "tests/completion.py::ShellCompletion::per_task_flags_complete_with_double_dashes",
+   "tests/completion.py::ShellCompletion::flag_completion_includes_inverse_booleans",
+   "tests/completion.py::ShellCompletion::tasks_with_positional_args_complete_with_flags",
+   "tests/completion.py::ShellCompletion::core_flags_taking_values_have_no_completion_output",
+   "tests/completion.py::ShellCompletion::per_task_flags_taking_values_have_no_completion_output",
+   "tests/completion.py::ShellCompletion::core_bool_flags_have_task_name_completion",
+   "tests/completion.py::ShellCompletion::per_task_bool_flags_have_task_name_completion",
+   "tests/completion.py::ShellCompletion::core_partial_or_invalid_flags_print_all_flags",
+   "tests/completion.py::ShellCompletion::per_task_partial_or_invalid_flags_print_all_flags",
+   "tests/completion.py::ShellCompletion::completion_given_parser_by_program"
+  ],
+  "not_executed": [
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-c foo]",
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection foo]",
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection=foo]",
+   "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-cfoo]",
+   "tests/completion.py::ShellCompletion::collection_in_completion_input_does_not_require_default_tasks",
+   "tests/completion.py::ShellCompletion::collection_input_allows_other_core_flags",
+   "tests/completion.py::ShellCompletion::partial_flag_keeps_collection_from_completion_input",
+   "tests/completion.py::ShellCompletion::incomplete_core_flag_keeps_collection_from_completion_input",
+   "tests/completion.py::ShellCompletion::explicit_collection_takes_precedence_over_completion_input",
+   "tests/completion.py::ShellCompletion::task_collection_flag_does_not_select_a_collection",
+   "tests/completion.py::ShellCompletion::incomplete_quote_keeps_collection_from_completion_input",
+   "tests/completion.py::ShellCompletion::incomplete_escape_remains_invalid_completion_input",
+   "tests/completion.py::CompletionScriptPrinter::only_accepts_certain_shells",
+   "tests/completion.py::CompletionScriptPrinter::prints_for_custom_binary_names",
+   "tests/completion.py::CompletionScriptPrinter::default_binary_names_is_completing_argv_0",
+   "tests/completion.py::CompletionScriptPrinter::bash_works",
+   "tests/completion.py::CompletionScriptPrinter::fish_works",
+   "tests/completion.py::ShellCompletion::no_input_means_just_task_names",
+   "tests/completion.py::ShellCompletion::custom_binary_name_completes",
+   "tests/completion.py::ShellCompletion::aliased_custom_binary_name_completes",
+   "tests/completion.py::ShellCompletion::no_input_with_no_tasks_yields_empty_response",
+   "tests/completion.py::ShellCompletion::task_name_completion_includes_aliases",
+   "tests/completion.py::ShellCompletion::top_level_with_dash_means_core_options",
+   "tests/completion.py::ShellCompletion::bare_double_dash_shows_only_long_core_options",
+   "tests/completion.py::ShellCompletion::task_names_only_complete_other_task_names",
+   "tests/completion.py::ShellCompletion::task_name_completion_includes_tasks_already_seen",
+   "tests/completion.py::ShellCompletion::per_task_flags_complete_with_single_dashes",
+   "tests/completion.py::ShellCompletion::per_task_flags_complete_with_double_dashes",
+   "tests/completion.py::ShellCompletion::flag_completion_includes_inverse_booleans",
+   "tests/completion.py::ShellCompletion::tasks_with_positional_args_complete_with_flags",
+   "tests/completion.py::ShellCompletion::core_flags_taking_values_have_no_completion_output",
+   "tests/completion.py::ShellCompletion::per_task_flags_taking_values_have_no_completion_output",
+   "tests/completion.py::ShellCompletion::core_bool_flags_have_task_name_completion",
+   "tests/completion.py::ShellCompletion::per_task_bool_flags_have_task_name_completion",
+   "tests/completion.py::ShellCompletion::core_partial_or_invalid_flags_print_all_flags",
+   "tests/completion.py::ShellCompletion::per_task_partial_or_invalid_flags_print_all_flags",
+   "tests/completion.py::ShellCompletion::completion_given_parser_by_program"
+  ],
+  "reproduced": false,
+  "environment_limits": []
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-c3-probe",
+    "source": "model",
+    "path": "model-probes/model-c3-probe.py",
+    "sha256": "38c95ae2426fe9da0b9fad989ecdcc8f4d9f6955eec60ef5bba5d7fe05c7631a",
+    "target": "pyinvoke/invoke#1104",
+    "about": "Test claim C3: Recover the collection with the existing core argument parser before loading tasks.",
+    "claims": [
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "Recover the collection with the existing core argument parser before loading tasks.",
+      "covers": [
+       "c3.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c3-probe-main-1.jsonl",
+      "probe-model-c3-probe-main-2.jsonl",
+      "probe-model-c3-probe-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c3-probe-pr-1.jsonl",
+      "probe-model-c3-probe-pr-2.jsonl",
+      "probe-model-c3-probe-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c3.output": "",
+       "c3.lines": [],
+       "c3.has_A": false,
+       "c3.has_B": false
+      },
+      {
+       "c3.output": "",
+       "c3.lines": [],
+       "c3.has_A": false,
+       "c3.has_B": false
+      },
+      {
+       "c3.output": "",
+       "c3.lines": [],
+       "c3.has_A": false,
+       "c3.has_B": false
+      }
+     ],
+     "pr": [
+      {
+       "c3.output": "",
+       "c3.lines": [],
+       "c3.has_A": false,
+       "c3.has_B": false
+      },
+      {
+       "c3.output": "",
+       "c3.lines": [],
+       "c3.has_A": false,
+       "c3.has_B": false
+      },
+      {
+       "c3.output": "",
+       "c3.lines": [],
+       "c3.has_A": false,
+       "c3.has_B": false
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c3.has_A",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C3",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c3-probe-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.has_A\""
+       },
+       "pr": {
+        "file": "probe-model-c3-probe-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.has_A\""
+       }
+      }
+     },
+     {
+      "name": "c3.has_B",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C3",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c3-probe-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.has_B\""
+       },
+       "pr": {
+        "file": "probe-model-c3-probe-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.has_B\""
+       }
+      }
+     },
+     {
+      "name": "c3.lines",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C3",
+      "main": [],
+      "pr": [],
+      "citations": {
+       "main": {
+        "file": "probe-model-c3-probe-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c3.lines\""
+       },
+       "pr": {
+        "file": "probe-model-c3-probe-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c3.lines\""
+       }
+      }
+     },
+     {
+      "name": "c3.output",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C3",
+      "main": "",
+      "pr": "",
+      "citations": {
+       "main": {
+        "file": "probe-model-c3-probe-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c3.output\""
+       },
+       "pr": {
+        "file": "probe-model-c3-probe-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c3.output\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "38c95ae2426fe9da0b9fad989ecdcc8f4d9f6955eec60ef5bba5d7fe05c7631a",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-03T06:34:24.653220+00:00",
+     "inputs_sha256": "75433e500ef63fc36be58b2f86c40b5072484a73709c3ce29d60d66ddddb6954",
+     "inputs": {
+      "title_chars": 50,
+      "body_chars": 3712,
+      "base_files": {
+       "invoke/completion/complete.py": "8f74efda836b2b2b901cf8b9b5abc0518379be8f2fe2f001365fd3f6dff460e6",
+       "invoke/program.py": "6bbdff7de79c7593fc126e9562416eb0c1ff39c4115d3380dc67b8c77ef3a5eb"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-03T06:34:24.857944+00:00"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-c4-probe",
+    "source": "model",
+    "path": "model-probes/model-c4-probe.py",
+    "sha256": "06ce32278686763068d75e8fa06dc87f697bf45f783fdbe02cfaf2075f0b3c9e",
+    "target": "pyinvoke/invoke#1104",
+    "about": "Test claim C4: Supports spaced, equals-delimited and attached collection arguments.",
+    "claims": [
+     {
+      "id": "C4",
+      "source": "PR description",
+      "text": "This supports spaced, equals-delimited and attached collection arguments without adding shell-specific parsers.",
+      "covers": [
+       "c4.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.5,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.5,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.5,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.5,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.5,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.5,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c4-probe-main-1.jsonl",
+      "probe-model-c4-probe-main-2.jsonl",
+      "probe-model-c4-probe-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c4-probe-pr-1.jsonl",
+      "probe-model-c4-probe-pr-2.jsonl",
+      "probe-model-c4-probe-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c4.spaced.works": false,
+       "c4.spaced.output": "",
+       "c4.spaced.lines": [],
+       "c4.spaced.has_A": false,
+       "c4.spaced.has_B": false,
+       "c4.equals.works": false,
+       "c4.equals.output": "",
+       "c4.equals.lines": [],
+       "c4.equals.has_A": false,
+       "c4.equals.has_B": false,
+       "c4.attached.works": false,
+       "c4.attached.output": "",
+       "c4.attached.lines": [],
+       "c4.attached.has_A": false,
+       "c4.attached.has_B": false
+      },
+      {
+       "c4.spaced.works": false,
+       "c4.spaced.output": "",
+       "c4.spaced.lines": [],
+       "c4.spaced.has_A": false,
+       "c4.spaced.has_B": false,
+       "c4.equals.works": false,
+       "c4.equals.output": "",
+       "c4.equals.lines": [],
+       "c4.equals.has_A": false,
+       "c4.equals.has_B": false,
+       "c4.attached.works": false,
+       "c4.attached.output": "",
+       "c4.attached.lines": [],
+       "c4.attached.has_A": false,
+       "c4.attached.has_B": false
+      },
+      {
+       "c4.spaced.works": false,
+       "c4.spaced.output": "",
+       "c4.spaced.lines": [],
+       "c4.spaced.has_A": false,
+       "c4.spaced.has_B": false,
+       "c4.equals.works": false,
+       "c4.equals.output": "",
+       "c4.equals.lines": [],
+       "c4.equals.has_A": false,
+       "c4.equals.has_B": false,
+       "c4.attached.works": false,
+       "c4.attached.output": "",
+       "c4.attached.lines": [],
+       "c4.attached.has_A": false,
+       "c4.attached.has_B": false
+      }
+     ],
+     "pr": [
+      {
+       "c4.spaced.works": false,
+       "c4.spaced.output": "",
+       "c4.spaced.lines": [],
+       "c4.spaced.has_A": false,
+       "c4.spaced.has_B": false,
+       "c4.equals.works": false,
+       "c4.equals.output": "",
+       "c4.equals.lines": [],
+       "c4.equals.has_A": false,
+       "c4.equals.has_B": false,
+       "c4.attached.works": false,
+       "c4.attached.output": "",
+       "c4.attached.lines": [],
+       "c4.attached.has_A": false,
+       "c4.attached.has_B": false
+      },
+      {
+       "c4.spaced.works": false,
+       "c4.spaced.output": "",
+       "c4.spaced.lines": [],
+       "c4.spaced.has_A": false,
+       "c4.spaced.has_B": false,
+       "c4.equals.works": false,
+       "c4.equals.output": "",
+       "c4.equals.lines": [],
+       "c4.equals.has_A": false,
+       "c4.equals.has_B": false,
+       "c4.attached.works": false,
+       "c4.attached.output": "",
+       "c4.attached.lines": [],
+       "c4.attached.has_A": false,
+       "c4.attached.has_B": false
+      },
+      {
+       "c4.spaced.works": false,
+       "c4.spaced.output": "",
+       "c4.spaced.lines": [],
+       "c4.spaced.has_A": false,
+       "c4.spaced.has_B": false,
+       "c4.equals.works": false,
+       "c4.equals.output": "",
+       "c4.equals.lines": [],
+       "c4.equals.has_A": false,
+       "c4.equals.has_B": false,
+       "c4.attached.works": false,
+       "c4.attached.output": "",
+       "c4.attached.lines": [],
+       "c4.attached.has_A": false,
+       "c4.attached.has_B": false
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c4.attached.has_A",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c4.attached.has_A\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c4.attached.has_A\""
+       }
+      }
+     },
+     {
+      "name": "c4.attached.has_B",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c4.attached.has_B\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c4.attached.has_B\""
+       }
+      }
+     },
+     {
+      "name": "c4.attached.lines",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": [],
+      "pr": [],
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c4.attached.lines\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c4.attached.lines\""
+       }
+      }
+     },
+     {
+      "name": "c4.attached.output",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": "",
+      "pr": "",
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c4.attached.output\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c4.attached.output\""
+       }
+      }
+     },
+     {
+      "name": "c4.attached.works",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c4.attached.works\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c4.attached.works\""
+       }
+      }
+     },
+     {
+      "name": "c4.equals.has_A",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4.equals.has_A\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4.equals.has_A\""
+       }
+      }
+     },
+     {
+      "name": "c4.equals.has_B",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c4.equals.has_B\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c4.equals.has_B\""
+       }
+      }
+     },
+     {
+      "name": "c4.equals.lines",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": [],
+      "pr": [],
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c4.equals.lines\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c4.equals.lines\""
+       }
+      }
+     },
+     {
+      "name": "c4.equals.output",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": "",
+      "pr": "",
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c4.equals.output\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c4.equals.output\""
+       }
+      }
+     },
+     {
+      "name": "c4.equals.works",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c4.equals.works\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c4.equals.works\""
+       }
+      }
+     },
+     {
+      "name": "c4.spaced.has_A",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c4.spaced.has_A\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c4.spaced.has_A\""
+       }
+      }
+     },
+     {
+      "name": "c4.spaced.has_B",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"c4.spaced.has_B\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"c4.spaced.has_B\""
+       }
+      }
+     },
+     {
+      "name": "c4.spaced.lines",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": [],
+      "pr": [],
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"c4.spaced.lines\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"c4.spaced.lines\""
+       }
+      }
+     },
+     {
+      "name": "c4.spaced.output",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": "",
+      "pr": "",
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"c4.spaced.output\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"c4.spaced.output\""
+       }
+      }
+     },
+     {
+      "name": "c4.spaced.works",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-probe-main-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"c4.spaced.works\""
+       },
+       "pr": {
+        "file": "probe-model-c4-probe-pr-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"c4.spaced.works\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "06ce32278686763068d75e8fa06dc87f697bf45f783fdbe02cfaf2075f0b3c9e",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-03T06:34:24.653374+00:00",
+     "inputs_sha256": "75433e500ef63fc36be58b2f86c40b5072484a73709c3ce29d60d66ddddb6954",
+     "inputs": {
+      "title_chars": 50,
+      "body_chars": 3712,
+      "base_files": {
+       "invoke/completion/complete.py": "8f74efda836b2b2b901cf8b9b5abc0518379be8f2fe2f001365fd3f6dff460e6",
+       "invoke/program.py": "6bbdff7de79c7593fc126e9562416eb0c1ff39c4115d3380dc67b8c77ef3a5eb"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-03T06:34:24.857944+00:00"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-c5-probe",
+    "source": "model",
+    "path": "model-probes/model-c5-probe.py",
+    "sha256": "d0cd6d54608f3b5ec76a0fa7a75c8d5bf3ed706676c1a378781ebfadf0ed8ecf",
+    "target": "pyinvoke/invoke#1104",
+    "about": "Test claim C5: An explicit collection on the completion process still takes precedence.",
+    "claims": [
+     {
+      "id": "C5",
+      "source": "PR description",
+      "text": "An explicit collection on the completion process still takes precedence.",
+      "covers": [
+       "c5.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c5-probe-main-1.jsonl",
+      "probe-model-c5-probe-main-2.jsonl",
+      "probe-model-c5-probe-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c5-probe-pr-1.jsonl",
+      "probe-model-c5-probe-pr-2.jsonl",
+      "probe-model-c5-probe-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c5.output": "",
+       "c5.lines": [],
+       "c5.has_A": false,
+       "c5.has_B": false,
+       "c5.has_C": false
+      },
+      {
+       "c5.output": "",
+       "c5.lines": [],
+       "c5.has_A": false,
+       "c5.has_B": false,
+       "c5.has_C": false
+      },
+      {
+       "c5.output": "",
+       "c5.lines": [],
+       "c5.has_A": false,
+       "c5.has_B": false,
+       "c5.has_C": false
+      }
+     ],
+     "pr": [
+      {
+       "c5.output": "",
+       "c5.lines": [],
+       "c5.has_A": false,
+       "c5.has_B": false,
+       "c5.has_C": false
+      },
+      {
+       "c5.output": "",
+       "c5.lines": [],
+       "c5.has_A": false,
+       "c5.has_B": false,
+       "c5.has_C": false
+      },
+      {
+       "c5.output": "",
+       "c5.lines": [],
+       "c5.has_A": false,
+       "c5.has_B": false,
+       "c5.has_C": false
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c5.has_A",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C5",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c5-probe-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c5.has_A\""
+       },
+       "pr": {
+        "file": "probe-model-c5-probe-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c5.has_A\""
+       }
+      }
+     },
+     {
+      "name": "c5.has_B",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C5",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c5-probe-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c5.has_B\""
+       },
+       "pr": {
+        "file": "probe-model-c5-probe-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c5.has_B\""
+       }
+      }
+     },
+     {
+      "name": "c5.has_C",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C5",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-c5-probe-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c5.has_C\""
+       },
+       "pr": {
+        "file": "probe-model-c5-probe-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c5.has_C\""
+       }
+      }
+     },
+     {
+      "name": "c5.lines",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C5",
+      "main": [],
+      "pr": [],
+      "citations": {
+       "main": {
+        "file": "probe-model-c5-probe-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c5.lines\""
+       },
+       "pr": {
+        "file": "probe-model-c5-probe-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c5.lines\""
+       }
+      }
+     },
+     {
+      "name": "c5.output",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C5",
+      "main": "",
+      "pr": "",
+      "citations": {
+       "main": {
+        "file": "probe-model-c5-probe-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c5.output\""
+       },
+       "pr": {
+        "file": "probe-model-c5-probe-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c5.output\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "d0cd6d54608f3b5ec76a0fa7a75c8d5bf3ed706676c1a378781ebfadf0ed8ecf",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-03T06:34:24.653474+00:00",
+     "inputs_sha256": "75433e500ef63fc36be58b2f86c40b5072484a73709c3ce29d60d66ddddb6954",
+     "inputs": {
+      "title_chars": 50,
+      "body_chars": 3712,
+      "base_files": {
+       "invoke/completion/complete.py": "8f74efda836b2b2b901cf8b9b5abc0518379be8f2fe2f001365fd3f6dff460e6",
+       "invoke/program.py": "6bbdff7de79c7593fc126e9562416eb0c1ff39c4115d3380dc67b8c77ef3a5eb"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-03T06:34:24.857944+00:00"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-c6-probe",
+    "source": "model",
+    "path": "model-probes/model-c6-probe.py",
+    "sha256": "a0a76666a0ca8c0016864ccbb090f3d4ab7473f27edc5846925501d3514b434e",
+    "target": "pyinvoke/invoke#1104",
+    "about": "Test claim C6: Task-local `-c` flags remain task arguments.",
+    "claims": [
+     {
+      "id": "C6",
+      "source": "PR description",
+      "text": "Task-local `-c` flags remain task arguments,",
+      "covers": [
+       "c6.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c6-probe-main-1.jsonl",
+      "probe-model-c6-probe-main-2.jsonl",
+      "probe-model-c6-probe-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c6-probe-pr-1.jsonl",
+      "probe-model-c6-probe-pr-2.jsonl",
+      "probe-model-c6-probe-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c6.output": "",
+       "c6.lines": []
+      },
+      {
+       "c6.output": "",
+       "c6.lines": []
+      },
+      {
+       "c6.output": "",
+       "c6.lines": []
+      }
+     ],
+     "pr": [
+      {
+       "c6.output": "",
+       "c6.lines": []
+      },
+      {
+       "c6.output": "",
+       "c6.lines": []
+      },
+      {
+       "c6.output": "",
+       "c6.lines": []
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c6.lines",
+      "state": "same",
+      "label": "proven",
+      "claim": "C6",
+      "main": [],
+      "pr": [],
+      "citations": {
+       "main": {
+        "file": "probe-model-c6-probe-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c6.lines\""
+       },
+       "pr": {
+        "file": "probe-model-c6-probe-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c6.lines\""
+       }
+      }
+     },
+     {
+      "name": "c6.output",
+      "state": "same",
+      "label": "proven",
+      "claim": "C6",
+      "main": "",
+      "pr": "",
+      "citations": {
+       "main": {
+        "file": "probe-model-c6-probe-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c6.output\""
+       },
+       "pr": {
+        "file": "probe-model-c6-probe-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c6.output\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "a0a76666a0ca8c0016864ccbb090f3d4ab7473f27edc5846925501d3514b434e",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-03T06:34:24.653557+00:00",
+     "inputs_sha256": "75433e500ef63fc36be58b2f86c40b5072484a73709c3ce29d60d66ddddb6954",
+     "inputs": {
+      "title_chars": 50,
+      "body_chars": 3712,
+      "base_files": {
+       "invoke/completion/complete.py": "8f74efda836b2b2b901cf8b9b5abc0518379be8f2fe2f001365fd3f6dff460e6",
+       "invoke/program.py": "6bbdff7de79c7593fc126e9562416eb0c1ff39c4115d3380dc67b8c77ef3a5eb"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-03T06:34:24.857944+00:00"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "diff-api",
+    "source": "diff",
+    "path": "diff-probes/diff-api.py",
+    "sha256": "6c3a31be2348d444d6779af1ca17760051fc96cb99052fa6f33ecf165424bd3f",
+    "target": "pyinvoke/invoke#1104",
+    "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-diff-api-main-1.jsonl",
+      "probe-diff-api-main-2.jsonl",
+      "probe-diff-api-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-diff-api-pr-1.jsonl",
+      "probe-diff-api-pr-2.jsonl",
+      "probe-diff-api-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "invoke.completion.complete.complete.input0": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input1": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input10": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input11": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input2": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input3": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input4": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input5": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input6": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input7": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input8": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input9": {
+        "raises": "AttributeError"
+       }
+      },
+      {
+       "invoke.completion.complete.complete.input0": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input1": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input10": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input11": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input2": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input3": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input4": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input5": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input6": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input7": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input8": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input9": {
+        "raises": "AttributeError"
+       }
+      },
+      {
+       "invoke.completion.complete.complete.input0": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input1": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input10": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input11": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input2": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input3": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input4": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input5": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input6": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input7": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input8": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input9": {
+        "raises": "AttributeError"
+       }
+      }
+     ],
+     "pr": [
+      {
+       "invoke.completion.complete.complete.input0": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input1": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input10": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input11": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input2": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input3": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input4": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input5": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input6": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input7": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input8": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input9": {
+        "raises": "AttributeError"
+       }
+      },
+      {
+       "invoke.completion.complete.complete.input0": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input1": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input10": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input11": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input2": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input3": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input4": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input5": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input6": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input7": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input8": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input9": {
+        "raises": "AttributeError"
+       }
+      },
+      {
+       "invoke.completion.complete.complete.input0": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input1": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input10": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input11": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input2": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input3": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input4": {
+        "raises": "AttributeError"
+       },
+       "invoke.completion.complete.complete.input5": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input6": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input7": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input8": {
+        "raises": "TypeError"
+       },
+       "invoke.completion.complete.complete.input9": {
+        "raises": "AttributeError"
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "invoke.completion.complete.complete.input0",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input0\""
+       }
+      }
+     },
+     {
+      "name": "invoke.completion.complete.complete.input1",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input1\""
+       }
+      }
+     },
+     {
+      "name": "invoke.completion.complete.complete.input10",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input10\""
+       }
+      }
+     },
+     {
+      "name": "invoke.completion.complete.complete.input11",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input11\""
+       }
+      }
+     },
+     {
+      "name": "invoke.completion.complete.complete.input2",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input2\""
+       }
+      }
+     },
+     {
+      "name": "invoke.completion.complete.complete.input3",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input3\""
+       }
+      }
+     },
+     {
+      "name": "invoke.completion.complete.complete.input4",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input4\""
+       }
+      }
+     },
+     {
+      "name": "invoke.completion.complete.complete.input5",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input5\""
+       }
+      }
+     },
+     {
+      "name": "invoke.completion.complete.complete.input6",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input6\""
+       }
+      }
+     },
+     {
+      "name": "invoke.completion.complete.complete.input7",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input7\""
+       }
+      }
+     },
+     {
+      "name": "invoke.completion.complete.complete.input8",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input8\""
+       }
+      }
+     },
+     {
+      "name": "invoke.completion.complete.complete.input9",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"invoke.completion.complete.complete.input9\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "freeze": {
+     "sha256": "6c3a31be2348d444d6779af1ca17760051fc96cb99052fa6f33ecf165424bd3f",
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "frozen_at": "2026-12-03T06:34:24.658620+00:00",
+     "inputs_sha256": "1bbc6744e65f3cd14480c5a40ba9e4984e4f49a631a9365267012a57af3e79c8",
+     "inputs": {
+      "title_chars": 0,
+      "body_chars": 0,
+      "base_files": {
+       "invoke/completion/complete.py": "8f74efda836b2b2b901cf8b9b5abc0518379be8f2fe2f001365fd3f6dff460e6",
+       "invoke/program.py": "6bbdff7de79c7593fc126e9562416eb0c1ff39c4115d3380dc67b8c77ef3a5eb"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-03T06:34:24.857944+00:00"
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+    "probe_changed_line_coverage": {
+     "status": "not measured",
+     "why": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate",
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate"
+    }
+   }
+  ],
+  "summary": {
+   "labels": [
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "proven",
+    "proven"
+   ],
+   "flagged": [
+    {
+     "probe": "model-c3-probe",
+     "name": "c3.has_A",
+     "label": "needs_human",
+     "claim": "C3"
+    },
+    {
+     "probe": "model-c3-probe",
+     "name": "c3.has_B",
+     "label": "needs_human",
+     "claim": "C3"
+    },
+    {
+     "probe": "model-c3-probe",
+     "name": "c3.lines",
+     "label": "needs_human",
+     "claim": "C3"
+    },
+    {
+     "probe": "model-c3-probe",
+     "name": "c3.output",
+     "label": "needs_human",
+     "claim": "C3"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.attached.has_A",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.attached.has_B",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.attached.lines",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.attached.output",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.attached.works",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.equals.has_A",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.equals.has_B",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.equals.lines",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.equals.output",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.equals.works",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.spaced.has_A",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.spaced.has_B",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.spaced.lines",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.spaced.output",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c4-probe",
+     "name": "c4.spaced.works",
+     "label": "needs_human",
+     "claim": "C4"
+    },
+    {
+     "probe": "model-c5-probe",
+     "name": "c5.has_A",
+     "label": "needs_human",
+     "claim": "C5"
+    },
+    {
+     "probe": "model-c5-probe",
+     "name": "c5.has_B",
+     "label": "needs_human",
+     "claim": "C5"
+    },
+    {
+     "probe": "model-c5-probe",
+     "name": "c5.has_C",
+     "label": "needs_human",
+     "claim": "C5"
+    },
+    {
+     "probe": "model-c5-probe",
+     "name": "c5.lines",
+     "label": "needs_human",
+     "claim": "C5"
+    },
+    {
+     "probe": "model-c5-probe",
+     "name": "c5.output",
+     "label": "needs_human",
+     "claim": "C5"
+    }
+   ],
+   "proven_claims": [
+    "C6"
+   ],
+   "reason": "probe: 24 observation(s) need attention: c3.has_A does not differ although the claim says it does (C3); c3.has_B does not differ although the claim says it does (C3); c3.lines does not differ although the claim says it does (C3); c3.output does not differ although the claim says it does (C3); probe: claim(s) C6 proven; uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "not measured",
+  "side": "main",
+  "probes": {
+   "model-c3-probe": {
+    "status": null,
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": null
+   },
+   "model-c4-probe": {
+    "status": null,
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": null
+   },
+   "model-c5-probe": {
+    "status": null,
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": null
+   },
+   "model-c6-probe": {
+    "status": null,
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": null
+   },
+   "diff-api": {
+    "status": "not measured",
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "diff-api"
+  ]
+ },
+ "verdict": "needs_attention",
+ "reason": "probe: 24 observation(s) need attention: c3.has_A does not differ although the claim says it does (C3); c3.has_B does not differ although the claim says it does (C3); c3.lines does not differ although the claim says it does (C3); c3.output does not differ although the claim says it does (C3); probe model-c3-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c4-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c5-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c6-probe has no measured line coverage (no coverage data); it does not count as covering the change; tests: 312 test(s) ran on main, 349 on the PR; 0 new test(s) pass, 203 unchanged (5 of them skipped on both sides); 114 test failure(s) pre-existing and identical on both sides; Limitation: tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-c foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection=foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-cfoo], tests/completion.py::ShellCompletion::collection_in_completion_input_does_not_require_default_tasks, tests/completion.py::ShellCompletion::collection_input_allows_other_core_flags, tests/completion.py::ShellCompletion::partial_flag_keeps_collection_from_completion_input, tests/completion.py::ShellCompletion::incomplete_core_flag_keeps_collection_from_completion_input (+29 more) did not run on the base. They are not a new pass, and this result does not cover them.",
+ "cross_run_collected_files": [
+  "tests/completion.py"
+ ],
+ "comparison": {
+  "same": 317,
+  "same_skipped_both": 5,
+  "regressions": [],
+  "fixed": [],
+  "new_tests_passing": 0,
+  "new_tests_passing_ids": [],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [
+   "tests.runners.Local_.env::uses_execve_for_pty_True",
+   "tests.runners.Local_.get_pid::is_top_level_pid_when_using_pty",
+   "tests.runners.Local_.pty.fallback::can_be_overridden_by_config",
+   "tests.runners.Local_.pty.fallback::can_be_overridden_by_kwarg",
+   "tests.runners.Local_.pty.fallback::overridden_fallback_affects_result_pty_value",
+   "tests.runners.Local_.pty::WTERMSIG_result_turned_negative_to_match_subprocess",
+   "tests.runners.Local_.pty::non_spurious_OSErrors_bubble_up",
+   "tests.runners.Local_.pty::other_spurious_OSErrors_handled_gracefully",
+   "tests.runners.Local_.pty::pty_is_set_to_controlling_terminal_size",
+   "tests.runners.Local_.pty::pty_uses_WEXITSTATUS_if_WIFEXITED",
+   "tests.runners.Local_.pty::pty_uses_WTERMSIG_if_WIFSIGNALED",
+   "tests.runners.Local_.pty::spurious_OSErrors_handled_gracefully",
+   "tests.runners.Local_.pty::stop_mutes_errors_on_pty_close",
+   "tests.runners.Local_.pty::when_pty_True_we_use_pty_fork_and_os_exec",
+   "tests.runners.Local_.shell::defaults_to_bash_or_cmdexe_when_pty_True",
+   "tests.runners.Local_.shell::may_be_overridden_when_pty_True",
+   "tests.runners.Runner_.character_buffered_stdin::setcbreak_called_on_tty_stdins",
+   "tests.runners.Runner_.character_buffered_stdin::setcbreak_not_called_if_process_not_foregrounded",
+   "tests.runners.Runner_.character_buffered_stdin::setcbreak_not_called_if_terminal_seems_already_cbroken",
+   "tests.runners.Runner_.character_buffered_stdin::tty_stdins_have_settings_restored_by_default",
+   "tests.runners.Runner_.character_buffered_stdin::tty_stdins_have_settings_restored_on_KeyboardInterrupt",
+   "tests.runners.Runner_.command_echoing::enabled_via_config",
+   "tests.runners.Runner_.command_echoing::enabled_via_kwarg",
+   "tests.runners.Runner_.command_echoing::kwarg_beats_config",
+   "tests.runners.Runner_.command_echoing::off_by_default",
+   "tests.runners.Runner_.command_echoing::uses_ansi_bold",
+   "tests.runners.Runner_.command_echoing::uses_custom_format",
+   "tests.runners.Runner_.encoding::defaults_to_encoding_method_result",
+   "tests.runners.Runner_.encoding::honors_config",
+   "tests.runners.Runner_.env::config_can_be_used",
+   "tests.runners.Runner_.env::defaults_to_os_environ",
+   "tests.runners.Runner_.env::kwarg_wins_over_config",
+   "tests.runners.Runner_.env::replaces_when_replace_env_True",
+   "tests.runners.Runner_.env::updates_when_dict_given",
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_repr::similar_to_just_the_result_repr",
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_str::displays_command_and_exit_code_by_default",
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_str::displays_tails_of_streams_only_when_hidden",
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_str::does_not_display_stderr_when_pty_True",
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_str::explicit_hidden_stream_tail_display",
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_str::pty_stderr_message_wins_over_hidden_stderr",
+   "tests.runners.Runner_.failure_handling.reason::is_None_for_regular_nonzero_exits",
+   "tests.runners.Runner_.failure_handling.reason::is_exception_when_WatcherError_raised_internally",
+   "tests.runners.Runner_.failure_handling.wrapped_result.shell_exit_failure::exited_is_integer",
+   "tests.runners.Runner_.failure_handling.wrapped_result.shell_exit_failure::ok_bool_etc_are_falsey",
+   "tests.runners.Runner_.failure_handling.wrapped_result.shell_exit_failure::stringrep_notes_exit_status",
+   "tests.runners.Runner_.failure_handling.wrapped_result.watcher_failure::exited_is_None",
+   "tests.runners.Runner_.failure_handling.wrapped_result.watcher_failure::ok_and_bool_still_are_falsey",
+   "tests.runners.Runner_.failure_handling.wrapped_result.watcher_failure::stringrep_lacks_exit_status",
+   "tests.runners.Runner_.failure_handling.wrapped_result::most_attrs_are_always_present",
+   "tests.runners.Runner_.failure_handling::fast_failures",
+   "tests.runners.Runner_.failure_handling::non_1_return_codes_still_act_as_failure",
+   "tests.runners.Runner_.get_pid::returns_None_by_default",
+   "tests.runners.Runner_.hide::honors_config",
+   "tests.runners.Runner_.hide::kwarg_beats_config",
+   "tests.runners.Runner_.output_hiding::False_hides_nothing",
+   "tests.runners.Runner_.output_hiding::None_hides_nothing",
+   "tests.runners.Runner_.output_hiding::True_hides_everything",
+   "tests.runners.Runner_.output_hiding::accepts_stderr_alias_for_err",
+   "tests.runners.Runner_.output_hiding::accepts_stdout_alias_for_out",
+   "tests.runners.Runner_.output_hiding::both_hides_everything",
+   "tests.runners.Runner_.output_hiding::does_not_affect_capturing",
+   "tests.runners.Runner_.output_hiding::err_only_hides_stderr",
+   "tests.runners.Runner_.output_hiding::out_only_hides_stdout",
+   "tests.runners.Runner_.output_hiding::overrides_echoing",
+   "tests.runners.Runner_.output_stream_handling::writes_and_flushes_to_stderr",
+   "tests.runners.Runner_.output_stream_handling::writes_and_flushes_to_stdout",
+   "tests.runners.Runner_.output_stream_overrides::err_can_be_overridden",
+   "tests.runners.Runner_.output_stream_overrides::err_defaults_to_sys_stderr",
+   "tests.runners.Runner_.output_stream_overrides::out_can_be_overridden",
+   "tests.runners.Runner_.output_stream_overrides::out_defaults_to_sys_stdout",
+   "tests.runners.Runner_.output_stream_overrides::overridden_err_is_never_hidden",
+   "tests.runners.Runner_.output_stream_overrides::overridden_out_is_never_hidden",
+   "tests.runners.Runner_.output_stream_overrides::pty_defaults_to_sys",
+   "tests.runners.Runner_.output_stream_overrides::pty_out_can_be_overridden",
+   "tests.runners.Runner_.pty::honors_config",
+   "tests.runners.Runner_.pty::kwarg_beats_config",
+   "tests.runners.Runner_.pty::pty_defaults_to_off",
+   "tests.runners.Runner_.return_value::command_executed",
+   "tests.runners.Runner_.return_value::failed_attr_indicates_failure",
+   "tests.runners.Runner_.return_value::failed_attr_indicates_success",
+   "tests.runners.Runner_.return_value::hide_param_exposed_and_normalized",
+   "tests.runners.Runner_.return_value::ok_attr_indicates_failure",
+   "tests.runners.Runner_.return_value::ok_attr_indicates_success",
+   "tests.runners.Runner_.return_value::return_code",
+   "tests.runners.Runner_.return_value::shell_used",
+   "tests.runners.Runner_.return_value::stderr_attribute_contains_stderr",
+   "tests.runners.Runner_.return_value::stdout_attribute_contains_stdout",
+   "tests.runners.Runner_.return_value::whether_pty_was_used",
+   "tests.runners.Runner_.send_interrupt::called_on_KeyboardInterrupt",
+   "tests.runners.Runner_.send_interrupt::sends_escape_byte_sequence",
+   "tests.runners.Runner_.shell::defaults_to_bash_or_cmdexe_when_pty_False",
+   "tests.runners.Runner_.shell::defaults_to_bash_or_cmdexe_when_pty_True",
+   "tests.runners.Runner_.shell::kwarg_beats_config",
+   "tests.runners.Runner_.shell::may_be_configured",
+   "tests.runners.Runner_.shell::may_be_overridden",
+   "tests.runners.Runner_.threading::errors_within_io_thread_body_bubble_up",
+   "tests.runners.Runner_.threading::io_thread_errors_str_has_details",
+   "tests.runners.Runner_.timeout::kwarg_wins_over_config",
+   "tests.runners.Runner_.timeout::raises_CommandTimedOut_with_timeout_info",
+   "tests.runners.Runner_.timeout::run_kwarg_honored",
+   "tests.runners.Runner_.timeout::start_timer_called_with_config_value",
+   "tests.runners.Runner_.warn::does_not_apply_to_timeout_errors",
+   "tests.runners.Runner_.warn::does_not_apply_to_watcher_errors",
+   "tests.runners.Runner_.warn::honors_config",
+   "tests.runners.Runner_.warn::kwarg_beats_config",
+   "tests.runners.Runner_.watchers::both_out_and_err_are_scanned",
+   "tests.runners.Runner_.watchers::chunk_sizes_smaller_than_patterns_still_work_ok",
+   "tests.runners.Runner_.watchers::honors_watchers_config_option",
+   "tests.runners.Runner_.watchers::kwarg_overrides_config",
+   "tests.runners.Runner_.watchers::multiple_hits_yields_multiple_responses",
+   "tests.runners.Runner_.watchers::multiple_patterns_across_both_streams",
+   "tests.runners.Runner_.watchers::multiple_patterns_works_as_expected",
+   "tests.runners.Runner_.watchers::nothing_is_written_to_stdin_by_default",
+   "tests.runners.Runner_.watchers::watchers_responses_get_written_to_proc_stdin"
+  ],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "failure_signatures": {
+   "tests.runners.Local_.env::uses_execve_for_pty_True": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Local_.get_pid::is_top_level_pid_when_using_pty": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Local_.pty.fallback::can_be_overridden_by_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "OSError"
+    ]
+   },
+   "tests.runners.Local_.pty.fallback::can_be_overridden_by_kwarg": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "OSError"
+    ]
+   },
+   "tests.runners.Local_.pty.fallback::overridden_fallback_affects_result_pty_value": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "OSError"
+    ]
+   },
+   "tests.runners.Local_.pty::WTERMSIG_result_turned_negative_to_match_subprocess": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Local_.pty::non_spurious_OSErrors_bubble_up": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "AssertionError",
+     "KeyError",
+     "OSError"
+    ]
+   },
+   "tests.runners.Local_.pty::other_spurious_OSErrors_handled_gracefully": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Local_.pty::pty_is_set_to_controlling_terminal_size": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Local_.pty::pty_uses_WEXITSTATUS_if_WIFEXITED": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Local_.pty::pty_uses_WTERMSIG_if_WIFSIGNALED": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Local_.pty::spurious_OSErrors_handled_gracefully": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Local_.pty::stop_mutes_errors_on_pty_close": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Local_.pty::when_pty_True_we_use_pty_fork_and_os_exec": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Local_.shell::defaults_to_bash_or_cmdexe_when_pty_True": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Local_.shell::may_be_overridden_when_pty_True": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "FileNotFoundError"
+    ]
+   },
+   "tests.runners.Runner_.character_buffered_stdin::setcbreak_called_on_tty_stdins": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.character_buffered_stdin::setcbreak_not_called_if_process_not_foregrounded": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.character_buffered_stdin::setcbreak_not_called_if_terminal_seems_already_cbroken": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.character_buffered_stdin::tty_stdins_have_settings_restored_by_default": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.character_buffered_stdin::tty_stdins_have_settings_restored_on_KeyboardInterrupt": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.command_echoing::enabled_via_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.command_echoing::enabled_via_kwarg": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.command_echoing::kwarg_beats_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.command_echoing::off_by_default": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.command_echoing::uses_ansi_bold": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.command_echoing::uses_custom_format": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.encoding::defaults_to_encoding_method_result": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.encoding::honors_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.env::config_can_be_used": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.env::defaults_to_os_environ": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.env::kwarg_wins_over_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.env::replaces_when_replace_env_True": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.env::updates_when_dict_given": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_repr::similar_to_just_the_result_repr": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_str::displays_command_and_exit_code_by_default": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_str::displays_tails_of_streams_only_when_hidden": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_str::does_not_display_stderr_when_pty_True": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_str::explicit_hidden_stream_tail_display": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.UnexpectedExit_str::pty_stderr_message_wins_over_hidden_stderr": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.reason::is_None_for_regular_nonzero_exits": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.reason::is_exception_when_WatcherError_raised_internally": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.wrapped_result.shell_exit_failure::exited_is_integer": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.wrapped_result.shell_exit_failure::ok_bool_etc_are_falsey": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.wrapped_result.shell_exit_failure::stringrep_notes_exit_status": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.wrapped_result.watcher_failure::exited_is_None": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.wrapped_result.watcher_failure::ok_and_bool_still_are_falsey": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.wrapped_result.watcher_failure::stringrep_lacks_exit_status": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling.wrapped_result::most_attrs_are_always_present": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling::fast_failures": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.failure_handling::non_1_return_codes_still_act_as_failure": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.get_pid::returns_None_by_default": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.hide::honors_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.hide::kwarg_beats_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_hiding::False_hides_nothing": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_hiding::None_hides_nothing": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_hiding::True_hides_everything": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_hiding::accepts_stderr_alias_for_err": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_hiding::accepts_stdout_alias_for_out": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_hiding::both_hides_everything": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_hiding::does_not_affect_capturing": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_hiding::err_only_hides_stderr": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_hiding::out_only_hides_stdout": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_hiding::overrides_echoing": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_stream_handling::writes_and_flushes_to_stderr": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_stream_handling::writes_and_flushes_to_stdout": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_stream_overrides::err_can_be_overridden": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_stream_overrides::err_defaults_to_sys_stderr": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_stream_overrides::out_can_be_overridden": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_stream_overrides::out_defaults_to_sys_stdout": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_stream_overrides::overridden_err_is_never_hidden": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_stream_overrides::overridden_out_is_never_hidden": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_stream_overrides::pty_defaults_to_sys": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.output_stream_overrides::pty_out_can_be_overridden": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.pty::honors_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.pty::kwarg_beats_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.pty::pty_defaults_to_off": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.return_value::command_executed": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.return_value::failed_attr_indicates_failure": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.return_value::failed_attr_indicates_success": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.return_value::hide_param_exposed_and_normalized": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.return_value::ok_attr_indicates_failure": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.return_value::ok_attr_indicates_success": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.return_value::return_code": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.return_value::shell_used": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.return_value::stderr_attribute_contains_stderr": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.return_value::stdout_attribute_contains_stdout": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.return_value::whether_pty_was_used": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.send_interrupt::called_on_KeyboardInterrupt": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.send_interrupt::sends_escape_byte_sequence": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.shell::defaults_to_bash_or_cmdexe_when_pty_False": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.shell::defaults_to_bash_or_cmdexe_when_pty_True": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.shell::kwarg_beats_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.shell::may_be_configured": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.shell::may_be_overridden": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.threading::errors_within_io_thread_body_bubble_up": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "AssertionError"
+    ]
+   },
+   "tests.runners.Runner_.threading::io_thread_errors_str_has_details": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "OSError"
+    ]
+   },
+   "tests.runners.Runner_.timeout::kwarg_wins_over_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.timeout::raises_CommandTimedOut_with_timeout_info": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.timeout::run_kwarg_honored": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.timeout::start_timer_called_with_config_value": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.warn::does_not_apply_to_timeout_errors": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.warn::does_not_apply_to_watcher_errors": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.warn::honors_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.warn::kwarg_beats_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.watchers::both_out_and_err_are_scanned": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.watchers::chunk_sizes_smaller_than_patterns_still_work_ok": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.watchers::honors_watchers_config_option": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.watchers::kwarg_overrides_config": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.watchers::multiple_hits_yields_multiple_responses": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.watchers::multiple_patterns_across_both_streams": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.watchers::multiple_patterns_works_as_expected": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.watchers::nothing_is_written_to_stdin_by_default": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   },
+   "tests.runners.Runner_.watchers::watchers_responses_get_written_to_proc_stdin": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ThreadException"
+    ]
+   }
+  },
+  "executed": {
+   "main": 312,
+   "pr": 349
+  },
+  "messages": {},
+  "base_error_signatures": [],
+  "collected_test_files": [
+   "tests/completion.py"
+  ],
+  "base_new_tests": {
+   "ids": [
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection foo]",
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection=foo]",
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-c foo]",
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-cfoo]",
+    "tests/completion.py::ShellCompletion::collection_in_completion_input_does_not_require_default_tasks",
+    "tests/completion.py::ShellCompletion::collection_input_allows_other_core_flags",
+    "tests/completion.py::ShellCompletion::explicit_collection_takes_precedence_over_completion_input",
+    "tests/completion.py::ShellCompletion::incomplete_core_flag_keeps_collection_from_completion_input",
+    "tests/completion.py::ShellCompletion::incomplete_escape_remains_invalid_completion_input",
+    "tests/completion.py::ShellCompletion::incomplete_quote_keeps_collection_from_completion_input",
+    "tests/completion.py::ShellCompletion::partial_flag_keeps_collection_from_completion_input",
+    "tests/completion.py::ShellCompletion::task_collection_flag_does_not_select_a_collection"
+   ],
+   "passed_on_base": [],
+   "failed_on_base": [],
+   "not_collected": [
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection foo]",
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection=foo]",
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-c foo]",
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-cfoo]",
+    "tests/completion.py::ShellCompletion::collection_in_completion_input_does_not_require_default_tasks",
+    "tests/completion.py::ShellCompletion::collection_input_allows_other_core_flags",
+    "tests/completion.py::ShellCompletion::explicit_collection_takes_precedence_over_completion_input",
+    "tests/completion.py::ShellCompletion::incomplete_core_flag_keeps_collection_from_completion_input",
+    "tests/completion.py::ShellCompletion::incomplete_escape_remains_invalid_completion_input",
+    "tests/completion.py::ShellCompletion::incomplete_quote_keeps_collection_from_completion_input",
+    "tests/completion.py::ShellCompletion::partial_flag_keeps_collection_from_completion_input",
+    "tests/completion.py::ShellCompletion::task_collection_flag_does_not_select_a_collection"
+   ],
+   "collection_failed": [],
+   "discovery_empty": [],
+   "shared_ids": [
+    "tests/completion.py::CompletionScriptPrinter::only_accepts_certain_shells",
+    "tests/completion.py::CompletionScriptPrinter::prints_for_custom_binary_names",
+    "tests/completion.py::CompletionScriptPrinter::default_binary_names_is_completing_argv_0",
+    "tests/completion.py::CompletionScriptPrinter::bash_works",
+    "tests/completion.py::CompletionScriptPrinter::fish_works",
+    "tests/completion.py::ShellCompletion::no_input_means_just_task_names",
+    "tests/completion.py::ShellCompletion::custom_binary_name_completes",
+    "tests/completion.py::ShellCompletion::aliased_custom_binary_name_completes",
+    "tests/completion.py::ShellCompletion::no_input_with_no_tasks_yields_empty_response",
+    "tests/completion.py::ShellCompletion::task_name_completion_includes_aliases",
+    "tests/completion.py::ShellCompletion::top_level_with_dash_means_core_options",
+    "tests/completion.py::ShellCompletion::bare_double_dash_shows_only_long_core_options",
+    "tests/completion.py::ShellCompletion::task_names_only_complete_other_task_names",
+    "tests/completion.py::ShellCompletion::task_name_completion_includes_tasks_already_seen",
+    "tests/completion.py::ShellCompletion::per_task_flags_complete_with_single_dashes",
+    "tests/completion.py::ShellCompletion::per_task_flags_complete_with_double_dashes",
+    "tests/completion.py::ShellCompletion::flag_completion_includes_inverse_booleans",
+    "tests/completion.py::ShellCompletion::tasks_with_positional_args_complete_with_flags",
+    "tests/completion.py::ShellCompletion::core_flags_taking_values_have_no_completion_output",
+    "tests/completion.py::ShellCompletion::per_task_flags_taking_values_have_no_completion_output",
+    "tests/completion.py::ShellCompletion::core_bool_flags_have_task_name_completion",
+    "tests/completion.py::ShellCompletion::per_task_bool_flags_have_task_name_completion",
+    "tests/completion.py::ShellCompletion::core_partial_or_invalid_flags_print_all_flags",
+    "tests/completion.py::ShellCompletion::per_task_partial_or_invalid_flags_print_all_flags",
+    "tests/completion.py::ShellCompletion::completion_given_parser_by_program"
+   ],
+   "not_executed": [
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-c foo]",
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection foo]",
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection=foo]",
+    "tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-cfoo]",
+    "tests/completion.py::ShellCompletion::collection_in_completion_input_does_not_require_default_tasks",
+    "tests/completion.py::ShellCompletion::collection_input_allows_other_core_flags",
+    "tests/completion.py::ShellCompletion::partial_flag_keeps_collection_from_completion_input",
+    "tests/completion.py::ShellCompletion::incomplete_core_flag_keeps_collection_from_completion_input",
+    "tests/completion.py::ShellCompletion::explicit_collection_takes_precedence_over_completion_input",
+    "tests/completion.py::ShellCompletion::task_collection_flag_does_not_select_a_collection",
+    "tests/completion.py::ShellCompletion::incomplete_quote_keeps_collection_from_completion_input",
+    "tests/completion.py::ShellCompletion::incomplete_escape_remains_invalid_completion_input",
+    "tests/completion.py::CompletionScriptPrinter::only_accepts_certain_shells",
+    "tests/completion.py::CompletionScriptPrinter::prints_for_custom_binary_names",
+    "tests/completion.py::CompletionScriptPrinter::default_binary_names_is_completing_argv_0",
+    "tests/completion.py::CompletionScriptPrinter::bash_works",
+    "tests/completion.py::CompletionScriptPrinter::fish_works",
+    "tests/completion.py::ShellCompletion::no_input_means_just_task_names",
+    "tests/completion.py::ShellCompletion::custom_binary_name_completes",
+    "tests/completion.py::ShellCompletion::aliased_custom_binary_name_completes",
+    "tests/completion.py::ShellCompletion::no_input_with_no_tasks_yields_empty_response",
+    "tests/completion.py::ShellCompletion::task_name_completion_includes_aliases",
+    "tests/completion.py::ShellCompletion::top_level_with_dash_means_core_options",
+    "tests/completion.py::ShellCompletion::bare_double_dash_shows_only_long_core_options",
+    "tests/completion.py::ShellCompletion::task_names_only_complete_other_task_names",
+    "tests/completion.py::ShellCompletion::task_name_completion_includes_tasks_already_seen",
+    "tests/completion.py::ShellCompletion::per_task_flags_complete_with_single_dashes",
+    "tests/completion.py::ShellCompletion::per_task_flags_complete_with_double_dashes",
+    "tests/completion.py::ShellCompletion::flag_completion_includes_inverse_booleans",
+    "tests/completion.py::ShellCompletion::tasks_with_positional_args_complete_with_flags",
+    "tests/completion.py::ShellCompletion::core_flags_taking_values_have_no_completion_output",
+    "tests/completion.py::ShellCompletion::per_task_flags_taking_values_have_no_completion_output",
+    "tests/completion.py::ShellCompletion::core_bool_flags_have_task_name_completion",
+    "tests/completion.py::ShellCompletion::per_task_bool_flags_have_task_name_completion",
+    "tests/completion.py::ShellCompletion::core_partial_or_invalid_flags_print_all_flags",
+    "tests/completion.py::ShellCompletion::per_task_partial_or_invalid_flags_print_all_flags",
+    "tests/completion.py::ShellCompletion::completion_given_parser_by_program"
+   ],
+   "reproduced": false,
+   "environment_limits": []
+  }
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "pytest exit 1; 114 failure(s)/error(s) pre-existing and identical on both sides"
+ },
+ "collection_limitation": "Limitation: tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-c foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection=foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-cfoo], tests/completion.py::ShellCompletion::collection_in_completion_input_does_not_require_default_tasks, tests/completion.py::ShellCompletion::collection_input_allows_other_core_flags, tests/completion.py::ShellCompletion::partial_flag_keeps_collection_from_completion_input, tests/completion.py::ShellCompletion::incomplete_core_flag_keeps_collection_from_completion_input (+29 more) did not run on the base. They are not a new pass, and this result does not cover them.",
+ "verdict_before_coverage_gate": "needs_attention",
+ "reason_before_coverage_gate": "probe: 24 observation(s) need attention: c3.has_A does not differ although the claim says it does (C3); c3.has_B does not differ although the claim says it does (C3); c3.lines does not differ although the claim says it does (C3); c3.output does not differ although the claim says it does (C3); probe model-c3-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c4-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c5-probe has no measured line coverage (no coverage data); it does not count as covering the change; probe model-c6-probe has no measured line coverage (no coverage data); it does not count as covering the change; tests: 312 test(s) ran on main, 349 on the PR; 0 new test(s) pass, 203 unchanged (5 of them skipped on both sides); 114 test failure(s) pre-existing and identical on both sides; Limitation: tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-c foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[--collection=foo], tests/completion.py::ShellCompletion::collection_can_come_from_completion_input[-cfoo], tests/completion.py::ShellCompletion::collection_in_completion_input_does_not_require_default_tasks, tests/completion.py::ShellCompletion::collection_input_allows_other_core_flags, tests/completion.py::ShellCompletion::partial_flag_keeps_collection_from_completion_input, tests/completion.py::ShellCompletion::incomplete_core_flag_keeps_collection_from_completion_input (+29 more) did not run on the base. They are not a new pass, and this result does not cover them.",
+ "changed_lines_total": 20,
+ "changed_lines_covered": 3,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "lower",
+  "note": "3 of 20 changed executable line(s) ran (15%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "invoke/completion/complete.py",
+   "invoke/program.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "sites/www/changelog.rst",
+   "tests/completion.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 143.6,
+  "tests": 15.0
+ },
+ "cost": {
+  "ai_calls": 2,
+  "failed_ai_calls": 0,
+  "input_tokens": 12384,
+  "output_tokens": 16522,
+  "thinking_tokens": 12207,
+  "cost_usd": 0.018585,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.018585,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 143.6,
+   "tests": 15.0
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.009573,
+  "total_cost_usd": 0.028158,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-03/748f814/invoke-1104"
+ }
+}
