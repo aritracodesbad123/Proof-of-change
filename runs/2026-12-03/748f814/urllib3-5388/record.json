@@ -1,0 +1,647 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-urllib3-urllib3-5388-924f136b2df8-2026-12-03",
+ "date_ist": "2026-12-03 11:50 IST",
+ "run_date": "2026-12-03",
+ "who": "ops/daily_run.py",
+ "repo": "urllib3/urllib3",
+ "library": "urllib3",
+ "pr": {
+  "repo": "urllib3/urllib3",
+  "number": 5388,
+  "url": "https://github.com/urllib3/urllib3/pull/5388",
+  "title": "Reject decode-mode switches in read_chunked before consuming body data.",
+  "base_sha": "90afd7d87cb348c16094cc24493971324be928a0",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "924f136b2df8be87792c230248bdffbdb65a44e8",
+  "merge_commit": "f9b3321588f604b4ae15d00631b824d3faa14120",
+  "tested_main_sha": "90afd7d87cb348c16094cc24493971324be928a0",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "Giriprasada",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-02T16:29:01Z",
+ "updated_at_ist": "2026-12-02 21:59 IST",
+ "ci_state": "passing",
+ "ci_detail": "37 check runs completed without failure",
+ "tested_at_ist": "2026-12-03 11:50 IST",
+ "files": {
+  "all": [
+   "changelog/+read-chunked-decode-toggle.bugfix.rst",
+   "src/urllib3/response.py",
+   "test/test_response.py",
+   "test/with_dummyserver/test_socketlevel.py"
+  ],
+  "package_py": [
+   "src/urllib3/response.py"
+  ],
+  "compiled": [],
+  "other": [
+   "changelog/+read-chunked-decode-toggle.bugfix.rst",
+   "test/test_response.py",
+   "test/with_dummyserver/test_socketlevel.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: test/test_response.py, test/with_dummyserver/test_socketlevel.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 353,
+   "failed": 0,
+   "error": 0,
+   "skipped": 59,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 5.2,
+   "pytest_summary": "353 passed, 59 skipped, 160 warnings in 3.74s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 363,
+   "failed": 0,
+   "error": 0,
+   "skipped": 59,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 5.2,
+   "pytest_summary": "363 passed, 59 skipped, 163 warnings in 3.76s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 353,
+   "failed": 0,
+   "error": 0,
+   "skipped": 59,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 5.3,
+   "pytest_summary": "353 passed, 59 skipped, 160 warnings in 3.90s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 363,
+   "failed": 0,
+   "error": 0,
+   "skipped": 59,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 5.3,
+   "pytest_summary": "363 passed, 59 skipped, 163 warnings in 3.85s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 353,
+   "failed": 0,
+   "error": 0,
+   "skipped": 59,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 5.3,
+   "pytest_summary": "353 passed, 59 skipped, 160 warnings in 3.80s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 363,
+   "failed": 0,
+   "error": 0,
+   "skipped": 59,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 5.2,
+   "pytest_summary": "363 passed, 59 skipped, 163 warnings in 3.75s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "urllib3-5388/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 4,
+  "changed_lines_covered": 4,
+  "files": [
+   {
+    "file": "src/urllib3/response.py",
+    "changed_lines_total": 4,
+    "changed_lines_covered": 4
+   }
+  ],
+  "seconds": 7.6,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "924f136b2df8be87792c230248bdffbdb65a44e8",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "model_provider_fallback": "the AI answered but no probe was usable, so only fixed probes ran",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 11.7 GB (of 15.6 GB).",
+   "Setup check: free disk 86.8 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: urllib3 python setup install instructions https://github.com/urllib3/urllib3 site:github.com/urllib3/urllib3",
+   "Query: urllib3 python documentation install https://github.com/urllib3/urllib3 site:github.com/urllib3/urllib3",
+   "Query: urllib3 python install requirements https://pypi.org/project/urllib3/ https://github.com/urllib3/urllib3 site:pypi.org",
+   "Source: urllib3/pyproject.toml at main \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/blob/main/pyproject.toml",
+   "Source: Client Challenge \u2014 https://pypi.org/project/urllib3/",
+   "Source: urllib3/docs/user-guide.rst at main \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/blob/main/docs/user-guide.rst",
+   "Source: urllib3 installation requires setuptools >= 36.2.5 \u00b7 Issue #1753 \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/issues/1753",
+   "Source: urllib3/docs/contributing.rst at main \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/blob/main/docs/contributing.rst",
+   "Source: Localization of The Urllib3 Documentation \u00b7 Issue #4951 \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/issues/4951",
+   "Source: PyPI recent updates for urllib3 \u2014 https://pypi.org/rss/project/urllib3/releases.xml",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: install trustme>=1.2.1 (listed in the test extra) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.10",
+   "Setup plan: refused setuptools: its PyPI page does not link to this GitHub repository",
+   "Installed trustme 1.2.1 from pyproject (listed in the test extra) on main and pr."
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.md",
+   "noxfile.py",
+   "setup.cfg",
+   ".github/workflows/lint.yml",
+   ".github/workflows/changelog.yml",
+   ".github/workflows/scorecards.yml",
+   ".github/workflows/codeql.yml",
+   ".github/workflows/ci.yml",
+   ".github/workflows/publish.yml",
+   ".github/workflows/downstream.yml",
+   "docs/contributing.rst",
+   "docs/Makefile",
+   "changelog/README.rst"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "trustme>=1.2.1",
+     "name": "trustme",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "trustme>=1.2.1"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.10"
+   },
+   "system": [],
+   "refused": [
+    {
+     "name": "setuptools",
+     "reason": "its PyPI page does not link to this GitHub repository"
+    }
+   ],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 1 setup item(s) in the project's files and the web lookup. Refused: setuptools (its PyPI page does not link to this GitHub repository).",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.10",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: trustme>=1.2.1."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 1
+  },
+  "installs": [
+   {
+    "package": "trustme",
+    "requirement": "trustme>=1.2.1",
+    "version": "1.2.1",
+    "versions": {
+     "main": "1.2.1",
+     "pr": "1.2.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "90afd7d87cb348c16094cc24493971324be928a0",
+  "pr_sha": "f9b3321588f604b4ae15d00631b824d3faa14120",
+  "merge_commit": "f9b3321588f604b4ae15d00631b824d3faa14120",
+  "merge_parents": [
+   "90afd7d87cb348c16094cc24493971324be928a0",
+   "924f136b2df8be87792c230248bdffbdb65a44e8"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ 90afd7d87cb3 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit f9b3321588f6 (refs/pull/5388/merge) of head 924f136b2df8"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [
+   "probe 'probe1' rejected: empty probe: the code has no test statements (only imports, comments or a docstring)"
+  ],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "HTTPResponse.read_chunked previously rejected illegal decode_content switches only inside _decode(), after already advancing chunk state.",
+    "source_quote": "- `HTTPResponse.read_chunked()` rejected illegal `decode_content=True` \u2192 `False` switches only inside `_decode()`, after already advancing chunk state.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C2",
+    "text": "After the change, HTTPResponse.read_chunked resolves decode_content and raises RuntimeError before calling _update_chunk_length or _handle_chunk.",
+    "source_quote": "Mirror `#5344` (`read()`): resolve `decode_content`, then raise `RuntimeError` before `_update_chunk_length` / `_handle_chunk`.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C3",
+    "text": "The regression test asserts that chunk_left, the mock buffer, and the index remain unchanged after an illegal decode_content switch raises RuntimeError.",
+    "source_quote": "Strengthen the regression test to assert `chunk_left` / mock buffer / index are unchanged after the raise.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C6",
+    "text": "The change ensures that decode_content is resolved to self.decode_content, then an illegal switch raises immediately before entering the chunk read loop.",
+    "source_quote": "This change applies the same ordering to `read_chunked()`:\n1. Resolve `decode_content is None` to `self.decode_content`\n2. If `amt != 0` and `decode_content is False` and decoded content was already consumed, raise immediately\n3. Only then enter the chunk read loop",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [
+   {
+    "id": "C4",
+    "text": "Before the fix, a later read_chunked call with decode_content=False after having read decoded content would raise RuntimeError only after having already updated chunk_left and consumed bytes via _handle_chunk().",
+    "source_quote": "- After a caller had already read decoded chunked content with `decode_content=True`, a later `read_chunked(..., decode_content=False)` correctly raised `RuntimeError`, but only after `read_chunked()` had already:\n- updated `chunk_left`\n- consumed bytes from the underlying chunk buffer via `_handle_chunk()`",
+    "testable": false,
+    "expect": "base",
+    "base_description": true,
+    "rejected": "source_quote not found in the PR text"
+   },
+   {
+    "id": "C5",
+    "text": "Consequently, the chunked response stream was left partially advanced even though the call failed.",
+    "source_quote": "- That left the chunked response stream partially advanced even though the call failed.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true,
+    "rejected": "source_quote not found in the PR text"
+   }
+  ],
+  "model_parse_repairs": [
+   {
+    "attempt": 1,
+    "probe": "probe1",
+    "error": {
+     "message": "unexpected character after line continuation character",
+     "line": 1,
+     "offset": 13,
+     "code_line": "import json\\nfrom urllib3.response import HTTPResponse\\n\\nclass MockSocket:\\n    def __init__(self, data):\\n        self.data = data\\n        self.pos = 0\\n    \\n    def readline(self, size=None):\\n        if self.pos >= len(self.data):\\n            return b''\\n        end = self.pos\\n        while "
+    },
+    "outcome": "rejected: the repair stores under a key that cannot be read",
+    "counts": {
+     "before": {
+      "keys": 0,
+      "inputs": 0,
+      "read": "tokens"
+     },
+     "after": null
+    }
+   },
+   {
+    "attempt": 2,
+    "probe": "probe1",
+    "error": {
+     "message": "unexpected character after line continuation character",
+     "line": 1,
+     "offset": 13,
+     "code_line": "import json\\nfrom urllib3.response import HTTPResponse\\n\\nclass MockSocket:\\n    def __init__(self, data):\\n        self.data = data\\n        self.pos = 0\\n    \\n    def readline(self, size=None):\\n        if self.pos >= len(self.data):\\n            return b''\\n        end = self.pos\\n        while "
+    },
+    "outcome": "no fixed probe returned"
+   }
+  ],
+  "model_retried": {
+   "why": [
+    "code does not parse: unexpected character after line continuation character (line 1)"
+   ]
+  },
+  "model_unparseable_regeneration": {
+   "why": [
+    "empty probe: the code has no test statements (only imports, comments or a docstring)",
+    "empty probe: the code has no test statements (only imports, comments or a docstring)",
+    "empty probe: the code has no test statements (only imports, comments or a docstring)"
+   ],
+   "rejected": [
+    "c2-probe.rejected.py",
+    "c3-probe.rejected.py",
+    "c6-probe.rejected.py"
+   ],
+   "reply": "rejected-reply.json"
+  },
+  "diff_targets": [],
+  "frozen": []
+ },
+ "test_extras": [
+  "pytest-socket>=0.7.0",
+  "pytest-timeout>=2.3.1",
+  "pytest-memray>=1.11.0 ; python_full_version < '3.16' and implementation_name == 'cpython' and sys_platform != 'win32'",
+  "pytest-xdist>=3.8.0",
+  "pytest-pyodide>=0.58.4"
+ ],
+ "pr_side_started_at": "2026-12-03T06:25:03.483500+00:00",
+ "test_targets": {
+  "main": [
+   "test/test_response.py",
+   "test/with_dummyserver/test_socketlevel.py"
+  ],
+  "pr": [
+   "test/test_response.py",
+   "test/with_dummyserver/test_socketlevel.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "urllib3",
+   "expected": "90afd7d87cb348c16094cc24493971324be928a0",
+   "installed": "90afd7d87cb348c16094cc24493971324be928a0",
+   "ok": true
+  },
+  "pr": {
+   "dist": "urllib3",
+   "expected": "f9b3321588f604b4ae15d00631b824d3faa14120",
+   "installed": "f9b3321588f604b4ae15d00631b824d3faa14120",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-socket>=0.7.0",
+   "pytest-timeout>=2.3.1",
+   "pytest-memray>=1.11.0 ; python_full_version < '3.16' and implementation_name == 'cpython' and sys_platform != 'win32'",
+   "pytest-xdist>=3.8.0",
+   "pytest-pyodide>=0.58.4"
+  ],
+  "installed": true
+ },
+ "pytest_plugins_off": [
+  "asyncio"
+ ],
+ "plugin_retry": {
+  "detection_fired": true,
+  "kind": "startup",
+  "plugins": [
+   "asyncio"
+  ],
+  "plugin_list_read": true,
+  "plugin_list_why": "",
+  "flags": "-p no:asyncio",
+  "outcome": "worked",
+  "main_error": "",
+  "pr_error": ""
+ },
+ "collection_plugin_note": "Setup: pytest plugin asyncio was turned off. Pytest stopped at startup the same way on both sides, and the traceback pointed into that third-party plugin (AttributeError: module 'pytest' has no attribute 'pyodide_options_stack'). The tests were run again with the plugin turned off. This does not change how the verdict is chosen. Detection fired. Pytest stopped at startup the same way on both sides. Plugin chosen: asyncio. The installed pytest plugin list was read. Retry flags: -p no:asyncio. Outcome: worked.",
+ "base_head_sha": "90afd7d87cb348c16094cc24493971324be928a0",
+ "comparison": {
+  "same": 411,
+  "same_skipped_both": 59,
+  "regressions": [],
+  "fixed": [
+   "test.test_response.TestResponse::test_mock_gzipped_transfer_encoding_chunked_default_decode_content[True-False]",
+   "test.test_response.TestResponse::test_mock_gzipped_transfer_encoding_chunked_default_decode_content[True-True]",
+   "test.test_response.TestResponse::test_read_chunked_with_illegal_mix_decode_toggle[-1]",
+   "test.test_response.TestResponse::test_read_chunked_with_illegal_mix_decode_toggle[1]",
+   "test.test_response.TestResponse::test_read_chunked_with_illegal_mix_decode_toggle[None]",
+   "test.with_dummyserver.test_socketlevel.TestStream::test_read_chunked_decode_toggle_keeps_pooled_response[-1]",
+   "test.with_dummyserver.test_socketlevel.TestStream::test_read_chunked_decode_toggle_keeps_pooled_response[1]",
+   "test.with_dummyserver.test_socketlevel.TestStream::test_read_chunked_decode_toggle_keeps_pooled_response[None]"
+  ],
+  "new_tests_passing": 3,
+  "new_tests_passing_ids": [
+   "test.test_response.TestResponse::test_decode_rejects_mode_switch_after_decoded_content",
+   "test.test_response.TestResponse::test_mock_gzipped_transfer_encoding_chunked_default_decode_content[False-False]",
+   "test.test_response.TestResponse::test_mock_gzipped_transfer_encoding_chunked_default_decode_content[False-True]"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [
+   "test.test_response.TestResponse::test_read_chunked_with_illegal_mix_decode_toggle"
+  ],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 361,
+   "pr": 363
+  },
+  "messages": {},
+  "base_messages": {
+   "test.test_response.TestResponse::test_mock_gzipped_transfer_encoding_chunked_default_decode_content[True-False]": "AssertionError: assert b'\\x1f\\x8b\\x0...6\\x00\\x00\\x00' == b'foobar'",
+   "test.test_response.TestResponse::test_mock_gzipped_transfer_encoding_chunked_default_decode_content[True-True]": "AssertionError: assert b'\\x1f\\x8b\\x0...6\\x00\\x00\\x00' == b'foobar'",
+   "test.test_response.TestResponse::test_read_chunked_with_illegal_mix_decode_toggle[-1]": "AssertionError: assert None == 7",
+   "test.test_response.TestResponse::test_read_chunked_with_illegal_mix_decode_toggle[1]": "AssertionError: assert 6 == 7",
+   "test.test_response.TestResponse::test_read_chunked_with_illegal_mix_decode_toggle[None]": "AssertionError: assert None == 7",
+   "test.with_dummyserver.test_socketlevel.TestStream::test_read_chunked_decode_toggle_keeps_pooled_response[-1]": "AssertionError: assert not True",
+   "test.with_dummyserver.test_socketlevel.TestStream::test_read_chunked_decode_toggle_keeps_pooled_response[1]": "AssertionError: assert not True",
+   "test.with_dummyserver.test_socketlevel.TestStream::test_read_chunked_decode_toggle_keeps_pooled_response[None]": "AssertionError: assert not True"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "none",
+  "items": []
+ },
+ "probe_changed_line_coverage": {
+  "status": "no probes",
+  "probes": {}
+ },
+ "verdict": "could_not_verify",
+ "reason": "not fully verified: a replaced test was not run on the PR (1 test(s) removed from a test file the PR edits, with new passing tests added (replaced, not a finding); 8 test(s) fail on main and pass on the PR; 361 test(s) ran on main, 363 on the PR; 3 new test(s) pass, 411 unchanged (59 of them skipped on both sides))",
+ "verdict_before_coverage_gate": "could_not_verify",
+ "reason_before_coverage_gate": "not fully verified: a replaced test was not run on the PR (1 test(s) removed from a test file the PR edits, with new passing tests added (replaced, not a finding); 8 test(s) fail on main and pass on the PR; 361 test(s) ran on main, 363 on the PR; 3 new test(s) pass, 411 unchanged (59 of them skipped on both sides))",
+ "changed_lines_total": 4,
+ "changed_lines_covered": 4,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "4 of 4 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "src/urllib3/response.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "changelog/+read-chunked-decode-toggle.bugfix.rst",
+   "test/test_response.py",
+   "test/with_dummyserver/test_socketlevel.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 365.5,
+  "tests": 31.5
+ },
+ "cost": {
+  "ai_calls": 6,
+  "failed_ai_calls": 0,
+  "input_tokens": 71786,
+  "output_tokens": 64288,
+  "thinking_tokens": 60405,
+  "cost_usd": 0.079395,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.079395,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 365.5,
+   "tests": 31.5
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.024367,
+  "total_cost_usd": 0.103762,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-03/748f814/urllib3-5388"
+ }
+}

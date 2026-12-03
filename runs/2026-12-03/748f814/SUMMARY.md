@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-03 on 748f814
 
-15 report(s) in this folder: 1 need attention, 9 could not be verified, 5 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+16 report(s) in this folder: 1 need attention, 10 could not be verified, 5 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -14,6 +14,7 @@
 - **COULD NOT VERIFY**: pytest-dev/pytest#15209: Add notes about discarded mark/keyword expressions (#9121). Tests produced no results on both sides (collection failed; see pytest logs); probe model-p1 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count
 - **COULD NOT VERIFY**: pytest-dev/pytest#15364: Warn on impossible-to-match message pattern in filterwarnings. Install failed (1); see setup-main.log
 - **COULD NOT VERIFY**: psf/requests#6675: Fix utils functions with invalid ip/cidr inputs. Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 6 test(s) fail on main and pass on the PR; 2 test(s) re-parametrized (3 -> 3 ids); 560 test(s) ran on main, 560 on the PR; 3 new test(s) pass, 554 unchanged (15 of them skipped on both sides); 12 test failure(s) pre-existing and identical on both sides
+- **COULD NOT VERIFY**: urllib3/urllib3#5388: Reject decode-mode switches in read_chunked before consuming body data.. Not fully verified: a replaced test was not run on the PR (1 test(s) removed from a test file the PR edits, with new passing tests added (replaced, not a finding); 8 test(s) fail on main and pass on the PR; 361 test(s) ran on main, 363 on the PR; 3 new test(s) pass, 411 unchanged (59 of them skipped on both sides))
 
 ## All reports
 
@@ -29,6 +30,7 @@
 | COULD NOT VERIFY | pytest-dev/pytest#15209: Add notes about discarded mark/keyword expressions (#9121) | Tests produced no results on both sides (collection failed; see pytest logs); probe model-p1 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count | [PDF](pytest-15209/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15364: Warn on impossible-to-match message pattern in filterwarnings | Install failed (1); see setup-main.log | [PDF](pytest-15364/REPORT.pdf) |
 | COULD NOT VERIFY | psf/requests#6675: Fix utils functions with invalid ip/cidr inputs | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 6 test(s) fail on main and pass on the PR; 2 test(s) re-parametrized (3 -> 3 ids); 560 test(s) ran on main, 560 on the PR; 3 new test(s) pass, 554 unchanged (15 of them skipped on both sides); 12 test failure(s) pre-existing and identical on both sides | [PDF](requests-6675/REPORT.pdf) |
+| COULD NOT VERIFY | urllib3/urllib3#5388: Reject decode-mode switches in read_chunked before consuming body data. | Not fully verified: a replaced test was not run on the PR (1 test(s) removed from a test file the PR edits, with new passing tests added (replaced, not a finding); 8 test(s) fail on main and pass on the PR; 361 test(s) ran on main, 363 on the PR; 3 new test(s) pass, 411 unchanged (59 of them skipped on both sides)) | [PDF](urllib3-5388/REPORT.pdf) |
 | VERIFIED | mahmoud/boltons#865: Use membership tests for complemented IndexedSet operands | 1 test(s) fail on main and pass on the PR; 29 test(s) ran on main, 29 on the PR; 0 new test(s) pass, 28 unchanged; probe: claim(s) C3 proven | [PDF](boltons-865/REPORT.pdf) |
 | VERIFIED | mahmoud/boltons#866: Track only endpoints when formatting consecutive integer ranges | 33 test(s) ran on main, 33 on the PR; 0 new test(s) pass, 33 unchanged; probe: claim(s) C1, C2, C3 proven | [PDF](boltons-866/REPORT.pdf) |
 | VERIFIED | PyCQA/isort#2682: Keep closing split directives with parenthesized imports | 6 test(s) fail on main and pass on the PR; 212 test(s) ran on main, 225 on the PR; 13 new test(s) pass, 206 unchanged; probe: 5 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c2.marked_import_intact (C2); c2.stray_closing_paren (C2); c3.stable (C3); c5.multiline_string_regression_fixed (C5) (+1 more); probe: claim(s) C4, C6 proven | [PDF](isort-2682/REPORT.pdf) |
