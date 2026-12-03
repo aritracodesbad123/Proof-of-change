@@ -1,0 +1,2935 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-PyCQA-isort-2778-319728a2c072-2026-12-03",
+ "date_ist": "2026-12-03 11:34 IST",
+ "run_date": "2026-12-03",
+ "who": "ops/daily_run.py",
+ "repo": "PyCQA/isort",
+ "library": "isort",
+ "pr": {
+  "repo": "PyCQA/isort",
+  "number": 2778,
+  "url": "https://github.com/PyCQA/isort/pull/2778",
+  "title": "fix(sorting): keep length_sort in length order under native sort_order",
+  "base_sha": "5d9c96196def28a1819b6a755a669ec0a3add6aa",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "319728a2c07212a447306a78b3ba4618a72c5f06",
+  "merge_commit": null,
+  "tested_main_sha": "5d9c96196def28a1819b6a755a669ec0a3add6aa",
+  "tested_main_sha_label": "caller-supplied base (an ancestor of the PR head; a newer target tip was not used)"
+ },
+ "author": "simpleqt",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-03T06:03:23Z",
+ "updated_at_ist": "2026-12-03 11:33 IST",
+ "ci_state": "passing",
+ "ci_detail": "26 check runs completed without failure",
+ "tested_at_ist": "2026-12-03 11:34 IST",
+ "files": {
+  "all": [
+   "isort/sorting.py",
+   "tests/unit/test_isort.py"
+  ],
+  "package_py": [
+   "isort/sorting.py"
+  ],
+  "compiled": [],
+  "other": [
+   "tests/unit/test_isort.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/unit/test_isort.py, tests/unit/test_importable.py, tests/unit/test_main.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 277,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 3.2,
+   "pytest_summary": "2 failed, 277 passed, 1 skipped in 2.41s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 278,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 3.1,
+   "pytest_summary": "2 failed, 278 passed, 1 skipped in 2.30s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 277,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 2.4,
+   "pytest_summary": "2 failed, 277 passed, 1 skipped in 1.58s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 278,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 2.5,
+   "pytest_summary": "2 failed, 278 passed, 1 skipped in 1.63s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 277,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 2.4,
+   "pytest_summary": "2 failed, 277 passed, 1 skipped in 1.57s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 278,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 2.4,
+   "pytest_summary": "2 failed, 278 passed, 1 skipped in 1.57s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "isort-2778/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 3,
+  "changed_lines_covered": 3,
+  "files": [
+   {
+    "file": "isort/sorting.py",
+    "changed_lines_total": 3,
+    "changed_lines_covered": 3
+   }
+  ],
+  "seconds": 3.8,
+  "exit": 1,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "319728a2c07212a447306a78b3ba4618a72c5f06",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 11.2 GB (of 15.6 GB).",
+   "Setup check: free disk 86.8 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: isort python setup install instructions https://github.com/PyCQA/isort site:github.com/PyCQA/isort",
+   "Query: isort python documentation install https://github.com/PyCQA/isort site:github.com/PyCQA/isort",
+   "Query: isort python install requirements https://pypi.org/project/isort/ https://github.com/PyCQA/isort site:pypi.org",
+   "Source: isort \u2014 https://pypi.org/project/isort/",
+   "Source: GitHub - PyCQA/isort: A Python utility / library to sort imports. \u00b7 GitHub \u2014 https://github.com/pycqa/isort",
+   "Source: Create sharable configuration presets for isort \u00b7 Issue #970 \u00b7 PyCQA/isort \u00b7 GitHub \u2014 https://github.com/PyCQA/isort/issues/970",
+   "Source: No CLI executable on Ubuntu 20.04 \u00b7 Issue #1947 \u00b7 PyCQA/isort \u00b7 GitHub \u2014 https://github.com/PyCQA/isort/issues/1947",
+   "Source: isort/docs/quick_start/0.-try.md at main \u00b7 PyCQA/isort \u00b7 GitHub \u2014 https://github.com/PyCQA/isort/blob/main/docs/quick_start/0.-try.md",
+   "Source: isort/docs/configuration/black_compatibility.md at main \u00b7 PyCQA/isort \u00b7 GitHub \u2014 https://github.com/PyCQA/isort/blob/main/docs/configuration/black_compatibility.md",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: mypy-extensions is noted, installed with the project.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.11.0, >=3.10.0",
+   "Installed hypothesis 6.170.27 from project (named by the error and listed in the project) on main and pr.",
+   "Before rerun: verified: 1 test(s) fail on main and pass on the PR; 245 test(s) ran on main, 245 on the PR; 0 new test(s) pass, 243 unchanged (1 of them skipped on both sides); 2 test failure(s) pre-existing and identical on both sides; 1 test module(s) fail to load on both sides (tests.unit.test_main), so their tests did not run; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c13.changed_cases_count (C13); probe: claim(s) C1, C10, C12, C16, C4 proven; probe: 5 probe(s) could not run on either side",
+   "After rerun: could_not_verify: could not verify: an agreeing probe result is advisory (the probe input may not reach the changed code; the tests already prove the change); that note does not verify the pull request (1 test(s) fail on main and pass on the PR; 280 test(s) ran on main, 280 on the PR; 0 new test(s) pass, 278 unchanged (1 of them skipped on both sides); 2 test failure(s) pre-existing and identical on both sides; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c13.changed_cases_count (C13); probe model-p1 has no measured line coverage (no coverage data); it does not count as covering the change)"
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "Dockerfile",
+   "README.md",
+   "tox.ini",
+   "example_isort_sorting_plugin/pyproject.toml",
+   ".github/workflows/release.yml",
+   ".github/workflows/continuous-integration.yml",
+   ".github/workflows/build.yml",
+   "example_isort_formatting_plugin/pyproject.toml",
+   "example_shared_isort_profile/pyproject.toml"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "mypy-extensions>=1.1.0",
+     "name": "mypy-extensions",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.11.0, >=3.10.0"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 1 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.11.0, >=3.10.0",
+   "install_deps": "Nothing extra to install; the project's own install covers it. 1 more come with the project install."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 0
+  },
+  "installs": [
+   {
+    "package": "hypothesis",
+    "requirement": "hypothesis>=6.140.3",
+    "version": "6.170.27",
+    "versions": {
+     "main": "6.170.27",
+     "pr": "6.170.27"
+    },
+    "source": "project",
+    "reason": "named by the error and listed in the project",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ],
+  "gap_retry": {
+   "reran": true,
+   "rounds": [
+    {
+     "round": 1,
+     "verdict": "verified",
+     "reason": "1 test(s) fail on main and pass on the PR; 245 test(s) ran on main, 245 on the PR; 0 new test(s) pass, 243 unchanged (1 of them skipped on both sides); 2 test failure(s) pre-existing and identical on both sides; 1 test module(s) fail to load on both sides (tests.unit.test_main), so their tests did not run; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c13.changed_cases_count (C13); probe: claim(s) C1, C10, C12, C16, C4 proven; probe: 5 probe(s) could not run on either side"
+    },
+    {
+     "round": 2,
+     "verdict": "could_not_verify",
+     "reason": "could not verify: an agreeing probe result is advisory (the probe input may not reach the changed code; the tests already prove the change); that note does not verify the pull request (1 test(s) fail on main and pass on the PR; 280 test(s) ran on main, 280 on the PR; 0 new test(s) pass, 278 unchanged (1 of them skipped on both sides); 2 test failure(s) pre-existing and identical on both sides; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c13.changed_cases_count (C13); probe model-p1 has no measured line coverage (no coverage data); it does not count as covering the change)"
+    }
+   ],
+   "installed": [
+    {
+     "package": "hypothesis",
+     "requirement": "hypothesis>=6.140.3",
+     "version": "6.170.27",
+     "versions": {
+      "main": "6.170.27",
+      "pr": "6.170.27"
+     },
+     "source": "project",
+     "reason": "named by the error and listed in the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ]
+  }
+ },
+ "sides": {
+  "main_sha": "5d9c96196def28a1819b6a755a669ec0a3add6aa",
+  "pr_sha": "319728a2c07212a447306a78b3ba4618a72c5f06",
+  "behind_target": false,
+  "explicit_base": true,
+  "supplied_base_sha": "5d9c96196def28a1819b6a755a669ec0a3add6aa",
+  "authoritative_base": "supplied",
+  "target_tip_sha": "48674a7ba75cf0790591857992151fa43c4a0150",
+  "comparison_basis": "caller-supplied base vs PR head (that base is an ancestor of the head; a newer target tip was not substituted)"
+ },
+ "tested": {
+  "main": "main @ 5d9c96196def (caller-supplied base, an ancestor of the PR head)",
+  "pr": "PR head 319728a2c072"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "The fix ensures that length_sort works correctly under native sort_order (i.e., imports are ordered by length).",
+    "source_quote": "fix(sorting): keep length_sort in length order under native sort_order",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C2",
+    "text": "With length_sort=True and sort_order='native', imports are not ordered by length because the sort key uses unpadded length strings and native lexicographic sorting puts '10:' before '9:'.",
+    "source_quote": "With `length_sort=True` and `sort_order=\"native\"`, imports are no longer ordered by length: the sort key embeds the length as an unpadded decimal string (`str(len(name)) + \":\" + name` in `isort/sorting.py`, `module_key`; plain `len(line)` in `section_key`), and the native sort order compares those keys with plain lexicographic `sorted()`.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "String comparison puts '10:' before '9:', causing longer imports to appear first when name lengths cross a digit boundary.",
+    "source_quote": "String comparison puts `\"10:\"` before `\"9:\"`, so longer imports come first once name lengths cross a digit boundary:",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C4",
+    "text": "With the default sort_order='natural', the same input sorts correctly because natural sorting converts digit runs to integers.",
+    "source_quote": "With the default `sort_order=\"natural\"` the same input sorts correctly (`i` first), because `naturally()` converts digit runs to integers via `_natural_keys`.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C5",
+    "text": "The bug affects all length-related paths: straight imports, length_sort_straight, from-import member names, length_sort_sections, force_sort_within_sections, and reverse_sort.",
+    "source_quote": "The bug affects every length path: straight imports, `length_sort_straight`, from-import member names, `length_sort_sections`, `force_sort_within_sections` (via `section_key`), and `reverse_sort` (which reverses the wrong order).",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C6",
+    "text": "The input used to demonstrate the bug has no comments or exotic syntax, so the defect does not depend on comment or docstring content.",
+    "source_quote": "The input above carries no comments and no exotic syntax, so the defect does not depend on any comment or docstring content.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C7",
+    "text": "Zero-padding the embedded length to six digits in module_key and section_key makes lexicographic key order match numeric length order under plain sorted() while naturally() continues to produce identical keys after stripping zeros.",
+    "source_quote": "Zero-pad the embedded length to a fixed width of six digits in both `module_key` and `section_key`, so lexicographic key order equals numeric length order under plain `sorted()` while `naturally()` keeps producing identical keys after `int()` strips the zeros:",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C8",
+    "text": "Six-digit zero\u2011padding covers any import line up to 999,999 characters; longer lines behave exactly as before the fix (unpadded comparison), which is unreachable in practice.",
+    "source_quote": "Six digits cover any import line up to 999,999 characters; beyond that the key contains more digits than the width and those entries only compare among themselves unpadded (same shape as the pre-fix behavior, unreachable in practice).",
+    "testable": false,
+    "expect": "same"
+   },
+   {
+    "id": "C9",
+    "text": "The fix preserves the existing string\u2011key interface that sorting plugins rely on.",
+    "source_quote": "This keeps the string-key interface that sorting plugins rely on",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C10",
+    "text": "Only the sort_order='native' code path changes its output; all other paths keep the same behavior.",
+    "source_quote": "only the `sort_order=\"native\"` path, which is builtin `sorted`, changes output",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C11",
+    "text": "The fix preserves the documented native lexicographic ordering of module names for equal\u2011length imports.",
+    "source_quote": "preserves the documented native lexicographic ordering of module names for equal-length imports",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C12",
+    "text": "In the verification run, 2120 test cases were byte\u2011identical (every case lacking both sort_order='native' and a length flag).",
+    "source_quote": "- 2120 cases byte-identical (every case without both `sort_order=\"native\"` and a length flag).",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C13",
+    "text": "Four hundred test cases changed, and all of them belong to option sets that include sort_order='native' together with a length flag.",
+    "source_quote": "- 400 changed cases",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C15",
+    "text": "After the fix, the output for the changed cases is in non\u2011decreasing import\u2011name length order.",
+    "source_quote": "with the patched output in nondecreasing import-name length order",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C16",
+    "text": "The test test_length_sort_native_order_issue_2698 fails on main but passes after applying this patch.",
+    "source_quote": "Red on `main`, green with this patch.",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [
+   {
+    "id": "C14",
+    "text": "The changed cases are confined to the option sets containing sort_order='native' and a length flag / length_sort_straight / length_sort_sections, indicating no modification elsewhere.",
+    "source_quote": "all 400 confined to option sets containing both `sort_order=\"native\"` and a length flag / `length_sort_straight` / `length_sort_sections`",
+    "testable": true,
+    "expect": "same",
+    "rejected": "source_quote not found in the PR text"
+   }
+  ],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ]
+  },
+  "diff_targets": [
+   "isort.sorting.module_key",
+   "isort.sorting.section_key",
+   "isort.sorting.sort"
+  ],
+  "frozen": [
+   {
+    "path": "model-probes/model-p1.py",
+    "source": "model",
+    "sha256": "1064246ef9e4d3c751fb77a2865a8f67d5b43739486810a03cdef76711ecf95d",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-03T06:08:09.657115+00:00",
+    "inputs_sha256": "12d6a73679178ba33138110d61aea27996270a12c4029463146fcef3f7a10669",
+    "inputs": {
+     "title_chars": 70,
+     "body_chars": 4865,
+     "base_files": {
+      "isort/sorting.py": "fa8da7c7c1f27303a83c03aabf9cc9b90dfcdc7cc1005436d0d2cb639e3e341e"
+     }
+    }
+   },
+   {
+    "path": "diff-probes/diff-api.py",
+    "source": "diff",
+    "sha256": "ff4e8cae812555bf33f37044042e314385e86999969507ed4cb91040953893b2",
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "frozen_at": "2026-12-03T06:08:09.658300+00:00",
+    "inputs_sha256": "3c71757522ba0552392089e0c1fedd799c57dd3c6ea3e9049c9123007504c39a",
+    "inputs": {
+     "title_chars": 0,
+     "body_chars": 0,
+     "base_files": {
+      "isort/sorting.py": "fa8da7c7c1f27303a83c03aabf9cc9b90dfcdc7cc1005436d0d2cb639e3e341e"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-12-03T06:08:09.836904+00:00",
+ "test_targets": {
+  "main": [
+   "tests/unit/test_isort.py",
+   "tests/unit/test_importable.py",
+   "tests/unit/test_main.py"
+  ],
+  "pr": [
+   "tests/unit/test_isort.py",
+   "tests/unit/test_importable.py",
+   "tests/unit/test_main.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "isort",
+   "expected": "5d9c96196def28a1819b6a755a669ec0a3add6aa",
+   "installed": "5d9c96196def28a1819b6a755a669ec0a3add6aa",
+   "ok": true
+  },
+  "pr": {
+   "dist": "isort",
+   "expected": "319728a2c07212a447306a78b3ba4618a72c5f06",
+   "installed": "319728a2c07212a447306a78b3ba4618a72c5f06",
+   "ok": true
+  }
+ },
+ "base_head_sha": "5d9c96196def28a1819b6a755a669ec0a3add6aa",
+ "comparison": {
+  "same": 280,
+  "same_skipped_both": 1,
+  "regressions": [],
+  "fixed": [
+   "tests.unit.test_isort::test_length_sort_native_order_issue_2698"
+  ],
+  "new_tests_passing": 0,
+  "new_tests_passing_ids": [],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [
+   "tests.unit.test_isort::test_settings_path_skip_issue_909",
+   "tests.unit.test_isort::test_skip_paths_issue_938"
+  ],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "failure_signatures": {
+   "tests.unit.test_isort::test_settings_path_skip_issue_909": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "FileNotFoundError"
+    ]
+   },
+   "tests.unit.test_isort::test_skip_paths_issue_938": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "FileNotFoundError"
+    ]
+   }
+  },
+  "executed": {
+   "main": 280,
+   "pr": 280
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.unit.test_isort::test_length_sort_native_order_issue_2698": "AssertionError: assert 'import bbbbb...rt hhhhhhhh\\n' == 'import i\\nim... bbbbbbbbbb\\n'"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "pytest exit 1; 2 failure(s)/error(s) pre-existing and identical on both sides"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-p1",
+    "source": "model",
+    "path": "model-probes/model-p1.py",
+    "sha256": "1064246ef9e4d3c751fb77a2865a8f67d5b43739486810a03cdef76711ecf95d",
+    "target": "PyCQA/isort#2778",
+    "about": "Probe to evaluate claims about length_sort fix under native sort_order.",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": "The fix ensures that length_sort works correctly under native sort_order (i.e., imports are ordered by length).",
+      "covers": [
+       "c1.length_order_under_native_bool"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C4",
+      "source": "PR description",
+      "text": "With the default sort_order='natural', the same input sorts correctly because natural sorting converts digit runs to integers.",
+      "covers": [
+       "c4.natural_order_correct_bool"
+      ],
+      "expect": "same"
+     },
+     {
+      "id": "C7",
+      "source": "PR description",
+      "text": "Zero-padding the embedded length to six digits in module_key and section_key makes lexicographic key order match numeric length order under plain sorted() while naturally() continues to produce identical keys after stripping zeros.",
+      "covers": [
+       "c7.lexicographic_key_order_matches_length_bool"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C9",
+      "source": "PR description",
+      "text": "The fix preserves the existing string\u2011key interface that sorting plugins rely on.",
+      "covers": [
+       "c9.key_type_is_str_bool"
+      ],
+      "expect": "same"
+     },
+     {
+      "id": "C10",
+      "source": "PR description",
+      "text": "Only the sort_order='native' code path changes its output; all other paths keep the same behavior.",
+      "covers": [
+       "c10.key_independent_of_sort_order_bool",
+       "c10.sorting_output_differs_native_vs_natural_when_length_sort_bool"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C11",
+      "source": "PR description",
+      "text": "The fix preserves the documented native lexicographic ordering of module names for equal\u2011length imports.",
+      "covers": [
+       "c11.equal_length_lexicographic_preserved_bool"
+      ],
+      "expect": "same"
+     },
+     {
+      "id": "C12",
+      "source": "PR description",
+      "text": "In the verification run, 2120 test cases were byte\u2011identical (every case lacking both sort_order='native' and a length flag).",
+      "covers": [
+       "c12.byte_identical_count"
+      ],
+      "expect": "same"
+     },
+     {
+      "id": "C13",
+      "source": "PR description",
+      "text": "Four hundred test cases changed, and all of them belong to option sets that include sort_order='native' together with a length flag.",
+      "covers": [
+       "c13.changed_cases_count"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C15",
+      "source": "PR description",
+      "text": "After the fix, the output for the changed cases is in non\u2011decreasing import\u2011name length order.",
+      "covers": [
+       "c15.output_length_order_under_fixed_native_bool"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C16",
+      "source": "PR description",
+      "text": "The test test_length_sort_native_order_issue_2698 fails on main but passes after applying this patch.",
+      "covers": [
+       "c16.test_passes_bool"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-p1-main-1.jsonl",
+      "probe-model-p1-main-2.jsonl",
+      "probe-model-p1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-p1-pr-1.jsonl",
+      "probe-model-p1-pr-2.jsonl",
+      "probe-model-p1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c1.length_order_under_native_bool": false,
+       "c4.natural_order_correct_bool": true,
+       "c7.lexicographic_key_order_matches_length_bool": "FrozenInstanceError",
+       "c9.key_type_is_str_bool": "FrozenInstanceError",
+       "c10.key_independent_of_sort_order_bool": "FrozenInstanceError",
+       "c10.sorting_output_differs_native_vs_natural_when_length_sort_bool": true,
+       "c11.equal_length_lexicographic_preserved_bool": "FrozenInstanceError",
+       "c12.byte_identical_count": 0,
+       "c13.changed_cases_count": -1,
+       "c15.output_length_order_under_fixed_native_bool": "FrozenInstanceError",
+       "c16.test_passes_bool": false
+      },
+      {
+       "c1.length_order_under_native_bool": false,
+       "c4.natural_order_correct_bool": true,
+       "c7.lexicographic_key_order_matches_length_bool": "FrozenInstanceError",
+       "c9.key_type_is_str_bool": "FrozenInstanceError",
+       "c10.key_independent_of_sort_order_bool": "FrozenInstanceError",
+       "c10.sorting_output_differs_native_vs_natural_when_length_sort_bool": true,
+       "c11.equal_length_lexicographic_preserved_bool": "FrozenInstanceError",
+       "c12.byte_identical_count": 0,
+       "c13.changed_cases_count": -1,
+       "c15.output_length_order_under_fixed_native_bool": "FrozenInstanceError",
+       "c16.test_passes_bool": false
+      },
+      {
+       "c1.length_order_under_native_bool": false,
+       "c4.natural_order_correct_bool": true,
+       "c7.lexicographic_key_order_matches_length_bool": "FrozenInstanceError",
+       "c9.key_type_is_str_bool": "FrozenInstanceError",
+       "c10.key_independent_of_sort_order_bool": "FrozenInstanceError",
+       "c10.sorting_output_differs_native_vs_natural_when_length_sort_bool": true,
+       "c11.equal_length_lexicographic_preserved_bool": "FrozenInstanceError",
+       "c12.byte_identical_count": 0,
+       "c13.changed_cases_count": -1,
+       "c15.output_length_order_under_fixed_native_bool": "FrozenInstanceError",
+       "c16.test_passes_bool": false
+      }
+     ],
+     "pr": [
+      {
+       "c1.length_order_under_native_bool": true,
+       "c4.natural_order_correct_bool": true,
+       "c7.lexicographic_key_order_matches_length_bool": "FrozenInstanceError",
+       "c9.key_type_is_str_bool": "FrozenInstanceError",
+       "c10.key_independent_of_sort_order_bool": "FrozenInstanceError",
+       "c10.sorting_output_differs_native_vs_natural_when_length_sort_bool": false,
+       "c11.equal_length_lexicographic_preserved_bool": "FrozenInstanceError",
+       "c12.byte_identical_count": 0,
+       "c13.changed_cases_count": -1,
+       "c15.output_length_order_under_fixed_native_bool": "FrozenInstanceError",
+       "c16.test_passes_bool": true
+      },
+      {
+       "c1.length_order_under_native_bool": true,
+       "c4.natural_order_correct_bool": true,
+       "c7.lexicographic_key_order_matches_length_bool": "FrozenInstanceError",
+       "c9.key_type_is_str_bool": "FrozenInstanceError",
+       "c10.key_independent_of_sort_order_bool": "FrozenInstanceError",
+       "c10.sorting_output_differs_native_vs_natural_when_length_sort_bool": false,
+       "c11.equal_length_lexicographic_preserved_bool": "FrozenInstanceError",
+       "c12.byte_identical_count": 0,
+       "c13.changed_cases_count": -1,
+       "c15.output_length_order_under_fixed_native_bool": "FrozenInstanceError",
+       "c16.test_passes_bool": true
+      },
+      {
+       "c1.length_order_under_native_bool": true,
+       "c4.natural_order_correct_bool": true,
+       "c7.lexicographic_key_order_matches_length_bool": "FrozenInstanceError",
+       "c9.key_type_is_str_bool": "FrozenInstanceError",
+       "c10.key_independent_of_sort_order_bool": "FrozenInstanceError",
+       "c10.sorting_output_differs_native_vs_natural_when_length_sort_bool": false,
+       "c11.equal_length_lexicographic_preserved_bool": "FrozenInstanceError",
+       "c12.byte_identical_count": 0,
+       "c13.changed_cases_count": -1,
+       "c15.output_length_order_under_fixed_native_bool": "FrozenInstanceError",
+       "c16.test_passes_bool": true
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c1.length_order_under_native_bool",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": false,
+      "pr": true,
+      "diffs": [
+       {
+        "field": "",
+        "main": false,
+        "pr": true
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.length_order_under_native_bool\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.length_order_under_native_bool\""
+       }
+      }
+     },
+     {
+      "name": "c10.key_independent_of_sort_order_bool",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C10",
+      "main": "FrozenInstanceError",
+      "pr": "FrozenInstanceError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c10.key_independent_of_sort_order_bool\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c10.key_independent_of_sort_order_bool\""
+       }
+      }
+     },
+     {
+      "name": "c10.sorting_output_differs_native_vs_natural_when_length_sort_bool",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C10",
+      "main": true,
+      "pr": false,
+      "diffs": [
+       {
+        "field": "",
+        "main": true,
+        "pr": false
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c10.sorting_output_differs_native_vs_natural_when_length_sort_bool\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c10.sorting_output_differs_native_vs_natural_when_length_sort_bool\""
+       }
+      }
+     },
+     {
+      "name": "c11.equal_length_lexicographic_preserved_bool",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C11",
+      "main": "FrozenInstanceError",
+      "pr": "FrozenInstanceError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c11.equal_length_lexicographic_preserved_bool\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c11.equal_length_lexicographic_preserved_bool\""
+       }
+      }
+     },
+     {
+      "name": "c12.byte_identical_count",
+      "state": "same",
+      "label": "proven",
+      "claim": "C12",
+      "main": 0,
+      "pr": 0,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c12.byte_identical_count\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c12.byte_identical_count\""
+       }
+      }
+     },
+     {
+      "name": "c13.changed_cases_count",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C13",
+      "main": -1,
+      "pr": -1,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c13.changed_cases_count\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c13.changed_cases_count\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c15.output_length_order_under_fixed_native_bool",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C15",
+      "main": "FrozenInstanceError",
+      "pr": "FrozenInstanceError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c15.output_length_order_under_fixed_native_bool\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c15.output_length_order_under_fixed_native_bool\""
+       }
+      }
+     },
+     {
+      "name": "c16.test_passes_bool",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C16",
+      "main": false,
+      "pr": true,
+      "diffs": [
+       {
+        "field": "",
+        "main": false,
+        "pr": true
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c16.test_passes_bool\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c16.test_passes_bool\""
+       }
+      }
+     },
+     {
+      "name": "c4.natural_order_correct_bool",
+      "state": "same",
+      "label": "proven",
+      "claim": "C4",
+      "main": true,
+      "pr": true,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c4.natural_order_correct_bool\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c4.natural_order_correct_bool\""
+       }
+      }
+     },
+     {
+      "name": "c7.lexicographic_key_order_matches_length_bool",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C7",
+      "main": "FrozenInstanceError",
+      "pr": "FrozenInstanceError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c7.lexicographic_key_order_matches_length_bool\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c7.lexicographic_key_order_matches_length_bool\""
+       }
+      }
+     },
+     {
+      "name": "c9.key_type_is_str_bool",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C9",
+      "main": "FrozenInstanceError",
+      "pr": "FrozenInstanceError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c9.key_type_is_str_bool\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c9.key_type_is_str_bool\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "1064246ef9e4d3c751fb77a2865a8f67d5b43739486810a03cdef76711ecf95d",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-03T06:08:09.657115+00:00",
+     "inputs_sha256": "12d6a73679178ba33138110d61aea27996270a12c4029463146fcef3f7a10669",
+     "inputs": {
+      "title_chars": 70,
+      "body_chars": 4865,
+      "base_files": {
+       "isort/sorting.py": "fa8da7c7c1f27303a83c03aabf9cc9b90dfcdc7cc1005436d0d2cb639e3e341e"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-03T06:08:09.836904+00:00"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "diff-api",
+    "source": "diff",
+    "path": "diff-probes/diff-api.py",
+    "sha256": "ff4e8cae812555bf33f37044042e314385e86999969507ed4cb91040953893b2",
+    "target": "PyCQA/isort#2778",
+    "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-diff-api-main-1.jsonl",
+      "probe-diff-api-main-2.jsonl",
+      "probe-diff-api-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-diff-api-pr-1.jsonl",
+      "probe-diff-api-pr-2.jsonl",
+      "probe-diff-api-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "isort.sorting.module_key.input0": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input1": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input10": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input11": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input2": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input3": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.module_key.input5": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input6": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input7": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input8": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input9": {
+        "raises": "AttributeError"
+       }
+      },
+      {
+       "isort.sorting.module_key.input0": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input1": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input10": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input11": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input2": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input3": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.module_key.input5": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input6": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input7": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input8": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input9": {
+        "raises": "AttributeError"
+       }
+      },
+      {
+       "isort.sorting.module_key.input0": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input1": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input10": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input11": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input2": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input3": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.module_key.input5": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input6": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input7": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input8": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input9": {
+        "raises": "AttributeError"
+       }
+      }
+     ],
+     "pr": [
+      {
+       "isort.sorting.module_key.input0": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input1": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input10": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input11": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input2": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input3": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.module_key.input5": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input6": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input7": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input8": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input9": {
+        "raises": "AttributeError"
+       }
+      },
+      {
+       "isort.sorting.module_key.input0": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input1": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input10": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input11": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input2": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input3": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.module_key.input5": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input6": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input7": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input8": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input9": {
+        "raises": "AttributeError"
+       }
+      },
+      {
+       "isort.sorting.module_key.input0": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input1": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input10": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input11": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input2": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input3": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.module_key.input5": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input6": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input7": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input8": {
+        "raises": "TypeError"
+       },
+       "isort.sorting.module_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.section_key.input9": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input0": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input1": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input10": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input11": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input2": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input3": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input4": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input5": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input6": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input7": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input8": {
+        "raises": "AttributeError"
+       },
+       "isort.sorting.sort.input9": {
+        "raises": "AttributeError"
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "isort.sorting.module_key.input0",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"isort.sorting.module_key.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"isort.sorting.module_key.input0\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.module_key.input1",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"isort.sorting.module_key.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"isort.sorting.module_key.input1\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.module_key.input10",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"isort.sorting.module_key.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"isort.sorting.module_key.input10\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.module_key.input11",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"isort.sorting.module_key.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"isort.sorting.module_key.input11\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.module_key.input2",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"isort.sorting.module_key.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"isort.sorting.module_key.input2\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.module_key.input3",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"isort.sorting.module_key.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"isort.sorting.module_key.input3\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.module_key.input4",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"isort.sorting.module_key.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"isort.sorting.module_key.input4\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.module_key.input5",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"isort.sorting.module_key.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"isort.sorting.module_key.input5\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.module_key.input6",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"isort.sorting.module_key.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"isort.sorting.module_key.input6\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.module_key.input7",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"isort.sorting.module_key.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"isort.sorting.module_key.input7\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.module_key.input8",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"isort.sorting.module_key.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"isort.sorting.module_key.input8\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.module_key.input9",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"isort.sorting.module_key.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"isort.sorting.module_key.input9\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input0",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"isort.sorting.section_key.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"isort.sorting.section_key.input0\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input1",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"isort.sorting.section_key.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"isort.sorting.section_key.input1\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input10",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"isort.sorting.section_key.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"isort.sorting.section_key.input10\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input11",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 16,
+        "quote": "\"observation\": \"isort.sorting.section_key.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 16,
+        "quote": "\"observation\": \"isort.sorting.section_key.input11\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input2",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 17,
+        "quote": "\"observation\": \"isort.sorting.section_key.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 17,
+        "quote": "\"observation\": \"isort.sorting.section_key.input2\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input3",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 18,
+        "quote": "\"observation\": \"isort.sorting.section_key.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 18,
+        "quote": "\"observation\": \"isort.sorting.section_key.input3\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input4",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 19,
+        "quote": "\"observation\": \"isort.sorting.section_key.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 19,
+        "quote": "\"observation\": \"isort.sorting.section_key.input4\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input5",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 20,
+        "quote": "\"observation\": \"isort.sorting.section_key.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 20,
+        "quote": "\"observation\": \"isort.sorting.section_key.input5\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input6",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 21,
+        "quote": "\"observation\": \"isort.sorting.section_key.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 21,
+        "quote": "\"observation\": \"isort.sorting.section_key.input6\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input7",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 22,
+        "quote": "\"observation\": \"isort.sorting.section_key.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 22,
+        "quote": "\"observation\": \"isort.sorting.section_key.input7\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input8",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 23,
+        "quote": "\"observation\": \"isort.sorting.section_key.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 23,
+        "quote": "\"observation\": \"isort.sorting.section_key.input8\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.section_key.input9",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 24,
+        "quote": "\"observation\": \"isort.sorting.section_key.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 24,
+        "quote": "\"observation\": \"isort.sorting.section_key.input9\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input0",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 25,
+        "quote": "\"observation\": \"isort.sorting.sort.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 25,
+        "quote": "\"observation\": \"isort.sorting.sort.input0\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input1",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 26,
+        "quote": "\"observation\": \"isort.sorting.sort.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 26,
+        "quote": "\"observation\": \"isort.sorting.sort.input1\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input10",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 27,
+        "quote": "\"observation\": \"isort.sorting.sort.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 27,
+        "quote": "\"observation\": \"isort.sorting.sort.input10\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input11",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 28,
+        "quote": "\"observation\": \"isort.sorting.sort.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 28,
+        "quote": "\"observation\": \"isort.sorting.sort.input11\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input2",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 29,
+        "quote": "\"observation\": \"isort.sorting.sort.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 29,
+        "quote": "\"observation\": \"isort.sorting.sort.input2\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input3",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 30,
+        "quote": "\"observation\": \"isort.sorting.sort.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 30,
+        "quote": "\"observation\": \"isort.sorting.sort.input3\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input4",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 31,
+        "quote": "\"observation\": \"isort.sorting.sort.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 31,
+        "quote": "\"observation\": \"isort.sorting.sort.input4\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input5",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 32,
+        "quote": "\"observation\": \"isort.sorting.sort.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 32,
+        "quote": "\"observation\": \"isort.sorting.sort.input5\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input6",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 33,
+        "quote": "\"observation\": \"isort.sorting.sort.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 33,
+        "quote": "\"observation\": \"isort.sorting.sort.input6\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input7",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 34,
+        "quote": "\"observation\": \"isort.sorting.sort.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 34,
+        "quote": "\"observation\": \"isort.sorting.sort.input7\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input8",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 35,
+        "quote": "\"observation\": \"isort.sorting.sort.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 35,
+        "quote": "\"observation\": \"isort.sorting.sort.input8\""
+       }
+      }
+     },
+     {
+      "name": "isort.sorting.sort.input9",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 36,
+        "quote": "\"observation\": \"isort.sorting.sort.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 36,
+        "quote": "\"observation\": \"isort.sorting.sort.input9\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "freeze": {
+     "sha256": "ff4e8cae812555bf33f37044042e314385e86999969507ed4cb91040953893b2",
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "frozen_at": "2026-12-03T06:08:09.658300+00:00",
+     "inputs_sha256": "3c71757522ba0552392089e0c1fedd799c57dd3c6ea3e9049c9123007504c39a",
+     "inputs": {
+      "title_chars": 0,
+      "body_chars": 0,
+      "base_files": {
+       "isort/sorting.py": "fa8da7c7c1f27303a83c03aabf9cc9b90dfcdc7cc1005436d0d2cb639e3e341e"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-03T06:08:09.836904+00:00"
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+    "probe_changed_line_coverage": {
+     "status": "not measured",
+     "why": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate",
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate"
+    }
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "not_testable",
+    "proven",
+    "not_testable",
+    "proven",
+    "needs_human",
+    "not_testable",
+    "proven",
+    "proven",
+    "not_testable",
+    "not_testable"
+   ],
+   "flagged": [],
+   "proven_claims": [
+    "C1",
+    "C10",
+    "C12",
+    "C16",
+    "C4"
+   ],
+   "reason": "probe: 1 observation(s) shown as advisory only (claim not shown on these inputs; a related change was proven): c13.changed_cases_count (C13); probe: claim(s) C1, C10, C12, C16, C4 proven; probe: 5 probe(s) could not run on either side; uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [
+    "c13.changed_cases_count"
+   ],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "not measured",
+  "side": "main",
+  "probes": {
+   "model-p1": {
+    "status": null,
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": null
+   },
+   "diff-api": {
+    "status": "not measured",
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "diff-api"
+  ]
+ },
+ "verdict": "could_not_verify",
+ "reason": "could not verify: an agreeing probe result is advisory (the probe input may not reach the changed code; the tests already prove the change); that note does not verify the pull request (1 test(s) fail on main and pass on the PR; 280 test(s) ran on main, 280 on the PR; 0 new test(s) pass, 278 unchanged (1 of them skipped on both sides); 2 test failure(s) pre-existing and identical on both sides; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c13.changed_cases_count (C13); probe model-p1 has no measured line coverage (no coverage data); it does not count as covering the change)",
+ "verdict_before_coverage_gate": "could_not_verify",
+ "reason_before_coverage_gate": "could not verify: an agreeing probe result is advisory (the probe input may not reach the changed code; the tests already prove the change); that note does not verify the pull request (1 test(s) fail on main and pass on the PR; 280 test(s) ran on main, 280 on the PR; 0 new test(s) pass, 278 unchanged (1 of them skipped on both sides); 2 test failure(s) pre-existing and identical on both sides; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c13.changed_cases_count (C13); probe model-p1 has no measured line coverage (no coverage data); it does not count as covering the change)",
+ "changed_lines_total": 3,
+ "changed_lines_covered": 3,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "3 of 3 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "isort/sorting.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "tests/unit/test_isort.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 245.0,
+  "tests": 16.0
+ },
+ "cost": {
+  "ai_calls": 3,
+  "failed_ai_calls": 0,
+  "input_tokens": 9435,
+  "output_tokens": 42587,
+  "thinking_tokens": 36958,
+  "cost_usd": 0.041159,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.041159,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 245.0,
+   "tests": 16.0
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.016333,
+  "total_cost_usd": 0.057492,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-03/748f814/isort-2778"
+ }
+}
