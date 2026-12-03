@@ -1,0 +1,1170 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-WhyNotHugo-python-barcode-275-30bdb6a70f83-2026-12-03",
+ "date_ist": "2026-12-03 11:23 IST",
+ "run_date": "2026-12-03",
+ "who": "ops/daily_run.py",
+ "repo": "WhyNotHugo/python-barcode",
+ "library": "python-barcode",
+ "pr": {
+  "repo": "WhyNotHugo/python-barcode",
+  "number": 275,
+  "url": "https://github.com/WhyNotHugo/python-barcode/pull/275",
+  "title": "Reject non-ASCII Unicode digits in numeric barcodes",
+  "base_sha": "f4a5f731f4743479e81315ec54f50b7f55a87f5f",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "30bdb6a70f838ea32cb554cfc62bfcdb4cd57300",
+  "merge_commit": "b8715007ccb239b91e83002c10f39907dde84391",
+  "tested_main_sha": "f4a5f731f4743479e81315ec54f50b7f55a87f5f",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "amalsaidov",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-02T12:14:58Z",
+ "updated_at_ist": "2026-12-02 17:44 IST",
+ "ci_state": "not checked (chosen PR)",
+ "ci_detail": "chosen by name; selection filters not applied",
+ "tested_at_ist": "2026-12-03 11:23 IST",
+ "files": {
+  "all": [
+   ".coverage",
+   "barcode/codex.py",
+   "barcode/ean.py",
+   "barcode/itf.py",
+   "barcode/upc.py",
+   "docs/changelog.rst",
+   "tests/test_init.py"
+  ],
+  "package_py": [
+   "barcode/codex.py",
+   "barcode/ean.py",
+   "barcode/itf.py",
+   "barcode/upc.py"
+  ],
+  "compiled": [],
+  "other": [
+   ".coverage",
+   "docs/changelog.rst",
+   "tests/test_init.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_init.py, tests/test_code128.py, tests/test_gs1_128.py, tests/test_ean.py, tests/test_manually.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 36,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "36 passed in 0.57s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 48,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "48 passed in 0.90s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 36,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "36 passed in 0.54s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 48,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "48 passed in 0.56s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 36,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "36 passed in 0.59s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 48,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "48 passed in 0.54s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "python_barcode-275/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 7,
+  "changed_lines_covered": 7,
+  "files": [
+   {
+    "file": "barcode/codex.py",
+    "changed_lines_total": 1,
+    "changed_lines_covered": 1
+   },
+   {
+    "file": "barcode/ean.py",
+    "changed_lines_total": 4,
+    "changed_lines_covered": 4
+   },
+   {
+    "file": "barcode/itf.py",
+    "changed_lines_total": 1,
+    "changed_lines_covered": 1
+   },
+   {
+    "file": "barcode/upc.py",
+    "changed_lines_total": 1,
+    "changed_lines_covered": 1
+   }
+  ],
+  "seconds": 1.4,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "30bdb6a70f838ea32cb554cfc62bfcdb4cd57300",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "state": "open",
+ "mergeable": true,
+ "mergeable_state": "blocked",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 4.8 GB (of 15.6 GB).",
+   "Setup check: free disk 86.8 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: python-barcode python setup install instructions https://github.com/WhyNotHugo/python-barcode site:github.com/WhyNotHugo/python-barcode",
+   "Query: python-barcode python documentation install https://github.com/WhyNotHugo/python-barcode site:github.com/WhyNotHugo/python-barcode",
+   "Query: python-barcode python install requirements https://pypi.org/project/python-barcode/ https://github.com/WhyNotHugo/python-barcode site:pypi.org",
+   "Source: python-barcode \u00b7 PyPI \u2014 https://pypi.org/project/python-barcode/",
+   "Source: GitHub - WhyNotHugo/python-barcode: \u3299\ufe0f Create standard barcodes with Python. No external dependencies. 100% Organic Python. \u00b7 GitHub \u2014 https://github.com/WhyNotHugo/python-barcode",
+   "Source: python-barcode/barcode/pybarcode.py at main \u00b7 WhyNotHugo/python-barcode \u00b7 GitHub \u2014 https://github.com/WhyNotHugo/python-barcode/blob/master/barcode/pybarcode.py",
+   "Source: python-barcode/barcode/writer.py at main \u00b7 WhyNotHugo/python-barcode \u00b7 GitHub \u2014 https://github.com/WhyNotHugo/python-barcode/blob/master/barcode/writer.py",
+   "Source: invalid ppem value with 0.15.1 but not with 0.14.0 \u00b7 Issue #217 \u00b7 WhyNotHugo/python-barcode \u00b7 GitHub \u2014 https://github.com/WhyNotHugo/python-barcode/issues/217",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: install pytest (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install pytest-cov (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install mypy (listed in tox.ini deps) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.11, >=3.9",
+   "Installed pytest 9.2.0 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed pytest-cov 7.1.0 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed mypy 2.4.1 from tox.ini (listed in tox.ini deps) on main and pr."
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "tox.ini",
+   "CONTRIBUTING.md",
+   "README.rst",
+   ".github/workflows/tests.yml",
+   ".github/workflows/publish.yml",
+   "docs/Makefile"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "pytest",
+     "name": "pytest",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-cov",
+     "name": "pytest-cov",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "mypy",
+     "name": "mypy",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "pytest",
+    "pytest-cov",
+    "mypy"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.11, >=3.9"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 3 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.11, >=3.9",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: pytest, pytest-cov, mypy."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 3
+  },
+  "installs": [
+   {
+    "package": "pytest",
+    "requirement": "pytest",
+    "version": "9.2.0",
+    "versions": {
+     "main": "9.2.0",
+     "pr": "9.2.0"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-cov",
+    "requirement": "pytest-cov",
+    "version": "7.1.0",
+    "versions": {
+     "main": "7.1.0",
+     "pr": "7.1.0"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "mypy",
+    "requirement": "mypy",
+    "version": "2.4.1",
+    "versions": {
+     "main": "2.4.1",
+     "pr": "2.4.1"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "chosen": {
+  "pr": 275,
+  "head_sha": "30bdb6a70f838ea32cb554cfc62bfcdb4cd57300",
+  "base_sha": "f4a5f731f4743479e81315ec54f50b7f55a87f5f",
+  "install": null,
+  "test_cmd": null
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "f4a5f731f4743479e81315ec54f50b7f55a87f5f",
+  "pr_sha": "b8715007ccb239b91e83002c10f39907dde84391",
+  "merge_commit": "b8715007ccb239b91e83002c10f39907dde84391",
+  "merge_parents": [
+   "f4a5f731f4743479e81315ec54f50b7f55a87f5f",
+   "30bdb6a70f838ea32cb554cfc62bfcdb4cd57300"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ f4a5f731f474 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit b8715007ccb2 (refs/pull/275/merge) of head 30bdb6a70f83"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "Non-ASCII Unicode digits currently pass the barcode validators' .isdigit() check.",
+    "source_quote": "these characters pass validation and then:",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C2",
+    "text": "When a superscript digit is supplied, the barcode creation crashes with an undocumented ValueError instead of the documented IllegalCharacterError.",
+    "source_quote": "- **crash with an undocumented `ValueError`** when `int()` later rejects the character (superscripts/circled digits), instead of the documented `IllegalCharacterError`;",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "When an Arabic-Indic digit is supplied, the barcode is silently encoded into a corrupt barcode whose str() form contains non-ASCII characters.",
+    "source_quote": "- **are silently encoded into a corrupt barcode** whose `str()` form contains non-ASCII characters (Arabic-Indic digits, which `int()` happens to accept).",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C4",
+    "text": "After the fix, non-ASCII digits are rejected consistently with the documented IllegalCharacterError.",
+    "source_quote": "Require the input to be ASCII in addition to numeric in each validator, so non-ASCII digits are rejected consistently with the documented `IllegalCharacterError`.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C5",
+    "text": "The added parametrized regression test fails on main (raw ValueError or no error) and passes with the fix.",
+    "source_quote": "The test fails on `main` (raw `ValueError` or no error) and passes with the fix.",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ],
+   "kept_first_answer": "the retry linked no claim either"
+  },
+  "model_claims_filled": [
+   {
+    "id": "probe1",
+    "claims": [
+     "C4",
+     "C5"
+    ]
+   }
+  ],
+  "diff_targets": [],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe1.py",
+    "source": "model",
+    "sha256": "4b5f20804f6ec72aa57ce844486a311c9198dd85851eaf4f30863d184ab32bc3",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-03T05:54:45.773421+00:00",
+    "inputs_sha256": "cd3880c46bd2201695a6b4b274d380441c4acde2d59e20d67382d17054b05a72",
+    "inputs": {
+     "title_chars": 51,
+     "body_chars": 1402,
+     "base_files": {
+      "barcode/codex.py": "c33abf537793557bc0f9d57391f2728635ad1b57b4113ce65200f1c7018a4fa4",
+      "barcode/ean.py": "e6306825523d58896abdc8cbe43ed7f48a865cb16008ffbceee319164ebe47a2",
+      "barcode/itf.py": "0f24de4f5134fd9560bcd2bfe5d1b08705a51f4b447fb6c38b696f194c59a2b2",
+      "barcode/upc.py": "022169eedce15933fde73ed2f3caa33da90139e9710947b8c0d602f20754c90a"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-12-03T05:54:45.965158+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_init.py",
+   "tests/test_code128.py",
+   "tests/test_gs1_128.py",
+   "tests/test_ean.py",
+   "tests/test_manually.py"
+  ],
+  "pr": [
+   "tests/test_init.py",
+   "tests/test_code128.py",
+   "tests/test_gs1_128.py",
+   "tests/test_ean.py",
+   "tests/test_manually.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "python-barcode",
+   "expected": "f4a5f731f4743479e81315ec54f50b7f55a87f5f",
+   "installed": "f4a5f731f4743479e81315ec54f50b7f55a87f5f",
+   "ok": true
+  },
+  "pr": {
+   "dist": "python-barcode",
+   "expected": "b8715007ccb239b91e83002c10f39907dde84391",
+   "installed": "b8715007ccb239b91e83002c10f39907dde84391",
+   "ok": true
+  }
+ },
+ "base_head_sha": "f4a5f731f4743479e81315ec54f50b7f55a87f5f",
+ "comparison": {
+  "same": 36,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.test_init::test_non_ascii_digits_rejected[\\u0663-ean13-12]",
+   "tests.test_init::test_non_ascii_digits_rejected[\\u0663-ean14-13]",
+   "tests.test_init::test_non_ascii_digits_rejected[\\u0663-ean8-7]",
+   "tests.test_init::test_non_ascii_digits_rejected[\\u0663-itf-6]",
+   "tests.test_init::test_non_ascii_digits_rejected[\\u0663-upca-11]",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-ean13-12]",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-ean14-13]",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-ean8-7]",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-itf-6]",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-pzn-6]",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-upca-11]"
+  ],
+  "new_tests_passing": 1,
+  "new_tests_passing_ids": [
+   "tests.test_init::test_non_ascii_digits_rejected[\\u0663-pzn-6]"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 47,
+   "pr": 48
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.test_init::test_non_ascii_digits_rejected[\\u0663-ean13-12]": "Failed: DID NOT RAISE IllegalCharacterError",
+   "tests.test_init::test_non_ascii_digits_rejected[\\u0663-ean14-13]": "Failed: DID NOT RAISE IllegalCharacterError",
+   "tests.test_init::test_non_ascii_digits_rejected[\\u0663-ean8-7]": "Failed: DID NOT RAISE IllegalCharacterError",
+   "tests.test_init::test_non_ascii_digits_rejected[\\u0663-itf-6]": "Failed: DID NOT RAISE IllegalCharacterError",
+   "tests.test_init::test_non_ascii_digits_rejected[\\u0663-upca-11]": "Failed: DID NOT RAISE IllegalCharacterError",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-ean13-12]": "ValueError: invalid literal for int() with base 10: '\u00b2'",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-ean14-13]": "ValueError: invalid literal for int() with base 10: '\u00b2'",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-ean8-7]": "ValueError: invalid literal for int() with base 10: '\u00b2'",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-itf-6]": "Failed: DID NOT RAISE IllegalCharacterError",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-pzn-6]": "ValueError: invalid literal for int() with base 10: '\u00b2'",
+   "tests.test_init::test_non_ascii_digits_rejected[\\xb2-upca-11]": "ValueError: invalid literal for int() with base 10: '\u00b2'"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-probe1",
+    "source": "model",
+    "path": "model-probes/model-probe1.py",
+    "sha256": "4b5f20804f6ec72aa57ce844486a311c9198dd85851eaf4f30863d184ab32bc3",
+    "target": "WhyNotHugo/python-barcode#275",
+    "about": "model-written probe of the changed files (no description given)",
+    "claims": [
+     {
+      "id": "C4",
+      "source": "PR description",
+      "text": "After the fix, non-ASCII digits are rejected consistently with the documented IllegalCharacterError.",
+      "covers": [
+       "c4.*"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C5",
+      "source": "PR description",
+      "text": "The added parametrized regression test fails on main (raw ValueError or no error) and passes with the fix.",
+      "covers": [
+       "c5.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe1-main-1.jsonl",
+      "probe-model-probe1-main-2.jsonl",
+      "probe-model-probe1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe1-pr-1.jsonl",
+      "probe-model-probe1-pr-2.jsonl",
+      "probe-model-probe1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c4.ean13.superscript": "ValueError",
+       "c4.ean13.arabic": null,
+       "c4.upca.superscript": "ValueError",
+       "c4.upca.arabic": null,
+       "c4.itf.superscript": null,
+       "c4.itf.arabic": null,
+       "c4.pzn7.superscript": "ValueError",
+       "c4.pzn7.arabic": "IllegalCharacterError",
+       "c5.all_illegal": false
+      },
+      {
+       "c4.ean13.superscript": "ValueError",
+       "c4.ean13.arabic": null,
+       "c4.upca.superscript": "ValueError",
+       "c4.upca.arabic": null,
+       "c4.itf.superscript": null,
+       "c4.itf.arabic": null,
+       "c4.pzn7.superscript": "ValueError",
+       "c4.pzn7.arabic": "IllegalCharacterError",
+       "c5.all_illegal": false
+      },
+      {
+       "c4.ean13.superscript": "ValueError",
+       "c4.ean13.arabic": null,
+       "c4.upca.superscript": "ValueError",
+       "c4.upca.arabic": null,
+       "c4.itf.superscript": null,
+       "c4.itf.arabic": null,
+       "c4.pzn7.superscript": "ValueError",
+       "c4.pzn7.arabic": "IllegalCharacterError",
+       "c5.all_illegal": false
+      }
+     ],
+     "pr": [
+      {
+       "c4.ean13.superscript": "IllegalCharacterError",
+       "c4.ean13.arabic": "IllegalCharacterError",
+       "c4.upca.superscript": "IllegalCharacterError",
+       "c4.upca.arabic": "IllegalCharacterError",
+       "c4.itf.superscript": "IllegalCharacterError",
+       "c4.itf.arabic": "IllegalCharacterError",
+       "c4.pzn7.superscript": "IllegalCharacterError",
+       "c4.pzn7.arabic": "IllegalCharacterError",
+       "c5.all_illegal": true
+      },
+      {
+       "c4.ean13.superscript": "IllegalCharacterError",
+       "c4.ean13.arabic": "IllegalCharacterError",
+       "c4.upca.superscript": "IllegalCharacterError",
+       "c4.upca.arabic": "IllegalCharacterError",
+       "c4.itf.superscript": "IllegalCharacterError",
+       "c4.itf.arabic": "IllegalCharacterError",
+       "c4.pzn7.superscript": "IllegalCharacterError",
+       "c4.pzn7.arabic": "IllegalCharacterError",
+       "c5.all_illegal": true
+      },
+      {
+       "c4.ean13.superscript": "IllegalCharacterError",
+       "c4.ean13.arabic": "IllegalCharacterError",
+       "c4.upca.superscript": "IllegalCharacterError",
+       "c4.upca.arabic": "IllegalCharacterError",
+       "c4.itf.superscript": "IllegalCharacterError",
+       "c4.itf.arabic": "IllegalCharacterError",
+       "c4.pzn7.superscript": "IllegalCharacterError",
+       "c4.pzn7.arabic": "IllegalCharacterError",
+       "c5.all_illegal": true
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c4.ean13.arabic",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": null,
+      "pr": "IllegalCharacterError",
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": "IllegalCharacterError"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c4.ean13.arabic\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c4.ean13.arabic\""
+       }
+      }
+     },
+     {
+      "name": "c4.ean13.superscript",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": "ValueError",
+      "pr": "IllegalCharacterError",
+      "diffs": [
+       {
+        "field": "",
+        "main": "ValueError",
+        "pr": "IllegalCharacterError"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c4.ean13.superscript\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c4.ean13.superscript\""
+       }
+      }
+     },
+     {
+      "name": "c4.itf.arabic",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": null,
+      "pr": "IllegalCharacterError",
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": "IllegalCharacterError"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c4.itf.arabic\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c4.itf.arabic\""
+       }
+      }
+     },
+     {
+      "name": "c4.itf.superscript",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": null,
+      "pr": "IllegalCharacterError",
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": "IllegalCharacterError"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c4.itf.superscript\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c4.itf.superscript\""
+       }
+      }
+     },
+     {
+      "name": "c4.pzn7.arabic",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C4",
+      "main": "IllegalCharacterError",
+      "pr": "IllegalCharacterError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c4.pzn7.arabic\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c4.pzn7.arabic\""
+       }
+      }
+     },
+     {
+      "name": "c4.pzn7.superscript",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": "ValueError",
+      "pr": "IllegalCharacterError",
+      "diffs": [
+       {
+        "field": "",
+        "main": "ValueError",
+        "pr": "IllegalCharacterError"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4.pzn7.superscript\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4.pzn7.superscript\""
+       }
+      }
+     },
+     {
+      "name": "c4.upca.arabic",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": null,
+      "pr": "IllegalCharacterError",
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": "IllegalCharacterError"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c4.upca.arabic\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c4.upca.arabic\""
+       }
+      }
+     },
+     {
+      "name": "c4.upca.superscript",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": "ValueError",
+      "pr": "IllegalCharacterError",
+      "diffs": [
+       {
+        "field": "",
+        "main": "ValueError",
+        "pr": "IllegalCharacterError"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c4.upca.superscript\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c4.upca.superscript\""
+       }
+      }
+     },
+     {
+      "name": "c5.all_illegal",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C5",
+      "main": false,
+      "pr": true,
+      "diffs": [
+       {
+        "field": "",
+        "main": false,
+        "pr": true
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c5.all_illegal\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c5.all_illegal\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "4b5f20804f6ec72aa57ce844486a311c9198dd85851eaf4f30863d184ab32bc3",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-03T05:54:45.773421+00:00",
+     "inputs_sha256": "cd3880c46bd2201695a6b4b274d380441c4acde2d59e20d67382d17054b05a72",
+     "inputs": {
+      "title_chars": 51,
+      "body_chars": 1402,
+      "base_files": {
+       "barcode/codex.py": "c33abf537793557bc0f9d57391f2728635ad1b57b4113ce65200f1c7018a4fa4",
+       "barcode/ean.py": "e6306825523d58896abdc8cbe43ed7f48a865cb16008ffbceee319164ebe47a2",
+       "barcode/itf.py": "0f24de4f5134fd9560bcd2bfe5d1b08705a51f4b447fb6c38b696f194c59a2b2",
+       "barcode/upc.py": "022169eedce15933fde73ed2f3caa33da90139e9710947b8c0d602f20754c90a"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-03T05:54:45.965158+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 5,
+     "changed_lines_covered": 4,
+     "files": [
+      {
+       "file": "barcode/codex.py",
+       "changed_lines_total": 1,
+       "changed_lines_covered": 1
+      },
+      {
+       "file": "barcode/ean.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 1
+      },
+      {
+       "file": "barcode/itf.py",
+       "changed_lines_total": 1,
+       "changed_lines_covered": 1
+      },
+      {
+       "file": "barcode/upc.py",
+       "changed_lines_total": 1,
+       "changed_lines_covered": 1
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 4 of 5 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe1.json"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "not_testable",
+    "proven",
+    "proven",
+    "proven",
+    "proven"
+   ],
+   "flagged": [],
+   "proven_claims": [
+    "C4",
+    "C5"
+   ],
+   "reason": "probe: claim(s) C4, C5 proven; probe: 1 probe(s) could not run on either side",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-probe1": {
+    "status": "measured",
+    "changed_lines_covered": 4,
+    "changed_lines_total": 5,
+    "adequacy": "adequate"
+   }
+  },
+  "not_adequate": []
+ },
+ "verdict": "verified",
+ "reason": "11 test(s) fail on main and pass on the PR; 47 test(s) ran on main, 48 on the PR; 1 new test(s) pass, 36 unchanged; probe: claim(s) C4, C5 proven; probe: 1 probe(s) could not run on either side",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "11 test(s) fail on main and pass on the PR; 47 test(s) ran on main, 48 on the PR; 1 new test(s) pass, 36 unchanged; probe: claim(s) C4, C5 proven; probe: 1 probe(s) could not run on either side",
+ "changed_lines_total": 7,
+ "changed_lines_covered": 7,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "7 of 7 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "barcode/codex.py",
+   "barcode/ean.py",
+   "barcode/itf.py",
+   "barcode/upc.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   ".coverage",
+   "docs/changelog.rst",
+   "tests/test_init.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 69.5,
+  "tests": 6.3
+ },
+ "cost": {
+  "ai_calls": 3,
+  "failed_ai_calls": 0,
+  "input_tokens": 16522,
+  "output_tokens": 5389,
+  "thinking_tokens": 4481,
+  "cost_usd": 0.009807,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.009807,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 69.5,
+   "tests": 6.3
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.004633,
+  "total_cost_usd": 0.01444,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-03/748f814/python_barcode-275"
+ }
+}

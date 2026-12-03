@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-03 on 748f814
 
-12 report(s) in this folder: 1 need attention, 8 could not be verified, 3 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+13 report(s) in this folder: 1 need attention, 8 could not be verified, 4 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -30,3 +30,4 @@
 | VERIFIED | mahmoud/boltons#865: Use membership tests for complemented IndexedSet operands | 1 test(s) fail on main and pass on the PR; 29 test(s) ran on main, 29 on the PR; 0 new test(s) pass, 28 unchanged; probe: claim(s) C3 proven | [PDF](boltons-865/REPORT.pdf) |
 | VERIFIED | mahmoud/boltons#866: Track only endpoints when formatting consecutive integer ranges | 33 test(s) ran on main, 33 on the PR; 0 new test(s) pass, 33 unchanged; probe: claim(s) C1, C2, C3 proven | [PDF](boltons-866/REPORT.pdf) |
 | VERIFIED | PyCQA/isort#2682: Keep closing split directives with parenthesized imports | 6 test(s) fail on main and pass on the PR; 212 test(s) ran on main, 225 on the PR; 13 new test(s) pass, 206 unchanged; probe: 5 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c2.marked_import_intact (C2); c2.stray_closing_paren (C2); c3.stable (C3); c5.multiline_string_regression_fixed (C5) (+1 more); probe: claim(s) C4, C6 proven | [PDF](isort-2682/REPORT.pdf) |
+| VERIFIED | WhyNotHugo/python-barcode#275: Reject non-ASCII Unicode digits in numeric barcodes | 11 test(s) fail on main and pass on the PR; 47 test(s) ran on main, 48 on the PR; 1 new test(s) pass, 36 unchanged; probe: claim(s) C4, C5 proven; probe: 1 probe(s) could not run on either side | [PDF](python_barcode-275/REPORT.pdf) |
