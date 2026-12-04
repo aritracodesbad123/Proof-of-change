@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-04 on 748f814
 
-10 report(s) in this folder: 4 need attention, 5 could not be verified, 1 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+11 report(s) in this folder: 4 need attention, 5 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -28,3 +28,4 @@
 | COULD NOT VERIFY | pytest-dev/pytest#15282: Fix: show whitespace escape codes in string diffs (issue #10704) | Tests produced no results on both sides (collection failed; see pytest logs) | [PDF](pytest-15282/REPORT.pdf) |
 | COULD NOT VERIFY | Textualize/rich#3648: Fixed legacy_windows is auto-detected as True incorrectly, when not in terminal environment | Install failed (1); see setup-main.log | [PDF](rich-3648/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#571: Honor max_table_width and min_table_width passed to get_string() | 2 test(s) fail on main and pass on the PR; 286 test(s) ran on main, 286 on the PR; 0 new test(s) pass, 284 unchanged; probe: claim(s) C2 proven | [PDF](prettytable-571/REPORT.pdf) |
+| VERIFIED | urllib3/urllib3#5325: Clamp oversized socket timeouts in urllib3.util.wait | 13 test(s) ran on main, 18 on the PR; 5 new test(s) pass, 13 unchanged; probe: 2 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c3.poll_no_overflow (C3); c3.select_no_overflow (C3); probe: claim(s) C3, C4, C5 proven | [PDF](urllib3-5325/REPORT.pdf) |

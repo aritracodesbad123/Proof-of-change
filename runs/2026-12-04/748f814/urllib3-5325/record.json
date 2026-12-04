@@ -1,0 +1,2224 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-urllib3-urllib3-5325-6b079fd98169-2026-12-04",
+ "date_ist": "2026-12-04 11:20 IST",
+ "run_date": "2026-12-04",
+ "who": "ops/daily_run.py",
+ "repo": "urllib3/urllib3",
+ "library": "urllib3",
+ "pr": {
+  "repo": "urllib3/urllib3",
+  "number": 5325,
+  "url": "https://github.com/urllib3/urllib3/pull/5325",
+  "title": "Clamp oversized socket timeouts in urllib3.util.wait",
+  "base_sha": "8883fd900057ee65f553586389ecd70269f05e04",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "6b079fd98169bf2b8013771533e263c9220f0103",
+  "merge_commit": null,
+  "tested_main_sha": "8883fd900057ee65f553586389ecd70269f05e04",
+  "tested_main_sha_label": "caller-supplied base (an ancestor of the PR head; a newer target tip was not used)"
+ },
+ "author": "JingHao-Leon",
+ "base_ref": "main",
+ "updated_at_utc": "2026-10-23T07:48:29Z",
+ "updated_at_ist": "2026-10-23 13:18 IST",
+ "ci_state": "not checked (chosen PR)",
+ "ci_detail": "chosen by name; selection filters not applied",
+ "tested_at_ist": "2026-12-04 11:20 IST",
+ "files": {
+  "all": [
+   "changelog/5324.bugfix.rst",
+   "src/urllib3/util/wait.py",
+   "test/test_wait.py"
+  ],
+  "package_py": [
+   "src/urllib3/util/wait.py"
+  ],
+  "compiled": [],
+  "other": [
+   "changelog/5324.bugfix.rst",
+   "test/test_wait.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: test/test_wait.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 13,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 6.5,
+   "pytest_summary": "13 passed in 4.67s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 18,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 6.3,
+   "pytest_summary": "18 passed in 4.79s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 13,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 6.3,
+   "pytest_summary": "13 passed in 4.77s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 18,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 6.2,
+   "pytest_summary": "18 passed in 4.69s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 13,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 6.4,
+   "pytest_summary": "13 passed in 4.83s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 18,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 6.5,
+   "pytest_summary": "18 passed in 4.93s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [
+  {
+   "source": "PR description",
+   "quote": "`poll_wait_for_socket()` multiplied by 1000 without checking the range, and `select_wait_for_socket()` passed the seconds value unchanged.",
+   "pattern": "unchanged"
+  }
+ ],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "urllib3-5325/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 18,
+  "changed_lines_covered": 18,
+  "files": [
+   {
+    "file": "src/urllib3/util/wait.py",
+    "changed_lines_total": 18,
+    "changed_lines_covered": 18
+   }
+  ],
+  "seconds": 9.4,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "6b079fd98169bf2b8013771533e263c9220f0103",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "state": "open",
+ "mergeable": true,
+ "mergeable_state": "behind",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 11.2 GB (of 15.6 GB).",
+   "Setup check: free disk 86.4 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: urllib3 python setup install instructions https://github.com/urllib3/urllib3 site:github.com/urllib3/urllib3",
+   "Query: urllib3 python documentation install https://github.com/urllib3/urllib3 site:github.com/urllib3/urllib3",
+   "Query: urllib3 python install requirements https://pypi.org/project/urllib3/ https://github.com/urllib3/urllib3 site:pypi.org",
+   "Source: Client Challenge \u2014 https://pypi.org/project/urllib3/",
+   "Source: GitHub - urllib3/urllib3: urllib3 is a user-friendly HTTP client library for Python \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3",
+   "Source: urllib3/docs/contributing.rst at main \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/blob/main/docs/contributing.rst",
+   "Source: No module named 'urllib3.packages.six' \u00b7 Issue #1518 \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/issues/1518",
+   "Source: Localization of The Urllib3 Documentation \u00b7 Issue #4951 \u00b7 urllib3/urllib3 \u00b7 GitHub \u2014 https://github.com/urllib3/urllib3/issues/4951",
+   "Source: PyPI recent updates for urllib3 \u2014 https://pypi.org/rss/project/urllib3/releases.xml",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: install trustme>=1.2.1 (listed in the test extra) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.10",
+   "Installed trustme 1.2.1 from pyproject (listed in the test extra) on main and pr."
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.md",
+   "noxfile.py",
+   "setup.cfg",
+   ".github/workflows/lint.yml",
+   ".github/workflows/changelog.yml",
+   ".github/workflows/scorecards.yml",
+   ".github/workflows/codeql.yml",
+   ".github/workflows/ci.yml",
+   ".github/workflows/publish.yml",
+   ".github/workflows/downstream.yml",
+   "docs/contributing.rst",
+   "docs/Makefile",
+   "changelog/README.rst"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "trustme>=1.2.1",
+     "name": "trustme",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "trustme>=1.2.1"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.10"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 1 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.10",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: trustme>=1.2.1."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 1
+  },
+  "installs": [
+   {
+    "package": "trustme",
+    "requirement": "trustme>=1.2.1",
+    "version": "1.2.1",
+    "versions": {
+     "main": "1.2.1",
+     "pr": "1.2.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "chosen": {
+  "pr": 5325,
+  "head_sha": "6b079fd98169bf2b8013771533e263c9220f0103",
+  "base_sha": "8883fd900057ee65f553586389ecd70269f05e04",
+  "install": null,
+  "test_cmd": null
+ },
+ "sides": {
+  "main_sha": "8883fd900057ee65f553586389ecd70269f05e04",
+  "pr_sha": "6b079fd98169bf2b8013771533e263c9220f0103",
+  "behind_target": false,
+  "explicit_base": true,
+  "supplied_base_sha": "8883fd900057ee65f553586389ecd70269f05e04",
+  "authoritative_base": "supplied",
+  "target_tip_sha": "90afd7d87cb348c16094cc24493971324be928a0",
+  "comparison_basis": "caller-supplied base vs PR head (that base is an ancestor of the head; a newer target tip was not substituted)"
+ },
+ "tested": {
+  "main": "main @ 8883fd900057 (caller-supplied base, an ancestor of the PR head)",
+  "pr": "PR head 6b079fd98169"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "`urllib3.util.wait_for_read()`, `wait_for_write()` and `wait_for_socket()` raise `OverflowError` instead of waiting when the timeout is larger than the platform socket APIs accept.",
+    "source_quote": "`urllib3.util.wait_for_read()`, `wait_for_write()` and `wait_for_socket()` raise `OverflowError` instead of waiting when the timeout is larger than the platform socket APIs accept.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C2",
+    "text": "`HTTPConnection.is_connected()` and the pyOpenSSL contrib call `wait_for_read(sock, sock.gettimeout())`, so connection liveness checks are affected as well.",
+    "source_quote": "`HTTPConnection.is_connected()` and the pyOpenSSL contrib call `wait_for_read(sock, sock.gettimeout())`, so connection liveness checks are affected as well.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "This change clamps each timeout to the maximum its backend accepts.",
+    "source_quote": "This change clamps each timeout to the maximum its backend accepts.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C4",
+    "text": "Both maxima are far longer than any real request, so clamping is indistinguishable from waiting.",
+    "source_quote": "Both maxima are far longer than any real request, so clamping is indistinguishable from waiting.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C5",
+    "text": "`timeout=0` still returns immediately on both backends (sub-millisecond), `timeout=0.05` still expires after about 52 ms, and `timeout=None` still waits indefinitely.",
+    "source_quote": "`timeout=0` still returns immediately on both backends (sub-millisecond), `timeout=0.05` still expires after about 52 ms, and `timeout=None` still waits indefinitely.",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_retried": {
+   "why": [
+    "empty probe: the code has no test statements (only imports, comments or a docstring)"
+   ]
+  },
+  "model_claims_filled": [
+   {
+    "id": "probe1",
+    "claims": [
+     "C3",
+     "C4",
+     "C5"
+    ]
+   }
+  ],
+  "model_unparseable_regeneration": {
+   "why": [
+    "empty probe: the code has no test statements (only imports, comments or a docstring)"
+   ],
+   "rejected": [
+    "p1.rejected.py"
+   ],
+   "reply": "rejected-reply.json"
+  },
+  "diff_targets": [
+   "urllib3.util.wait.select_wait_for_socket",
+   "urllib3.util.wait.poll_wait_for_socket"
+  ],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe1.py",
+    "source": "model",
+    "sha256": "da02530b5b05700a6938c5e463ee2f6a489e5e5da1418828af8bae26ba3fa9e5",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-04T05:52:38.792292+00:00",
+    "inputs_sha256": "409ac01c9621fbd9a6c224ca3d20ec5d86c9b105432511636f9433f3e350bca6",
+    "inputs": {
+     "title_chars": 52,
+     "body_chars": 3043,
+     "base_files": {
+      "src/urllib3/util/wait.py": "fe987c22b511deca8faa2d0ea29420254947e30ce419e3390a2c80ed7186b662"
+     }
+    }
+   },
+   {
+    "path": "diff-probes/diff-api.py",
+    "source": "diff",
+    "sha256": "55d7d35a3c3e3b1ebb1332c4def6d5f7c9ea8168d0ade41d6e5166534e0bac92",
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "frozen_at": "2026-12-04T05:52:38.793562+00:00",
+    "inputs_sha256": "58224c28a3040631079ffba076d6fc088b56655f9f387b3ccb649c6b337673d8",
+    "inputs": {
+     "title_chars": 0,
+     "body_chars": 0,
+     "base_files": {
+      "src/urllib3/util/wait.py": "fe987c22b511deca8faa2d0ea29420254947e30ce419e3390a2c80ed7186b662"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [
+  "pytest-socket>=0.7.0",
+  "pytest-timeout>=2.3.1",
+  "pytest-memray>=1.11.0 ; python_full_version < '3.16' and implementation_name == 'cpython' and sys_platform != 'win32'",
+  "pytest-xdist>=3.8.0",
+  "pytest-pyodide>=0.58.4"
+ ],
+ "pr_side_started_at": "2026-12-04T05:52:39.010323+00:00",
+ "test_targets": {
+  "main": [
+   "test/test_wait.py"
+  ],
+  "pr": [
+   "test/test_wait.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "urllib3",
+   "expected": "8883fd900057ee65f553586389ecd70269f05e04",
+   "installed": "8883fd900057ee65f553586389ecd70269f05e04",
+   "ok": true
+  },
+  "pr": {
+   "dist": "urllib3",
+   "expected": "6b079fd98169bf2b8013771533e263c9220f0103",
+   "installed": "6b079fd98169bf2b8013771533e263c9220f0103",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-socket>=0.7.0",
+   "pytest-timeout>=2.3.1",
+   "pytest-memray>=1.11.0 ; python_full_version < '3.16' and implementation_name == 'cpython' and sys_platform != 'win32'",
+   "pytest-xdist>=3.8.0",
+   "pytest-pyodide>=0.58.4"
+  ],
+  "installed": true
+ },
+ "pytest_plugins_off": [
+  "asyncio"
+ ],
+ "plugin_retry": {
+  "detection_fired": true,
+  "kind": "startup",
+  "plugins": [
+   "asyncio"
+  ],
+  "plugin_list_read": true,
+  "plugin_list_why": "",
+  "flags": "-p no:asyncio",
+  "outcome": "worked",
+  "main_error": "",
+  "pr_error": ""
+ },
+ "collection_plugin_note": "Setup: pytest plugin asyncio was turned off. Pytest stopped at startup the same way on both sides, and the traceback pointed into that third-party plugin (AttributeError: module 'pytest' has no attribute 'pyodide_options_stack'). The tests were run again with the plugin turned off. This does not change how the verdict is chosen. Detection fired. Pytest stopped at startup the same way on both sides. Plugin chosen: asyncio. The installed pytest plugin list was read. Retry flags: -p no:asyncio. Outcome: worked.",
+ "base_head_sha": "8883fd900057ee65f553586389ecd70269f05e04",
+ "comparison": {
+  "same": 13,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [],
+  "new_tests_passing": 5,
+  "new_tests_passing_ids": [
+   "test.test_wait::test_poll_submillisecond_timeout_is_not_truncated",
+   "test.test_wait::test_wait_for_read_timeout_too_large",
+   "test.test_wait::test_wait_for_socket_timeout_too_large[poll_wait_for_socket]",
+   "test.test_wait::test_wait_for_socket_timeout_too_large[select_wait_for_socket]",
+   "test.test_wait::test_wait_for_socket_timeout_too_large[wait_for_socket]"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 13,
+   "pr": 18
+  },
+  "messages": {},
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-probe1",
+    "source": "model",
+    "path": "model-probes/model-probe1.py",
+    "sha256": "da02530b5b05700a6938c5e463ee2f6a489e5e5da1418828af8bae26ba3fa9e5",
+    "target": "urllib3/urllib3#5325",
+    "about": "model-written probe of the changed files (no description given)",
+    "claims": [
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "This change clamps each timeout to the maximum its backend accepts.",
+      "covers": [
+       "c3.*"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C4",
+      "source": "PR description",
+      "text": "Both maxima are far longer than any real request, so clamping is indistinguishable from waiting.",
+      "covers": [
+       "c4.*"
+      ],
+      "expect": "same"
+     },
+     {
+      "id": "C5",
+      "source": "PR description",
+      "text": "`timeout=0` still returns immediately on both backends (sub-millisecond), `timeout=0.05` still expires after about 52 ms, and `timeout=None` still waits indefinitely.",
+      "covers": [
+       "c5.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe1-main-1.jsonl",
+      "probe-model-probe1-main-2.jsonl",
+      "probe-model-probe1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe1-pr-1.jsonl",
+      "probe-model-probe1-pr-2.jsonl",
+      "probe-model-probe1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c3.poll_no_overflow": true,
+       "c3.poll_clamped_timeout": 1000000000.0,
+       "c3.select_no_overflow": true,
+       "c3.select_clamped_timeout": 1000000000.0,
+       "c4.normal_timeout_behavior_0": false,
+       "c4.normal_timeout_behavior_0p05": false,
+       "c5.zero_timeout_immediate": false,
+       "c5.point05_timeout": false
+      },
+      {
+       "c3.poll_no_overflow": true,
+       "c3.poll_clamped_timeout": 1000000000.0,
+       "c3.select_no_overflow": true,
+       "c3.select_clamped_timeout": 1000000000.0,
+       "c4.normal_timeout_behavior_0": false,
+       "c4.normal_timeout_behavior_0p05": false,
+       "c5.zero_timeout_immediate": false,
+       "c5.point05_timeout": false
+      },
+      {
+       "c3.poll_no_overflow": true,
+       "c3.poll_clamped_timeout": 1000000000.0,
+       "c3.select_no_overflow": true,
+       "c3.select_clamped_timeout": 1000000000.0,
+       "c4.normal_timeout_behavior_0": false,
+       "c4.normal_timeout_behavior_0p05": false,
+       "c5.zero_timeout_immediate": false,
+       "c5.point05_timeout": false
+      }
+     ],
+     "pr": [
+      {
+       "c3.poll_no_overflow": true,
+       "c3.poll_clamped_timeout": 2147483.647,
+       "c3.select_no_overflow": true,
+       "c3.select_clamped_timeout": 2147483,
+       "c4.normal_timeout_behavior_0": false,
+       "c4.normal_timeout_behavior_0p05": false,
+       "c5.zero_timeout_immediate": false,
+       "c5.point05_timeout": false
+      },
+      {
+       "c3.poll_no_overflow": true,
+       "c3.poll_clamped_timeout": 2147483.647,
+       "c3.select_no_overflow": true,
+       "c3.select_clamped_timeout": 2147483,
+       "c4.normal_timeout_behavior_0": false,
+       "c4.normal_timeout_behavior_0p05": false,
+       "c5.zero_timeout_immediate": false,
+       "c5.point05_timeout": false
+      },
+      {
+       "c3.poll_no_overflow": true,
+       "c3.poll_clamped_timeout": 2147483.647,
+       "c3.select_no_overflow": true,
+       "c3.select_clamped_timeout": 2147483,
+       "c4.normal_timeout_behavior_0": false,
+       "c4.normal_timeout_behavior_0p05": false,
+       "c5.zero_timeout_immediate": false,
+       "c5.point05_timeout": false
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c3.poll_clamped_timeout",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C3",
+      "main": 1000000000.0,
+      "pr": 2147483.647,
+      "diffs": [
+       {
+        "field": "",
+        "main": 1000000000.0,
+        "pr": 2147483.647
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.poll_clamped_timeout\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.poll_clamped_timeout\""
+       }
+      }
+     },
+     {
+      "name": "c3.poll_no_overflow",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C3",
+      "main": true,
+      "pr": true,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.poll_no_overflow\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.poll_no_overflow\""
+       }
+      }
+     },
+     {
+      "name": "c3.select_clamped_timeout",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C3",
+      "main": 1000000000.0,
+      "pr": 2147483,
+      "diffs": [
+       {
+        "field": "",
+        "main": 1000000000.0,
+        "pr": 2147483
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c3.select_clamped_timeout\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c3.select_clamped_timeout\""
+       }
+      }
+     },
+     {
+      "name": "c3.select_no_overflow",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C3",
+      "main": true,
+      "pr": true,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c3.select_no_overflow\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c3.select_no_overflow\""
+       }
+      }
+     },
+     {
+      "name": "c4.normal_timeout_behavior_0",
+      "state": "same",
+      "label": "proven",
+      "claim": "C4",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c4.normal_timeout_behavior_0\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c4.normal_timeout_behavior_0\""
+       }
+      }
+     },
+     {
+      "name": "c4.normal_timeout_behavior_0p05",
+      "state": "same",
+      "label": "proven",
+      "claim": "C4",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4.normal_timeout_behavior_0p05\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4.normal_timeout_behavior_0p05\""
+       }
+      }
+     },
+     {
+      "name": "c5.point05_timeout",
+      "state": "same",
+      "label": "proven",
+      "claim": "C5",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c5.point05_timeout\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c5.point05_timeout\""
+       }
+      }
+     },
+     {
+      "name": "c5.zero_timeout_immediate",
+      "state": "same",
+      "label": "proven",
+      "claim": "C5",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c5.zero_timeout_immediate\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c5.zero_timeout_immediate\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "da02530b5b05700a6938c5e463ee2f6a489e5e5da1418828af8bae26ba3fa9e5",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-04T05:52:38.792292+00:00",
+     "inputs_sha256": "409ac01c9621fbd9a6c224ca3d20ec5d86c9b105432511636f9433f3e350bca6",
+     "inputs": {
+      "title_chars": 52,
+      "body_chars": 3043,
+      "base_files": {
+       "src/urllib3/util/wait.py": "fe987c22b511deca8faa2d0ea29420254947e30ce419e3390a2c80ed7186b662"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-04T05:52:39.010323+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 8,
+     "changed_lines_covered": 8,
+     "files": [
+      {
+       "file": "src/urllib3/util/wait.py",
+       "changed_lines_total": 8,
+       "changed_lines_covered": 8
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 8 of 8 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe1.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "diff-api",
+    "source": "diff",
+    "path": "diff-probes/diff-api.py",
+    "sha256": "55d7d35a3c3e3b1ebb1332c4def6d5f7c9ea8168d0ade41d6e5166534e0bac92",
+    "target": "urllib3/urllib3#5325",
+    "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-diff-api-main-1.jsonl",
+      "probe-diff-api-main-2.jsonl",
+      "probe-diff-api-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-diff-api-pr-1.jsonl",
+      "probe-diff-api-pr-2.jsonl",
+      "probe-diff-api-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "urllib3.util.wait.poll_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       }
+      },
+      {
+       "urllib3.util.wait.poll_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       }
+      },
+      {
+       "urllib3.util.wait.poll_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       }
+      }
+     ],
+     "pr": [
+      {
+       "urllib3.util.wait.poll_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       }
+      },
+      {
+       "urllib3.util.wait.poll_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       }
+      },
+      {
+       "urllib3.util.wait.poll_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.poll_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input0": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input1": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input10": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input11": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input2": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input3": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input4": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input5": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input6": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input7": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input8": {
+        "raises": "RuntimeError"
+       },
+       "urllib3.util.wait.select_wait_for_socket.input9": {
+        "raises": "RuntimeError"
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input0",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input0\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input1",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input1\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input10",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input10\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input11",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input11\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input2",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input2\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input3",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input3\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input4",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input4\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input5",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input5\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input6",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input6\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input7",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input7\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input8",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input8\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.poll_wait_for_socket.input9",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"urllib3.util.wait.poll_wait_for_socket.input9\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input0",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input0\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input1",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input1\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input10",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input10\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input11",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 16,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 16,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input11\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input2",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 17,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 17,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input2\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input3",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 18,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 18,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input3\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input4",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 19,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 19,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input4\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input5",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 20,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 20,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input5\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input6",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 21,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 21,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input6\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input7",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 22,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 22,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input7\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input8",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 23,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 23,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input8\""
+       }
+      }
+     },
+     {
+      "name": "urllib3.util.wait.select_wait_for_socket.input9",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "RuntimeError"
+      },
+      "pr": {
+       "raises": "RuntimeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 24,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 24,
+        "quote": "\"observation\": \"urllib3.util.wait.select_wait_for_socket.input9\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "freeze": {
+     "sha256": "55d7d35a3c3e3b1ebb1332c4def6d5f7c9ea8168d0ade41d6e5166534e0bac92",
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "frozen_at": "2026-12-04T05:52:38.793562+00:00",
+     "inputs_sha256": "58224c28a3040631079ffba076d6fc088b56655f9f387b3ccb649c6b337673d8",
+     "inputs": {
+      "title_chars": 0,
+      "body_chars": 0,
+      "base_files": {
+       "src/urllib3/util/wait.py": "fe987c22b511deca8faa2d0ea29420254947e30ce419e3390a2c80ed7186b662"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-04T05:52:39.010323+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 8,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "src/urllib3/util/wait.py",
+       "changed_lines_total": 8,
+       "changed_lines_covered": 4
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate",
+     "exit": 0,
+     "data": "probe-cov-diff-api.json",
+     "changed_lines_touched": 4
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "needs_human",
+    "proven",
+    "needs_human",
+    "proven",
+    "proven",
+    "proven",
+    "proven"
+   ],
+   "flagged": [],
+   "proven_claims": [
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "reason": "probe: 2 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c3.poll_no_overflow (C3); c3.select_no_overflow (C3); probe: claim(s) C3, C4, C5 proven; uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [
+    "c3.poll_no_overflow",
+    "c3.select_no_overflow"
+   ],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-probe1": {
+    "status": "measured",
+    "changed_lines_covered": 8,
+    "changed_lines_total": 8,
+    "adequacy": "adequate"
+   },
+   "diff-api": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 8,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "diff-api"
+  ]
+ },
+ "verdict": "verified",
+ "reason": "13 test(s) ran on main, 18 on the PR; 5 new test(s) pass, 13 unchanged; probe: 2 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c3.poll_no_overflow (C3); c3.select_no_overflow (C3); probe: claim(s) C3, C4, C5 proven",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "13 test(s) ran on main, 18 on the PR; 5 new test(s) pass, 13 unchanged; probe: 2 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c3.poll_no_overflow (C3); c3.select_no_overflow (C3); probe: claim(s) C3, C4, C5 proven",
+ "changed_lines_total": 18,
+ "changed_lines_covered": 18,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "18 of 18 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "src/urllib3/util/wait.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "changelog/5324.bugfix.rst",
+   "test/test_wait.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 704.7,
+  "tests": 38.2
+ },
+ "cost": {
+  "ai_calls": 4,
+  "failed_ai_calls": 0,
+  "input_tokens": 9139,
+  "output_tokens": 26822,
+  "thinking_tokens": 25502,
+  "cost_usd": 0.026881,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.026881,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 704.7,
+   "tests": 38.2
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.04698,
+  "total_cost_usd": 0.073861,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-04/748f814/urllib3-5325"
+ }
+}
