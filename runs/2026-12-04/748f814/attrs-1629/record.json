@@ -1,0 +1,2304 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-python-attrs-attrs-1629-7c3704d0a00e-2026-12-04",
+ "date_ist": "2026-12-04 11:18 IST",
+ "run_date": "2026-12-04",
+ "who": "ops/daily_run.py",
+ "repo": "python-attrs/attrs",
+ "library": "attrs",
+ "pr": {
+  "repo": "python-attrs/attrs",
+  "number": 1629,
+  "url": "https://github.com/python-attrs/attrs/pull/1629",
+  "title": "fix: support string annotations in attrs.converters.optional",
+  "base_sha": "8f767776326faaed11e6c2974798787f6e19b343",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "7c3704d0a00e6174c54587f241c12f4392d4ecca",
+  "merge_commit": null,
+  "tested_main_sha": "8f767776326faaed11e6c2974798787f6e19b343",
+  "tested_main_sha_label": "caller-supplied base (an ancestor of the PR head; a newer target tip was not used)"
+ },
+ "author": "januththedev",
+ "base_ref": "main",
+ "updated_at_utc": "2026-10-03T10:35:46Z",
+ "updated_at_ist": "2026-10-03 16:05 IST",
+ "ci_state": "not checked (chosen PR)",
+ "ci_detail": "chosen by name; selection filters not applied",
+ "tested_at_ist": "2026-12-04 11:18 IST",
+ "files": {
+  "all": [
+   "changelog.d/1629.change.md",
+   "src/attr/converters.py",
+   "tests/test_converters.py"
+  ],
+  "package_py": [
+   "src/attr/converters.py"
+  ],
+  "compiled": [],
+  "other": [
+   "changelog.d/1629.change.md",
+   "tests/test_converters.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_converters.py, tests/test_annotations.py, tests/test_make.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 366,
+   "failed": 0,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 5.0,
+   "pytest_summary": "366 passed, 2 skipped in 3.90s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 367,
+   "failed": 0,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 4.6,
+   "pytest_summary": "367 passed, 2 skipped in 3.55s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 366,
+   "failed": 0,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 3.5,
+   "pytest_summary": "366 passed, 2 skipped in 2.42s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 367,
+   "failed": 0,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 3.4,
+   "pytest_summary": "367 passed, 2 skipped in 2.30s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 366,
+   "failed": 0,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 3.3,
+   "pytest_summary": "366 passed, 2 skipped in 2.28s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 367,
+   "failed": 0,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 3.5,
+   "pytest_summary": "367 passed, 2 skipped in 2.47s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "attrs-1629/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 3,
+  "changed_lines_covered": 3,
+  "files": [
+   {
+    "file": "src/attr/converters.py",
+    "changed_lines_total": 3,
+    "changed_lines_covered": 3
+   }
+  ],
+  "seconds": 5.5,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "7c3704d0a00e6174c54587f241c12f4392d4ecca",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "state": "open",
+ "mergeable": true,
+ "mergeable_state": "blocked",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 11.0 GB (of 15.6 GB).",
+   "Setup check: free disk 86.4 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: attrs python setup install instructions https://github.com/python-attrs/attrs site:github.com/python-attrs/attrs",
+   "Query: attrs python documentation install https://github.com/python-attrs/attrs site:github.com/python-attrs/attrs",
+   "Query: attrs python install requirements https://pypi.org/project/attrs/ https://github.com/python-attrs/attrs site:pypi.org",
+   "Source: attrs/pyproject.toml at main \u00b7 python-attrs/attrs \u00b7 GitHub \u2014 https://github.com/python-attrs/attrs/blob/main/pyproject.toml",
+   "Source: attrs \u2014 https://pypi.org/project/attrs/",
+   "Source: Jython compatibility \u00b7 Issue #321 \u00b7 python-attrs/attrs \u00b7 GitHub \u2014 https://github.com/python-attrs/attrs/issues/321",
+   "Source: GitHub - python-attrs/attrs: Python Classes Without Boilerplate \u00b7 GitHub \u2014 https://github.com/python-attrs/attrs",
+   "Source: [RFC] Add attrs package \u00b7 Issue #131 \u00b7 python-attrs/attrs \u00b7 GitHub \u2014 https://github.com/python-attrs/attrs/issues/131",
+   "Source: attrs/.github/CONTRIBUTING.md at main \u00b7 python-attrs/attrs \u00b7 GitHub \u2014 https://github.com/python-attrs/attrs/blob/main/.github/CONTRIBUTING.md",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: install cloudpickle; platform_python_implementation == \"CPython\" (listed in the tests extra) on main and pr.",
+   "Setup plan: install hypothesis (listed in the tests extra) on main and pr.",
+   "Setup plan: install pympler (listed in the tests extra) on main and pr.",
+   "Setup plan: install pytest>9 (listed in the tests extra) on main and pr.",
+   "Setup plan: install pytest-xdist[psutil] (listed in the tests extra) on main and pr.",
+   "Setup plan: install watchfiles (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install cogapp (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install doc2dash (listed in tox.ini deps) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.10, >=3.9",
+   "Installed cloudpickle 3.1.3 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed hypothesis 6.170.28 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed pympler 1.1 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed pytest 9.2.0 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed pytest-xdist 3.8.0 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed watchfiles 1.3.0 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed cogapp 3.6.1 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed doc2dash 3.1.0 from tox.ini (listed in tox.ini deps) on main and pr."
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.md",
+   "tox.ini",
+   ".github/CONTRIBUTING.md",
+   ".github/workflows/zizmor.yml",
+   ".github/workflows/pypi-package.yml",
+   ".github/workflows/codeql-analysis.yml",
+   ".github/workflows/build-docset.yml",
+   ".github/workflows/ci.yml",
+   ".github/workflows/codspeed.yml",
+   "docs/Makefile",
+   "typing_tests/README.md"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "cloudpickle; platform_python_implementation == \"CPython\"",
+     "name": "cloudpickle",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "hypothesis",
+     "name": "hypothesis",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pympler",
+     "name": "pympler",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest>9",
+     "name": "pytest",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-xdist[psutil]",
+     "name": "pytest-xdist",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "watchfiles",
+     "name": "watchfiles",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "cogapp",
+     "name": "cogapp",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "doc2dash",
+     "name": "doc2dash",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "cloudpickle; platform_python_implementation == \"CPython\"",
+    "hypothesis",
+    "pympler",
+    "pytest>9",
+    "pytest-xdist[psutil]",
+    "watchfiles",
+    "cogapp",
+    "doc2dash"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.10, >=3.9"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 8 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.10, >=3.9",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: cloudpickle; platform_python_implementation == \"CPython\", hypothesis, pympler, pytest>9, pytest-xdist[psutil], watchfiles, cogapp, doc2dash."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 8
+  },
+  "installs": [
+   {
+    "package": "cloudpickle",
+    "requirement": "cloudpickle; platform_python_implementation == \"CPython\"",
+    "version": "3.1.3",
+    "versions": {
+     "main": "3.1.3",
+     "pr": "3.1.3"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "hypothesis",
+    "requirement": "hypothesis",
+    "version": "6.170.28",
+    "versions": {
+     "main": "6.170.28",
+     "pr": "6.170.28"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pympler",
+    "requirement": "pympler",
+    "version": "1.1",
+    "versions": {
+     "main": "1.1",
+     "pr": "1.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest",
+    "requirement": "pytest>9",
+    "version": "9.2.0",
+    "versions": {
+     "main": "9.2.0",
+     "pr": "9.2.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-xdist",
+    "requirement": "pytest-xdist[psutil]",
+    "version": "3.8.0",
+    "versions": {
+     "main": "3.8.0",
+     "pr": "3.8.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "watchfiles",
+    "requirement": "watchfiles",
+    "version": "1.3.0",
+    "versions": {
+     "main": "1.3.0",
+     "pr": "1.3.0"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "cogapp",
+    "requirement": "cogapp",
+    "version": "3.6.1",
+    "versions": {
+     "main": "3.6.1",
+     "pr": "3.6.1"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "doc2dash",
+    "requirement": "doc2dash",
+    "version": "3.1.0",
+    "versions": {
+     "main": "3.1.0",
+     "pr": "3.1.0"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "chosen": {
+  "pr": 1629,
+  "head_sha": "7c3704d0a00e6174c54587f241c12f4392d4ecca",
+  "base_sha": "8f767776326faaed11e6c2974798787f6e19b343",
+  "install": null,
+  "test_cmd": null
+ },
+ "sides": {
+  "main_sha": "8f767776326faaed11e6c2974798787f6e19b343",
+  "pr_sha": "7c3704d0a00e6174c54587f241c12f4392d4ecca",
+  "behind_target": false,
+  "explicit_base": true,
+  "supplied_base_sha": "8f767776326faaed11e6c2974798787f6e19b343",
+  "authoritative_base": "supplied",
+  "target_tip_sha": "cfc9a33b8f8624b8d02075b18a1984fa2f367377",
+  "comparison_basis": "caller-supplied base vs PR head (that base is an ancestor of the head; a newer target tip was not substituted)"
+ },
+ "tested": {
+  "main": "main @ 8f767776326f (caller-supplied base, an ancestor of the PR head)",
+  "pr": "PR head 7c3704d0a00e"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "The fix adds support for string annotations in attrs.converters.optional, preventing a TypeError during construction.",
+    "source_quote": "fix: support string annotations in attrs.converters.optional",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C2",
+    "text": "Using the bitwise OR operator with a string annotation, e.g., `\"int\" | None`, raises `TypeError: unsupported operand type(s) for |: 'str' and 'NoneType'`.",
+    "source_quote": "\"int\" | None` raises `TypeError: unsupported operand type(s) for |: 'str' and 'NoneType'",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "`typing.Optional[\"int\"]` correctly handles string annotations by wrapping them in a `ForwardRef`.",
+    "source_quote": "`typing.Optional[\"int\"]` handles strings correctly by wrapping them in a `ForwardRef`",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C4",
+    "text": "Version 26.1.0 used `typing.Optional[t]` whereas the current development version replaced it with `t | None`.",
+    "source_quote": "It is also a regression: 26.1.0 used `typing.Optional[t]`, and the current dev cycle replaced it with `t | None` as a Python 3.10+ modernization.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C5",
+    "text": "`t | None` and `typing.Optional[t]` are equivalent only for real type objects, not for string annotations.",
+    "source_quote": "The two are only equivalent for real type objects",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C7",
+    "text": "For real type objects, `Optional[t]` is equivalent to `t | None`, so existing behavior is preserved.",
+    "source_quote": "`Optional[t] == t | None` for real type objects, so every existing code path is unchanged;",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C8",
+    "text": "The test `TestOptional::test_string_annotations` verifies that a converter with quoted annotations receives the expected `typing.Optional[typing.ForwardRef(\"int\")]` annotation and functions correctly.",
+    "source_quote": "`TestOptional::test_string_annotations` builds a converter with quoted annotations, asserts the wrapped converter's annotations are `typing.Optional[typing.ForwardRef(\"int\")]`, and checks it still round-trips a value and accepts `None`",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [
+   {
+    "id": "C6",
+    "text": "After the change, `optional_converter.__annotations__[\"val\"]` is set to `Optional[t]` instead of `t | None`, allowing string annotations to be processed without error.",
+    "source_quote": "-        optional_converter.__annotations__[\"val\"] = t | None\n+        optional_converter.__annotations__[\"val\"] = Optional[t]  # noqa: UP045",
+    "testable": true,
+    "expect": "differs",
+    "rejected": "source_quote not found in the PR text"
+   }
+  ],
+  "diff_targets": [
+   "attr.converters.optional"
+  ],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe-c1.py",
+    "source": "model",
+    "sha256": "a3dda8af998b5fd3ba242e7b887796c6e42c5855043290c9221b6df624681e1b",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-04T05:49:28.873591+00:00",
+    "inputs_sha256": "a441e89f5c24b0ade0e6f0a64152ec8cae6e846fbe92243f74592afaa3d9722f",
+    "inputs": {
+     "title_chars": 60,
+     "body_chars": 3428,
+     "base_files": {
+      "src/attr/converters.py": "be3ce4f8ee6feb27a881b13a734665690fe4c81cfe030089c648f428229a8ed7"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-probe-c7.py",
+    "source": "model",
+    "sha256": "d8ce56dd7a70122de4202cd3aa71b53f71b63c8f20cd5252c2c79787499da477",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-04T05:49:28.873856+00:00",
+    "inputs_sha256": "a441e89f5c24b0ade0e6f0a64152ec8cae6e846fbe92243f74592afaa3d9722f",
+    "inputs": {
+     "title_chars": 60,
+     "body_chars": 3428,
+     "base_files": {
+      "src/attr/converters.py": "be3ce4f8ee6feb27a881b13a734665690fe4c81cfe030089c648f428229a8ed7"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-probe-c8.py",
+    "source": "model",
+    "sha256": "4640d7a0e63841646ec66c7b5f89632515421bf49bb7c79f17b76db7491035d9",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-04T05:49:28.874041+00:00",
+    "inputs_sha256": "a441e89f5c24b0ade0e6f0a64152ec8cae6e846fbe92243f74592afaa3d9722f",
+    "inputs": {
+     "title_chars": 60,
+     "body_chars": 3428,
+     "base_files": {
+      "src/attr/converters.py": "be3ce4f8ee6feb27a881b13a734665690fe4c81cfe030089c648f428229a8ed7"
+     }
+    }
+   },
+   {
+    "path": "diff-probes/diff-api.py",
+    "source": "diff",
+    "sha256": "984641b6bf8ef19e0f57c76e5fcf9087c31b4d9dadb7ba207496adf0bf819964",
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "frozen_at": "2026-12-04T05:49:28.875753+00:00",
+    "inputs_sha256": "cdf4a1d32c9ee55422cb3dcb50666bdd6389ad2cbb759c76881e64ccfc9212cb",
+    "inputs": {
+     "title_chars": 0,
+     "body_chars": 0,
+     "base_files": {
+      "src/attr/converters.py": "be3ce4f8ee6feb27a881b13a734665690fe4c81cfe030089c648f428229a8ed7"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [
+  "pytest-xdist[psutil]"
+ ],
+ "pr_side_started_at": "2026-12-04T05:49:29.122469+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_converters.py",
+   "tests/test_annotations.py",
+   "tests/test_make.py"
+  ],
+  "pr": [
+   "tests/test_converters.py",
+   "tests/test_annotations.py",
+   "tests/test_make.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "attrs",
+   "expected": "8f767776326faaed11e6c2974798787f6e19b343",
+   "installed": "8f767776326faaed11e6c2974798787f6e19b343",
+   "ok": true
+  },
+  "pr": {
+   "dist": "attrs",
+   "expected": "7c3704d0a00e6174c54587f241c12f4392d4ecca",
+   "installed": "7c3704d0a00e6174c54587f241c12f4392d4ecca",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-xdist[psutil]"
+  ],
+  "installed": true
+ },
+ "base_head_sha": "8f767776326faaed11e6c2974798787f6e19b343",
+ "comparison": {
+  "same": 368,
+  "same_skipped_both": 2,
+  "regressions": [],
+  "fixed": [
+   "tests.test_converters.TestOptional::test_string_annotations"
+  ],
+  "new_tests_passing": 0,
+  "new_tests_passing_ids": [],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 367,
+   "pr": 367
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.test_converters.TestOptional::test_string_annotations": "TypeError: unsupported operand type(s) for |: 'str' and 'NoneType'"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-probe-c1",
+    "source": "model",
+    "path": "model-probes/model-probe-c1.py",
+    "sha256": "a3dda8af998b5fd3ba242e7b887796c6e42c5855043290c9221b6df624681e1b",
+    "target": "python-attrs/attrs#1629",
+    "about": "Test construction of optional converter with string annotation",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": "The fix adds support for string annotations in attrs.converters.optional, preventing a TypeError during construction.",
+      "covers": [
+       "c1.construction_success",
+       "c1.construction_error"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe-c1-main-1.jsonl",
+      "probe-model-probe-c1-main-2.jsonl",
+      "probe-model-probe-c1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe-c1-pr-1.jsonl",
+      "probe-model-probe-c1-pr-2.jsonl",
+      "probe-model-probe-c1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c1.construction_success": false,
+       "c1.construction_error": "TypeError"
+      },
+      {
+       "c1.construction_success": false,
+       "c1.construction_error": "TypeError"
+      },
+      {
+       "c1.construction_success": false,
+       "c1.construction_error": "TypeError"
+      }
+     ],
+     "pr": [
+      {
+       "c1.construction_success": true,
+       "c1.construction_error": null
+      },
+      {
+       "c1.construction_success": true,
+       "c1.construction_error": null
+      },
+      {
+       "c1.construction_success": true,
+       "c1.construction_error": null
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c1.construction_error",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "TypeError",
+      "pr": null,
+      "diffs": [
+       {
+        "field": "",
+        "main": "TypeError",
+        "pr": null
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.construction_error\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.construction_error\""
+       }
+      }
+     },
+     {
+      "name": "c1.construction_success",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": false,
+      "pr": true,
+      "diffs": [
+       {
+        "field": "",
+        "main": false,
+        "pr": true
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.construction_success\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.construction_success\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "a3dda8af998b5fd3ba242e7b887796c6e42c5855043290c9221b6df624681e1b",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-04T05:49:28.873591+00:00",
+     "inputs_sha256": "a441e89f5c24b0ade0e6f0a64152ec8cae6e846fbe92243f74592afaa3d9722f",
+     "inputs": {
+      "title_chars": 60,
+      "body_chars": 3428,
+      "base_files": {
+       "src/attr/converters.py": "be3ce4f8ee6feb27a881b13a734665690fe4c81cfe030089c648f428229a8ed7"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-04T05:49:29.122469+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 3,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "src/attr/converters.py",
+       "changed_lines_total": 3,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 3 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe-c1.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-probe-c7",
+    "source": "model",
+    "path": "model-probes/model-probe-c7.py",
+    "sha256": "d8ce56dd7a70122de4202cd3aa71b53f71b63c8f20cd5252c2c79787499da477",
+    "target": "python-attrs/attrs#1629",
+    "about": "Test that real type annotations produce non-string annotations (behavior preserved)",
+    "claims": [
+     {
+      "id": "C7",
+      "source": "PR description",
+      "text": "For real type objects, `Optional[t]` is equivalent to `t | None`, so existing behavior is preserved.",
+      "covers": [
+       "c7.annotation_is_string",
+       "c7.annotation"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe-c7-main-1.jsonl",
+      "probe-model-probe-c7-main-2.jsonl",
+      "probe-model-probe-c7-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe-c7-pr-1.jsonl",
+      "probe-model-probe-c7-pr-2.jsonl",
+      "probe-model-probe-c7-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c7.annotation_is_string": false,
+       "c7.annotation": "int | None"
+      },
+      {
+       "c7.annotation_is_string": false,
+       "c7.annotation": "int | None"
+      },
+      {
+       "c7.annotation_is_string": false,
+       "c7.annotation": "int | None"
+      }
+     ],
+     "pr": [
+      {
+       "c7.annotation_is_string": false,
+       "c7.annotation": "typing.Optional[int]"
+      },
+      {
+       "c7.annotation_is_string": false,
+       "c7.annotation": "typing.Optional[int]"
+      },
+      {
+       "c7.annotation_is_string": false,
+       "c7.annotation": "typing.Optional[int]"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c7.annotation",
+      "state": "differs",
+      "label": "false_claim",
+      "claim": "C7",
+      "main": "int | None",
+      "pr": "typing.Optional[int]",
+      "diffs": [
+       {
+        "field": "",
+        "main": "int | None",
+        "pr": "typing.Optional[int]"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c7-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c7.annotation\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c7-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c7.annotation\""
+       }
+      }
+     },
+     {
+      "name": "c7.annotation_is_string",
+      "state": "same",
+      "label": "proven",
+      "claim": "C7",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c7-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c7.annotation_is_string\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c7-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c7.annotation_is_string\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "d8ce56dd7a70122de4202cd3aa71b53f71b63c8f20cd5252c2c79787499da477",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-04T05:49:28.873856+00:00",
+     "inputs_sha256": "a441e89f5c24b0ade0e6f0a64152ec8cae6e846fbe92243f74592afaa3d9722f",
+     "inputs": {
+      "title_chars": 60,
+      "body_chars": 3428,
+      "base_files": {
+       "src/attr/converters.py": "be3ce4f8ee6feb27a881b13a734665690fe4c81cfe030089c648f428229a8ed7"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-04T05:49:29.122469+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 3,
+     "changed_lines_covered": 3,
+     "files": [
+      {
+       "file": "src/attr/converters.py",
+       "changed_lines_total": 3,
+       "changed_lines_covered": 3
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 3 of 3 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe-c7.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-probe-c8",
+    "source": "model",
+    "path": "model-probes/model-probe-c8.py",
+    "sha256": "4640d7a0e63841646ec66c7b5f89632515421bf49bb7c79f17b76db7491035d9",
+    "target": "python-attrs/attrs#1629",
+    "about": "Test full behavior of optional converter with string annotation (annotation and call)",
+    "claims": [
+     {
+      "id": "C8",
+      "source": "PR description",
+      "text": "The test `TestOptional::test_string_annotations` verifies that a converter with quoted annotations receives the expected `typing.Optional[typing.ForwardRef(\"int\")]` annotation and functions correctly.",
+      "covers": [
+       "c8.annotation_repr",
+       "c8.call_success",
+       "c8.none_success",
+       "c8.error"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe-c8-main-1.jsonl",
+      "probe-model-probe-c8-main-2.jsonl",
+      "probe-model-probe-c8-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe-c8-pr-1.jsonl",
+      "probe-model-probe-c8-pr-2.jsonl",
+      "probe-model-probe-c8-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c8.error": "TypeError"
+      },
+      {
+       "c8.error": "TypeError"
+      },
+      {
+       "c8.error": "TypeError"
+      }
+     ],
+     "pr": [
+      {
+       "c8.annotation_repr": "typing.Optional[ForwardRef('int')]",
+       "c8.call_success": true,
+       "c8.none_success": true
+      },
+      {
+       "c8.annotation_repr": "typing.Optional[ForwardRef('int')]",
+       "c8.call_success": true,
+       "c8.none_success": true
+      },
+      {
+       "c8.annotation_repr": "typing.Optional[ForwardRef('int')]",
+       "c8.call_success": true,
+       "c8.none_success": true
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c8.annotation_repr",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C8",
+      "main": "<absent>",
+      "pr": "typing.Optional[ForwardRef('int')]",
+      "diffs": [
+       {
+        "field": "",
+        "main": "<absent>",
+        "pr": "typing.Optional[ForwardRef('int')]"
+       }
+      ],
+      "citations": {
+       "pr": {
+        "file": "probe-model-probe-c8-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c8.annotation_repr\""
+       }
+      }
+     },
+     {
+      "name": "c8.call_success",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C8",
+      "main": "<absent>",
+      "pr": true,
+      "diffs": [
+       {
+        "field": "",
+        "main": "<absent>",
+        "pr": true
+       }
+      ],
+      "citations": {
+       "pr": {
+        "file": "probe-model-probe-c8-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c8.call_success\""
+       }
+      }
+     },
+     {
+      "name": "c8.error",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C8",
+      "main": "TypeError",
+      "pr": "<absent>",
+      "diffs": [
+       {
+        "field": "",
+        "main": "TypeError",
+        "pr": "<absent>"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c8-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c8.error\""
+       }
+      }
+     },
+     {
+      "name": "c8.none_success",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C8",
+      "main": "<absent>",
+      "pr": true,
+      "diffs": [
+       {
+        "field": "",
+        "main": "<absent>",
+        "pr": true
+       }
+      ],
+      "citations": {
+       "pr": {
+        "file": "probe-model-probe-c8-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c8.none_success\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "4640d7a0e63841646ec66c7b5f89632515421bf49bb7c79f17b76db7491035d9",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-04T05:49:28.874041+00:00",
+     "inputs_sha256": "a441e89f5c24b0ade0e6f0a64152ec8cae6e846fbe92243f74592afaa3d9722f",
+     "inputs": {
+      "title_chars": 60,
+      "body_chars": 3428,
+      "base_files": {
+       "src/attr/converters.py": "be3ce4f8ee6feb27a881b13a734665690fe4c81cfe030089c648f428229a8ed7"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-04T05:49:29.122469+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 3,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "src/attr/converters.py",
+       "changed_lines_total": 3,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 3 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe-c8.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "diff-api",
+    "source": "diff",
+    "path": "diff-probes/diff-api.py",
+    "sha256": "984641b6bf8ef19e0f57c76e5fcf9087c31b4d9dadb7ba207496adf0bf819964",
+    "target": "python-attrs/attrs#1629",
+    "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-diff-api-main-1.jsonl",
+      "probe-diff-api-main-2.jsonl",
+      "probe-diff-api-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-diff-api-pr-1.jsonl",
+      "probe-diff-api-pr-2.jsonl",
+      "probe-diff-api-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "attr.converters.optional.input0": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input1": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input10": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input11": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input2": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input3": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input4": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input5": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input6": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input7": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input8": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input9": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       }
+      },
+      {
+       "attr.converters.optional.input0": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input1": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input10": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input11": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input2": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input3": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input4": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input5": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input6": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input7": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input8": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input9": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       }
+      },
+      {
+       "attr.converters.optional.input0": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input1": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input10": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input11": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input2": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input3": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input4": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input5": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input6": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input7": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input8": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input9": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       }
+      }
+     ],
+     "pr": [
+      {
+       "attr.converters.optional.input0": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input1": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input10": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input11": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input2": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input3": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input4": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input5": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input6": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input7": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input8": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input9": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       }
+      },
+      {
+       "attr.converters.optional.input0": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input1": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input10": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input11": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input2": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input3": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input4": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input5": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input6": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input7": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input8": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input9": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       }
+      },
+      {
+       "attr.converters.optional.input0": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input1": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input10": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input11": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input2": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input3": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input4": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input5": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input6": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input7": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input8": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       },
+       "attr.converters.optional.input9": {
+        "repr": "<function optional.<locals>.optional_converter>",
+        "type": "function"
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "attr.converters.optional.input0",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"attr.converters.optional.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"attr.converters.optional.input0\""
+       }
+      }
+     },
+     {
+      "name": "attr.converters.optional.input1",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"attr.converters.optional.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"attr.converters.optional.input1\""
+       }
+      }
+     },
+     {
+      "name": "attr.converters.optional.input10",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"attr.converters.optional.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"attr.converters.optional.input10\""
+       }
+      }
+     },
+     {
+      "name": "attr.converters.optional.input11",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"attr.converters.optional.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"attr.converters.optional.input11\""
+       }
+      }
+     },
+     {
+      "name": "attr.converters.optional.input2",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"attr.converters.optional.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"attr.converters.optional.input2\""
+       }
+      }
+     },
+     {
+      "name": "attr.converters.optional.input3",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"attr.converters.optional.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"attr.converters.optional.input3\""
+       }
+      }
+     },
+     {
+      "name": "attr.converters.optional.input4",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"attr.converters.optional.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"attr.converters.optional.input4\""
+       }
+      }
+     },
+     {
+      "name": "attr.converters.optional.input5",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"attr.converters.optional.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"attr.converters.optional.input5\""
+       }
+      }
+     },
+     {
+      "name": "attr.converters.optional.input6",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"attr.converters.optional.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"attr.converters.optional.input6\""
+       }
+      }
+     },
+     {
+      "name": "attr.converters.optional.input7",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"attr.converters.optional.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"attr.converters.optional.input7\""
+       }
+      }
+     },
+     {
+      "name": "attr.converters.optional.input8",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"attr.converters.optional.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"attr.converters.optional.input8\""
+       }
+      }
+     },
+     {
+      "name": "attr.converters.optional.input9",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "pr": {
+       "repr": "<function optional.<locals>.optional_converter>",
+       "type": "function"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"attr.converters.optional.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"attr.converters.optional.input9\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "freeze": {
+     "sha256": "984641b6bf8ef19e0f57c76e5fcf9087c31b4d9dadb7ba207496adf0bf819964",
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "frozen_at": "2026-12-04T05:49:28.875753+00:00",
+     "inputs_sha256": "cdf4a1d32c9ee55422cb3dcb50666bdd6389ad2cbb759c76881e64ccfc9212cb",
+     "inputs": {
+      "title_chars": 0,
+      "body_chars": 0,
+      "base_files": {
+       "src/attr/converters.py": "be3ce4f8ee6feb27a881b13a734665690fe4c81cfe030089c648f428229a8ed7"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-04T05:49:29.122469+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 3,
+     "changed_lines_covered": 1,
+     "files": [
+      {
+       "file": "src/attr/converters.py",
+       "changed_lines_total": 3,
+       "changed_lines_covered": 1
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 1 of 3 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-diff-api.json"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "proven",
+    "false_claim",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference"
+   ],
+   "flagged": [
+    {
+     "probe": "model-probe-c7",
+     "name": "c7.annotation",
+     "label": "false_claim",
+     "claim": "C7"
+    }
+   ],
+   "proven_claims": [
+    "C1",
+    "C7",
+    "C8"
+   ],
+   "reason": "probe: 1 observation(s) need attention: c7.annotation differs although the claim says it does not (C7); probe: claim(s) C1, C7, C8 proven; probe: 12 other observation(s) identical on both sides",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-probe-c1": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 3,
+    "adequacy": "adequate"
+   },
+   "model-probe-c7": {
+    "status": "measured",
+    "changed_lines_covered": 3,
+    "changed_lines_total": 3,
+    "adequacy": "adequate"
+   },
+   "model-probe-c8": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 3,
+    "adequacy": "adequate"
+   },
+   "diff-api": {
+    "status": "measured",
+    "changed_lines_covered": 1,
+    "changed_lines_total": 3,
+    "adequacy": "adequate"
+   }
+  },
+  "not_adequate": []
+ },
+ "verdict": "needs_attention",
+ "reason": "probe: 1 observation(s) need attention: c7.annotation differs although the claim says it does not (C7); probe: claim(s) C1, C7, C8 proven; tests: 1 test(s) fail on main and pass on the PR; 367 test(s) ran on main, 367 on the PR; 0 new test(s) pass, 368 unchanged (2 of them skipped on both sides)",
+ "verdict_before_coverage_gate": "needs_attention",
+ "reason_before_coverage_gate": "probe: 1 observation(s) need attention: c7.annotation differs although the claim says it does not (C7); probe: claim(s) C1, C7, C8 proven; tests: 1 test(s) fail on main and pass on the PR; 367 test(s) ran on main, 367 on the PR; 0 new test(s) pass, 368 unchanged (2 of them skipped on both sides)",
+ "changed_lines_total": 3,
+ "changed_lines_covered": 3,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "3 of 3 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "src/attr/converters.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "changelog.d/1629.change.md",
+   "tests/test_converters.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 93.2,
+  "tests": 23.3
+ },
+ "cost": {
+  "ai_calls": 2,
+  "failed_ai_calls": 0,
+  "input_tokens": 3801,
+  "output_tokens": 4868,
+  "thinking_tokens": 3515,
+  "cost_usd": 0.005522,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.005522,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 93.2,
+   "tests": 23.3
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.006213,
+  "total_cost_usd": 0.011735,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-04/748f814/attrs-1629"
+ }
+}
