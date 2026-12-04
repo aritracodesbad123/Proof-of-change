@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-04 on 748f814
 
-9 report(s) in this folder: 4 need attention, 4 could not be verified, 1 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+10 report(s) in this folder: 4 need attention, 5 could not be verified, 1 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -12,6 +12,7 @@
 - **COULD NOT VERIFY**: PyCQA/isort#2840: Carry quote state through semicolon continuations. Could not verify: claim(s) C1 expect a difference but no observation matches (7 test(s) fail on main and pass on the PR; 222 test(s) ran on main, 223 on the PR; 1 new test(s) pass, 215 unchanged; probe model-p1 is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count)
 - **COULD NOT VERIFY**: Delgan/loguru#1567: Fix chained exceptions missing when the exception is falsy. Could not verify: pytest did not run tests/exceptions/source/others/falsy_exception_chaining.py on the base, so that changed test file is not a pass (1 test(s) fail on main and pass on the PR; 103 test(s) ran on main, 103 on the PR; 0 new test(s) pass, 104 unchanged (2 of them skipped on both sides); probe: 6 other observation(s) identical on both sides); Limitation: pytest collected no tests from tests/exceptions/source/others/falsy_exception_chaining.py. That changed test file is not a pass, and this result does not cover it.
 - **COULD NOT VERIFY**: pytest-dev/pytest#15282: Fix: show whitespace escape codes in string diffs (issue #10704). Tests produced no results on both sides (collection failed; see pytest logs)
+- **COULD NOT VERIFY**: Textualize/rich#3648: Fixed legacy_windows is auto-detected as True incorrectly, when not in terminal environment. Install failed (1); see setup-main.log
 
 ## All reports
 
@@ -25,4 +26,5 @@
 | COULD NOT VERIFY | PyCQA/isort#2840: Carry quote state through semicolon continuations | Could not verify: claim(s) C1 expect a difference but no observation matches (7 test(s) fail on main and pass on the PR; 222 test(s) ran on main, 223 on the PR; 1 new test(s) pass, 215 unchanged; probe model-p1 is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count) | [PDF](isort-2840/REPORT.pdf) |
 | COULD NOT VERIFY | Delgan/loguru#1567: Fix chained exceptions missing when the exception is falsy | Could not verify: pytest did not run tests/exceptions/source/others/falsy_exception_chaining.py on the base, so that changed test file is not a pass (1 test(s) fail on main and pass on the PR; 103 test(s) ran on main, 103 on the PR; 0 new test(s) pass, 104 unchanged (2 of them skipped on both sides); probe: 6 other observation(s) identical on both sides); Limitation: pytest collected no tests from tests/exceptions/source/others/falsy_exception_chaining.py. That changed test file is not a pass, and this result does not cover it. | [PDF](loguru-1567/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15282: Fix: show whitespace escape codes in string diffs (issue #10704) | Tests produced no results on both sides (collection failed; see pytest logs) | [PDF](pytest-15282/REPORT.pdf) |
+| COULD NOT VERIFY | Textualize/rich#3648: Fixed legacy_windows is auto-detected as True incorrectly, when not in terminal environment | Install failed (1); see setup-main.log | [PDF](rich-3648/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#571: Honor max_table_width and min_table_width passed to get_string() | 2 test(s) fail on main and pass on the PR; 286 test(s) ran on main, 286 on the PR; 0 new test(s) pass, 284 unchanged; probe: claim(s) C2 proven | [PDF](prettytable-571/REPORT.pdf) |
