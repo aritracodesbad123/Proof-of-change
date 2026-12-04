@@ -1,0 +1,15 @@
+# Proof-of-Change go/no-go: 2026-12-04 on 748f814
+
+2 report(s) in this folder: 1 need attention, 1 could not be verified, 0 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+
+## Needs a decision first
+
+- **NEEDS ATTENTION**: python-attrs/attrs#1629: fix: support string annotations in attrs.converters.optional. Probe: 1 observation(s) need attention: c7.annotation differs although the claim says it does not (C7); probe: claim(s) C1, C7, C8 proven; tests: 1 test(s) fail on main and pass on the PR; 367 test(s) ran on main, 367 on the PR; 0 new test(s) pass, 368 unchanged (2 of them skipped on both sides)
+- **COULD NOT VERIFY**: PyCQA/isort#2834: Fix append-only mode placing added __future__ imports after code. Could not verify: probe line coverage after the setup rerun does not show a changed line ran
+
+## All reports
+
+| Verdict | Subject | Why | Report |
+|---|---|---|---|
+| NEEDS ATTENTION | python-attrs/attrs#1629: fix: support string annotations in attrs.converters.optional | Probe: 1 observation(s) need attention: c7.annotation differs although the claim says it does not (C7); probe: claim(s) C1, C7, C8 proven; tests: 1 test(s) fail on main and pass on the PR; 367 test(s) ran on main, 367 on the PR; 0 new test(s) pass, 368 unchanged (2 of them skipped on both sides) | [PDF](attrs-1629/REPORT.pdf) |
+| COULD NOT VERIFY | PyCQA/isort#2834: Fix append-only mode placing added __future__ imports after code | Could not verify: probe line coverage after the setup rerun does not show a changed line ran | [PDF](isort-2834/REPORT.pdf) |
