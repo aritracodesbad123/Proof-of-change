@@ -1,0 +1,1283 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-encode-httpx-3890-913d3670da7e-2026-12-05",
+ "date_ist": "2026-12-05 11:22 IST",
+ "run_date": "2026-12-05",
+ "who": "ops/daily_run.py",
+ "repo": "encode/httpx",
+ "library": "httpx",
+ "pr": {
+  "repo": "encode/httpx",
+  "number": 3890,
+  "url": "https://github.com/encode/httpx/pull/3890",
+  "title": "Fix _parse_header_links() when parameter value contains '='",
+  "base_sha": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "913d3670da7e17735ef3817045785f91738a696c",
+  "merge_commit": "ddf97e9c777a6095ac2ead76f01951fd6185253e",
+  "tested_main_sha": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "xtianWang",
+ "base_ref": "master",
+ "updated_at_utc": "2026-12-03T15:06:46Z",
+ "updated_at_ist": "2026-12-03 20:36 IST",
+ "ci_state": "not checked (chosen PR)",
+ "ci_detail": "chosen by name; selection filters not applied",
+ "tested_at_ist": "2026-12-05 11:22 IST",
+ "files": {
+  "all": [
+   "httpx/_models.py",
+   "tests/models/test_headers.py"
+  ],
+  "package_py": [
+   "httpx/_models.py"
+  ],
+  "compiled": [],
+  "other": [
+   "tests/models/test_headers.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.18.66+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": null,
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/models/test_headers.py, tests/models/test_whatwg.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 590,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 3.7,
+   "pytest_summary": "590 passed in 2.04s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 591,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 3.7,
+   "pytest_summary": "591 passed in 2.18s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 590,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 3.5,
+   "pytest_summary": "590 passed in 1.98s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 591,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 3.9,
+   "pytest_summary": "591 passed in 2.34s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 590,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 3.6,
+   "pytest_summary": "590 passed in 2.03s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 591,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 3.4,
+   "pytest_summary": "591 passed in 1.92s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "httpx-3890/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 1,
+  "changed_lines_covered": 1,
+  "files": [
+   {
+    "file": "httpx/_models.py",
+    "changed_lines_total": 1,
+    "changed_lines_covered": 1
+   }
+  ],
+  "seconds": 4.5,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "913d3670da7e17735ef3817045785f91738a696c",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "state": "open",
+ "mergeable": true,
+ "mergeable_state": "blocked",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 12.3 GB (of 15.6 GB).",
+   "Setup check: free disk 87.1 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: httpx python setup install instructions https://github.com/encode/httpx site:github.com/encode/httpx",
+   "Query: httpx python documentation install https://github.com/encode/httpx site:github.com/encode/httpx",
+   "Query: httpx python install requirements https://pypi.org/project/httpx/ https://github.com/encode/httpx site:pypi.org",
+   "Source: Client Challenge \u2014 https://pypi.org/project/httpx/",
+   "Source: GitHub - encode/httpx: A next generation HTTP client for Python. \ud83e\udd8b \u00b7 GitHub \u2014 https://github.com/encode/httpx",
+   "Source: Installation Error \u00b7 encode/httpx \u00b7 Discussion #3119 \u00b7 GitHub \u2014 https://github.com/encode/httpx/discussions/3119",
+   "Source: httpx/CHANGELOG.md at master \u00b7 encode/httpx \u00b7 GitHub \u2014 https://github.com/encode/httpx/blob/master/CHANGELOG.md",
+   "Source: httpx/docs/contributing.md at master \u00b7 encode/httpx \u00b7 GitHub \u2014 https://github.com/encode/httpx/blob/master/docs/contributing.md",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: certifi is noted, installed with the project.",
+   "Setup plan: httpcore is noted, installed with the project.",
+   "Setup plan: anyio is noted, installed with the project.",
+   "Setup plan: idna is noted, installed with the project.",
+   "Setup plan: install chardet==5.2.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install mkdocs==1.6.1 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install mkautodoc==0.2.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install mkdocs-material==9.6.18 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install build==1.3.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install twine==7.0.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install coverage[toml]==7.10.6 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install cryptography==45.0.7 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install mypy==1.17.1 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest==8.4.1 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install ruff==0.12.11 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install trio==0.31.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install trio-typing==0.10.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install trustme==1.2.1 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install uvicorn==0.38.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.10",
+   "Installed chardet 5.2.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed mkdocs 1.6.1 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed mkautodoc 0.2.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed mkdocs-material 9.6.18 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed build 1.3.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed twine 7.0.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed coverage 7.10.6 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed cryptography 45.0.7 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed mypy 1.17.1 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest 8.4.1 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed ruff 0.12.11 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed trio 0.31.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed trio-typing 0.10.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed trustme 1.2.1 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed uvicorn 0.38.0 from requirements.txt (listed in requirements.txt) on main and pr."
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.md",
+   ".github/CONTRIBUTING.md",
+   ".github/workflows/publish.yml",
+   ".github/workflows/test-suite.yml",
+   "docs/contributing.md",
+   "scripts/install"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "certifi",
+     "name": "certifi",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "httpcore==1.*",
+     "name": "httpcore",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "anyio",
+     "name": "anyio",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "idna",
+     "name": "idna",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "chardet==5.2.0",
+     "name": "chardet",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "mkdocs==1.6.1",
+     "name": "mkdocs",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "mkautodoc==0.2.0",
+     "name": "mkautodoc",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "mkdocs-material==9.6.18",
+     "name": "mkdocs-material",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "build==1.3.0",
+     "name": "build",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "twine==7.0.0",
+     "name": "twine",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "coverage[toml]==7.10.6",
+     "name": "coverage",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "cryptography==45.0.7",
+     "name": "cryptography",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "mypy==1.17.1",
+     "name": "mypy",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest==8.4.1",
+     "name": "pytest",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "ruff==0.12.11",
+     "name": "ruff",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "trio==0.31.0",
+     "name": "trio",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "trio-typing==0.10.0",
+     "name": "trio-typing",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "trustme==1.2.1",
+     "name": "trustme",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "uvicorn==0.38.0",
+     "name": "uvicorn",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "chardet==5.2.0",
+    "mkdocs==1.6.1",
+    "mkautodoc==0.2.0",
+    "mkdocs-material==9.6.18",
+    "build==1.3.0",
+    "twine==7.0.0",
+    "coverage[toml]==7.10.6",
+    "cryptography==45.0.7",
+    "mypy==1.17.1",
+    "pytest==8.4.1",
+    "ruff==0.12.11",
+    "trio==0.31.0",
+    "trio-typing==0.10.0",
+    "trustme==1.2.1",
+    "uvicorn==0.38.0"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.10"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 19 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.10",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: chardet==5.2.0, mkdocs==1.6.1, mkautodoc==0.2.0, mkdocs-material==9.6.18, build==1.3.0, twine==7.0.0, coverage[toml]==7.10.6, cryptography==45.0.7, mypy==1.17.1, pytest==8.4.1, ruff==0.12.11, trio==0.31.0. 4 more come with the project install."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 15
+  },
+  "installs": [
+   {
+    "package": "chardet",
+    "requirement": "chardet==5.2.0",
+    "version": "5.2.0",
+    "versions": {
+     "main": "5.2.0",
+     "pr": "5.2.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "mkdocs",
+    "requirement": "mkdocs==1.6.1",
+    "version": "1.6.1",
+    "versions": {
+     "main": "1.6.1",
+     "pr": "1.6.1"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "mkautodoc",
+    "requirement": "mkautodoc==0.2.0",
+    "version": "0.2.0",
+    "versions": {
+     "main": "0.2.0",
+     "pr": "0.2.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "mkdocs-material",
+    "requirement": "mkdocs-material==9.6.18",
+    "version": "9.6.18",
+    "versions": {
+     "main": "9.6.18",
+     "pr": "9.6.18"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "build",
+    "requirement": "build==1.3.0",
+    "version": "1.3.0",
+    "versions": {
+     "main": "1.3.0",
+     "pr": "1.3.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "twine",
+    "requirement": "twine==7.0.0",
+    "version": "7.0.0",
+    "versions": {
+     "main": "7.0.0",
+     "pr": "7.0.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "coverage",
+    "requirement": "coverage[toml]==7.10.6",
+    "version": "7.10.6",
+    "versions": {
+     "main": "7.10.6",
+     "pr": "7.10.6"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "cryptography",
+    "requirement": "cryptography==45.0.7",
+    "version": "45.0.7",
+    "versions": {
+     "main": "45.0.7",
+     "pr": "45.0.7"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "mypy",
+    "requirement": "mypy==1.17.1",
+    "version": "1.17.1",
+    "versions": {
+     "main": "1.17.1",
+     "pr": "1.17.1"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest",
+    "requirement": "pytest==8.4.1",
+    "version": "8.4.1",
+    "versions": {
+     "main": "8.4.1",
+     "pr": "8.4.1"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "ruff",
+    "requirement": "ruff==0.12.11",
+    "version": "0.12.11",
+    "versions": {
+     "main": "0.12.11",
+     "pr": "0.12.11"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "trio",
+    "requirement": "trio==0.31.0",
+    "version": "0.31.0",
+    "versions": {
+     "main": "0.31.0",
+     "pr": "0.31.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "trio-typing",
+    "requirement": "trio-typing==0.10.0",
+    "version": "0.10.0",
+    "versions": {
+     "main": "0.10.0",
+     "pr": "0.10.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "trustme",
+    "requirement": "trustme==1.2.1",
+    "version": "1.2.1",
+    "versions": {
+     "main": "1.2.1",
+     "pr": "1.2.1"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "uvicorn",
+    "requirement": "uvicorn==0.38.0",
+    "version": "0.38.0",
+    "versions": {
+     "main": "0.38.0",
+     "pr": "0.38.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "chosen": {
+  "pr": 3890,
+  "head_sha": "913d3670da7e17735ef3817045785f91738a696c",
+  "base_sha": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+  "install": null,
+  "test_cmd": null
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+  "pr_sha": "ddf97e9c777a6095ac2ead76f01951fd6185253e",
+  "merge_commit": "ddf97e9c777a6095ac2ead76f01951fd6185253e",
+  "merge_parents": [
+   "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+   "913d3670da7e17735ef3817045785f91738a696c"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "master @ e347fb5e93b9 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit ddf97e9c777a (refs/pull/3890/merge) of head 913d3670da7e"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "In httpx._models._parse_header_links(), splitting link parameters with param.split('=') raises ValueError when a parameter value itself contains '=', causing the parameter and any subsequent parameters to be silently dropped.",
+    "source_quote": "In `httpx._models._parse_header_links()`, splitting link parameters with `param.split(\"=\")` raises `ValueError` when a parameter value itself contains `=` (e.g. `Link: </page/2>; title=\"a=b\"; rel=\"next\"`). Because the surrounding `except ValueError: break` aborts parsing that link, both the parameter and any subsequent parameters such as `rel=\"next\"` are silently dropped.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C2",
+    "text": "Changing the split to param.split('=', 1) allows correct parsing of parameter values that contain '=', preserving subsequent parameters like rel='next'.",
+    "source_quote": "This PR changes the split to `param.split(\"=\", 1)` and adds a regression test in `tests/models/test_headers.py`.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C3",
+    "text": "The regression test added in tests/models/test_headers.py passes after the change.",
+    "source_quote": "- `pytest -q tests/models/test_headers.py`: 28 passed",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [],
+  "diff_targets": [],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe1.py",
+    "source": "model",
+    "sha256": "2ffe7d733d466e3a4cb1dcc3300a90155234fb67a4de74f46dde42a9805b2f38",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-05T05:55:48.455053+00:00",
+    "inputs_sha256": "69a3596c0e8a174ac37ff0a00498079b8a05fbc9fb2cfc542bb1746dcc8b366b",
+    "inputs": {
+     "title_chars": 59,
+     "body_chars": 575,
+     "base_files": {
+      "httpx/_models.py": "af118b075a5bcece608acbc989b221703935cbea128a4a98ca21a23ff3e860ac"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-12-05T05:55:48.794144+00:00",
+ "test_targets": {
+  "main": [
+   "tests/models/test_headers.py",
+   "tests/models/test_whatwg.py"
+  ],
+  "pr": [
+   "tests/models/test_headers.py",
+   "tests/models/test_whatwg.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "httpx",
+   "expected": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+   "installed": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+   "ok": true
+  },
+  "pr": {
+   "dist": "httpx",
+   "expected": "ddf97e9c777a6095ac2ead76f01951fd6185253e",
+   "installed": "ddf97e9c777a6095ac2ead76f01951fd6185253e",
+   "ok": true
+  }
+ },
+ "base_head_sha": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+ "comparison": {
+  "same": 590,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.models.test_headers::test_parse_header_links_equals_in_parameter_value"
+  ],
+  "new_tests_passing": 0,
+  "new_tests_passing_ids": [],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 591,
+   "pr": 591
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.models.test_headers::test_parse_header_links_equals_in_parameter_value": "AssertionError: assert {'/page/2': {...': '/page/2'}} == {'next': {'re...': '/page/2'}}"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-probe1",
+    "source": "model",
+    "path": "model-probes/model-probe1.py",
+    "sha256": "2ffe7d733d466e3a4cb1dcc3300a90155234fb67a4de74f46dde42a9805b2f38",
+    "target": "encode/httpx#3890",
+    "about": "Test _parse_header_links with parameter value containing '='",
+    "claims": [
+     {
+      "id": "C2",
+      "source": "PR description",
+      "text": "Changing the split to param.split('=', 1) allows correct parsing of parameter values that contain '=', preserving subsequent parameters like rel='next'.",
+      "covers": [
+       "c2.parsed_links"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "The regression test added in tests/models/test_headers.py passes after the change.",
+      "covers": [
+       "c3.dummy"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.5,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.5,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.5,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.5,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.5,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.5,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe1-main-1.jsonl",
+      "probe-model-probe1-main-2.jsonl",
+      "probe-model-probe1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe1-pr-1.jsonl",
+      "probe-model-probe1-pr-2.jsonl",
+      "probe-model-probe1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c2.parsed_links": [
+        {
+         "url": "/page/2"
+        }
+       ],
+       "c3.dummy": 0
+      },
+      {
+       "c2.parsed_links": [
+        {
+         "url": "/page/2"
+        }
+       ],
+       "c3.dummy": 0
+      },
+      {
+       "c2.parsed_links": [
+        {
+         "url": "/page/2"
+        }
+       ],
+       "c3.dummy": 0
+      }
+     ],
+     "pr": [
+      {
+       "c2.parsed_links": [
+        {
+         "url": "/page/2",
+         "title": "a=b",
+         "rel": "next"
+        }
+       ],
+       "c3.dummy": 0
+      },
+      {
+       "c2.parsed_links": [
+        {
+         "url": "/page/2",
+         "title": "a=b",
+         "rel": "next"
+        }
+       ],
+       "c3.dummy": 0
+      },
+      {
+       "c2.parsed_links": [
+        {
+         "url": "/page/2",
+         "title": "a=b",
+         "rel": "next"
+        }
+       ],
+       "c3.dummy": 0
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c2.parsed_links",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C2",
+      "main": [
+       {
+        "url": "/page/2"
+       }
+      ],
+      "pr": [
+       {
+        "url": "/page/2",
+        "title": "a=b",
+        "rel": "next"
+       }
+      ],
+      "diffs": [
+       {
+        "field": "",
+        "main": [
+         {
+          "url": "/page/2"
+         }
+        ],
+        "pr": [
+         {
+          "rel": "next",
+          "title": "a=b",
+          "url": "/page/2"
+         }
+        ]
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2.parsed_links\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2.parsed_links\""
+       }
+      }
+     },
+     {
+      "name": "c3.dummy",
+      "state": "same",
+      "label": "proven",
+      "claim": "C3",
+      "main": 0,
+      "pr": 0,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.dummy\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.dummy\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "2ffe7d733d466e3a4cb1dcc3300a90155234fb67a4de74f46dde42a9805b2f38",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-05T05:55:48.455053+00:00",
+     "inputs_sha256": "69a3596c0e8a174ac37ff0a00498079b8a05fbc9fb2cfc542bb1746dcc8b366b",
+     "inputs": {
+      "title_chars": 59,
+      "body_chars": 575,
+      "base_files": {
+       "httpx/_models.py": "af118b075a5bcece608acbc989b221703935cbea128a4a98ca21a23ff3e860ac"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-05T05:55:48.794144+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 1,
+     "changed_lines_covered": 1,
+     "files": [
+      {
+       "file": "httpx/_models.py",
+       "changed_lines_total": 1,
+       "changed_lines_covered": 1
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 1 of 1 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe1.json"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "proven"
+   ],
+   "flagged": [],
+   "proven_claims": [
+    "C2",
+    "C3"
+   ],
+   "reason": "probe: claim(s) C2, C3 proven",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-probe1": {
+    "status": "measured",
+    "changed_lines_covered": 1,
+    "changed_lines_total": 1,
+    "adequacy": "adequate"
+   }
+  },
+  "not_adequate": []
+ },
+ "verdict": "verified",
+ "reason": "1 test(s) fail on main and pass on the PR; 591 test(s) ran on main, 591 on the PR; 0 new test(s) pass, 590 unchanged; probe: claim(s) C2, C3 proven",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "1 test(s) fail on main and pass on the PR; 591 test(s) ran on main, 591 on the PR; 0 new test(s) pass, 590 unchanged; probe: claim(s) C2, C3 proven",
+ "changed_lines_total": 1,
+ "changed_lines_covered": 1,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "1 of 1 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "httpx/_models.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "tests/models/test_headers.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 235.0,
+  "tests": 21.8
+ },
+ "cost": {
+  "ai_calls": 2,
+  "failed_ai_calls": 0,
+  "input_tokens": 11023,
+  "output_tokens": 7454,
+  "thinking_tokens": 6803,
+  "cost_usd": 0.010016,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.010016,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 235.0,
+   "tests": 21.8
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.015667,
+  "total_cost_usd": 0.025683,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-05/748f814/httpx-3890"
+ }
+}
