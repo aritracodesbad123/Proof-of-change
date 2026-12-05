@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-05 on 748f814
 
-7 report(s) in this folder: 1 need attention, 4 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+8 report(s) in this folder: 1 need attention, 4 could not be verified, 3 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -21,3 +21,4 @@
 | COULD NOT VERIFY | pytest-dev/pytest#15282: Fix: show whitespace escape codes in string diffs (issue #10704) | Tests produced no results on both sides (collection failed; see pytest logs) | [PDF](pytest-15282/REPORT.pdf) |
 | VERIFIED | encode/httpx#3890: Fix _parse_header_links() when parameter value contains '=' | 1 test(s) fail on main and pass on the PR; 591 test(s) ran on main, 591 on the PR; 0 new test(s) pass, 590 unchanged; probe: claim(s) C2, C3 proven | [PDF](httpx-3890/REPORT.pdf) |
 | VERIFIED | pytoolz/toolz#669: Expose takewhile in the curried namespace | 60 test(s) ran on main, 61 on the PR; 1 new test(s) pass, 61 unchanged (1 of them skipped on both sides); probe: claim(s) C2, C3 proven; probe: 2 other observation(s) identical on both sides | [PDF](toolz-669/REPORT.pdf) |
+| VERIFIED | urllib3/urllib3#5410: Respect respect_retry_after_header=False on redirects | 5 test(s) fail on main and pass on the PR; 443 test(s) ran on main, 444 on the PR; 1 new test(s) pass, 439 unchanged (1 of them skipped on both sides); probe: claim(s) C1, C2, C5, C6, C7, C8 proven | [PDF](urllib3-5410/REPORT.pdf) |
