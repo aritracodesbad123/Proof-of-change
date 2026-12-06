@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-06 on 748f814
 
-8 report(s) in this folder: 2 need attention, 5 could not be verified, 1 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+9 report(s) in this folder: 2 need attention, 5 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -24,3 +24,4 @@
 | COULD NOT VERIFY | pytest-dev/pytest#15543: Keep sys.stdout/sys.stderr replaced by a test across capture suspend/resume | Tests produced no results on both sides (collection failed; see pytest logs); probe: claim(s) C2 proven | [PDF](pytest-15543/REPORT.pdf) |
 | COULD NOT VERIFY | urllib3/urllib3#5413: Don't fall back to exponential backoff for a zero Retry-After | Could not verify: claim(s) C1, C3, C4, C5 expect a difference but no observation matches (1 test(s) fail on main and pass on the PR; 76 test(s) ran on main, 76 on the PR; 0 new test(s) pass, 75 unchanged; probe model-probe1-rewrite is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count) | [PDF](urllib3-5413/REPORT.pdf) |
 | VERIFIED | Delgan/loguru#1568: Fix ColoringMessage desynchronization with conversion flags and nested specs | 6 test(s) fail on main and pass on the PR; 174 test(s) ran on main, 180 on the PR; 6 new test(s) pass, 168 unchanged; probe: 2 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c4.length (C4); c5.no_conv_len (C5); probe: claim(s) C4, C5 proven | [PDF](loguru-1568/REPORT.pdf) |
+| VERIFIED | urllib3/urllib3#5414: Resolve relative redirect locations in HTTPConnectionPool | 8 test(s) fail on main and pass on the PR; 388 test(s) ran on main, 388 on the PR; 0 new test(s) pass, 380 unchanged; probe: claim(s) C5 proven; probe model-probe2 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; probe model-probe3 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; probe model-probe4 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count | [PDF](urllib3-5414/REPORT.pdf) |
