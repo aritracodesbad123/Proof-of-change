@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-06 on 748f814
 
-7 report(s) in this folder: 2 need attention, 4 could not be verified, 1 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+8 report(s) in this folder: 2 need attention, 5 could not be verified, 1 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -10,6 +10,7 @@
 - **COULD NOT VERIFY**: PyCQA/isort#2848: Report each import on an indented semicolon line in find_imports_in_code. Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 1 test(s) fail on main and pass on the PR; 259 test(s) ran on main, 259 on the PR; 0 new test(s) pass, 257 unchanged (1 of them skipped on both sides); 2 test failure(s) pre-existing and identical on both sides; probe model-p1 is not_adequate (ran none of the 1 changed line(s) on the main side); its results do not count either way
 - **COULD NOT VERIFY**: prettytable/prettytable#486: Fix align setter dropping value validation on string assignment. Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 2 test(s) fail on main and pass on the PR; 286 test(s) ran on main, 286 on the PR; 0 new test(s) pass, 284 unchanged
 - **COULD NOT VERIFY**: pytest-dev/pytest#15543: Keep sys.stdout/sys.stderr replaced by a test across capture suspend/resume. Tests produced no results on both sides (collection failed; see pytest logs); probe: claim(s) C2 proven
+- **COULD NOT VERIFY**: urllib3/urllib3#5413: Don't fall back to exponential backoff for a zero Retry-After. Could not verify: claim(s) C1, C3, C4, C5 expect a difference but no observation matches (1 test(s) fail on main and pass on the PR; 76 test(s) ran on main, 76 on the PR; 0 new test(s) pass, 75 unchanged; probe model-probe1-rewrite is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count)
 
 ## All reports
 
@@ -21,4 +22,5 @@
 | COULD NOT VERIFY | PyCQA/isort#2848: Report each import on an indented semicolon line in find_imports_in_code | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 1 test(s) fail on main and pass on the PR; 259 test(s) ran on main, 259 on the PR; 0 new test(s) pass, 257 unchanged (1 of them skipped on both sides); 2 test failure(s) pre-existing and identical on both sides; probe model-p1 is not_adequate (ran none of the 1 changed line(s) on the main side); its results do not count either way | [PDF](isort-2848/REPORT.pdf) |
 | COULD NOT VERIFY | prettytable/prettytable#486: Fix align setter dropping value validation on string assignment | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 2 test(s) fail on main and pass on the PR; 286 test(s) ran on main, 286 on the PR; 0 new test(s) pass, 284 unchanged | [PDF](prettytable-486/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15543: Keep sys.stdout/sys.stderr replaced by a test across capture suspend/resume | Tests produced no results on both sides (collection failed; see pytest logs); probe: claim(s) C2 proven | [PDF](pytest-15543/REPORT.pdf) |
+| COULD NOT VERIFY | urllib3/urllib3#5413: Don't fall back to exponential backoff for a zero Retry-After | Could not verify: claim(s) C1, C3, C4, C5 expect a difference but no observation matches (1 test(s) fail on main and pass on the PR; 76 test(s) ran on main, 76 on the PR; 0 new test(s) pass, 75 unchanged; probe model-probe1-rewrite is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count) | [PDF](urllib3-5413/REPORT.pdf) |
 | VERIFIED | Delgan/loguru#1568: Fix ColoringMessage desynchronization with conversion flags and nested specs | 6 test(s) fail on main and pass on the PR; 174 test(s) ran on main, 180 on the PR; 6 new test(s) pass, 168 unchanged; probe: 2 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c4.length (C4); c5.no_conv_len (C5); probe: claim(s) C4, C5 proven | [PDF](loguru-1568/REPORT.pdf) |
