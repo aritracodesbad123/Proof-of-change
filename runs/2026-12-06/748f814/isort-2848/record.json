@@ -1,0 +1,1632 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-PyCQA-isort-2848-64f70e85aaee-2026-12-06",
+ "date_ist": "2026-12-06 11:38 IST",
+ "run_date": "2026-12-06",
+ "who": "ops/daily_run.py",
+ "repo": "PyCQA/isort",
+ "library": "isort",
+ "pr": {
+  "repo": "PyCQA/isort",
+  "number": 2848,
+  "url": "https://github.com/PyCQA/isort/pull/2848",
+  "title": "Report each import on an indented semicolon line in find_imports_in_code",
+  "base_sha": "e45081c143d000978be92d086e47d770a876b994",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "64f70e85aaee64d917884d4c62e00dfed31e2e79",
+  "merge_commit": "fea81b3d3cdd260a2d82ddc827693827447ad090",
+  "tested_main_sha": "e45081c143d000978be92d086e47d770a876b994",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "vinilpolepalli",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-06T01:16:28Z",
+ "updated_at_ist": "2026-12-06 06:46 IST",
+ "ci_state": "passing",
+ "ci_detail": "1 check runs completed without failure",
+ "tested_at_ist": "2026-12-06 11:38 IST",
+ "files": {
+  "all": [
+   "isort/identify.py",
+   "tests/unit/test_identify.py"
+  ],
+  "package_py": [
+   "isort/identify.py"
+  ],
+  "compiled": [],
+  "other": [
+   "tests/unit/test_identify.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.18.66+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/unit/test_identify.py, tests/unit/test_isort.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 256,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 1.6,
+   "pytest_summary": "2 failed, 256 passed, 1 skipped in 1.16s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 257,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 1.5,
+   "pytest_summary": "2 failed, 257 passed, 1 skipped in 1.03s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 256,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 1.6,
+   "pytest_summary": "2 failed, 256 passed, 1 skipped in 1.13s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 257,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 1.5,
+   "pytest_summary": "2 failed, 257 passed, 1 skipped in 1.04s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 256,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 1.6,
+   "pytest_summary": "2 failed, 256 passed, 1 skipped in 1.10s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 257,
+   "failed": 2,
+   "error": 0,
+   "skipped": 1,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 1.5,
+   "pytest_summary": "2 failed, 257 passed, 1 skipped in 1.03s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "isort-2848/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 1,
+  "changed_lines_covered": 1,
+  "files": [
+   {
+    "file": "isort/identify.py",
+    "changed_lines_total": 1,
+    "changed_lines_covered": 1
+   }
+  ],
+  "seconds": 29.6,
+  "exit": 1,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "64f70e85aaee64d917884d4c62e00dfed31e2e79",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 10.9 GB (of 15.6 GB).",
+   "Setup check: free disk 85.9 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: isort python setup install instructions https://github.com/PyCQA/isort site:github.com/PyCQA/isort",
+   "Query: isort python documentation install https://github.com/PyCQA/isort site:github.com/PyCQA/isort",
+   "Query: isort python install requirements https://pypi.org/project/isort/ https://github.com/PyCQA/isort site:pypi.org",
+   "Source: Client Challenge \u2014 https://pypi.org/project/isort/",
+   "Source: GitHub - PyCQA/isort: A Python utility / library to sort imports. \u00b7 GitHub \u2014 https://github.com/pycqa/isort",
+   "Source: Create sharable configuration presets for isort \u00b7 Issue #970 \u00b7 PyCQA/isort \u00b7 GitHub \u2014 https://github.com/PyCQA/isort/issues/970",
+   "Source: No CLI executable on Ubuntu 20.04 \u00b7 Issue #1947 \u00b7 PyCQA/isort \u00b7 GitHub \u2014 https://github.com/PyCQA/isort/issues/1947",
+   "Source: isort/docs/configuration/black_compatibility.md at main \u00b7 PyCQA/isort \u00b7 GitHub \u2014 https://github.com/PyCQA/isort/blob/main/docs/configuration/black_compatibility.md",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: mypy-extensions is noted, installed with the project.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.11.0, >=3.10.0"
+  ],
+  "install_docs": [
+   "tox.ini",
+   "pyproject.toml",
+   "README.md",
+   "Dockerfile",
+   ".github/workflows/build.yml",
+   ".github/workflows/release.yml",
+   ".github/workflows/continuous-integration.yml",
+   "example_isort_formatting_plugin/pyproject.toml",
+   "example_shared_isort_profile/pyproject.toml",
+   "example_isort_sorting_plugin/pyproject.toml"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "mypy-extensions>=1.1.0",
+     "name": "mypy-extensions",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.11.0, >=3.10.0"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 1 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.11.0, >=3.10.0",
+   "install_deps": "Nothing extra to install; the project's own install covers it. 1 more come with the project install."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 0
+  }
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "e45081c143d000978be92d086e47d770a876b994",
+  "pr_sha": "fea81b3d3cdd260a2d82ddc827693827447ad090",
+  "merge_commit": "fea81b3d3cdd260a2d82ddc827693827447ad090",
+  "merge_parents": [
+   "e45081c143d000978be92d086e47d770a876b994",
+   "64f70e85aaee64d917884d4c62e00dfed31e2e79"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ e45081c143d0 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit fea81b3d3cdd (refs/pull/2848/merge) of head 64f70e85aaee"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "After commit 5741a9b, identify.imports uses split_semicolon_statements, which keeps lines with leading whitespace whole, causing indented lines with multiple imports to be treated as a single import and resulting in false module reports.",
+    "source_quote": "Since 5741a9b, `identify.imports` uses `split_semicolon_statements`. That helper keeps a line whole when it starts with whitespace, which suits `parse.py` (it gets dedented import sections), but `identify.py` reads the raw, indented lines. An indented line with two imports is then read as one import and `find_imports_in_code` reports modules that don't exist:",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C2",
+    "text": "Before the problematic commit and after applying this fix, find_imports_in_code correctly returns separate entries for each import on an indented semicolon line.",
+    "source_quote": "[':2 indented import sys', ':2 indented import abc']",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "The fix strips indentation before calling split_semicolon_statements while preserving the indented flag from the raw line, ensuring that indented imports marked with 'isort: skip' are still omitted.",
+    "source_quote": "The fix passes the line to `split_semicolon_statements` without its indentation. The `indented` flag is still taken from the raw line, and an indented `import os; import sys  # isort: skip` is still not reported, like at module level.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C4",
+    "text": "The test test_indented_semicolon_imports fails without the change and passes with it.",
+    "source_quote": "Tests: `test_indented_semicolon_imports` in `tests/unit/test_identify.py` fails without the change and passes with it.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C5",
+    "text": "All unit tests pass (865 passed, 2 skipped) with 99% coverage and all lint checks (mypy, isort, flake8, ruff, bandit) are clean after the change.",
+    "source_quote": "`tests/unit` passes (865 passed, 2 skipped) with coverage at 99%, and `mypy`, `isort --profile hug --check`, `flake8`, `ruff check`, `ruff format --check` and `bandit` from the lint env are clean.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C6",
+    "text": "The change makes find_imports_in_code report each import separately on indented semicolon lines.",
+    "source_quote": "Report each import on an indented semicolon line in find_imports_in_code",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ],
+   "kept_first_answer": "the retry linked no claim either"
+  },
+  "diff_targets": [
+   "isort.identify.imports"
+  ],
+  "frozen": [
+   {
+    "path": "model-probes/model-p1.py",
+    "source": "model",
+    "sha256": "3e047118aee2487815c5477b8a56060a3fa4d2e129119e7663e8d9108e9d9d62",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-06T06:10:36.755603+00:00",
+    "inputs_sha256": "701c92123a73b39c2fed5567e4bbbaa20a2a7220f8c22f5dc1968316f9baa959",
+    "inputs": {
+     "title_chars": 72,
+     "body_chars": 1481,
+     "base_files": {
+      "isort/identify.py": "de85edc51071b51f532bb9c75e0458e0b60bfdb29e0ef9504a5b8cd2c862151e"
+     }
+    }
+   },
+   {
+    "path": "diff-probes/diff-api.py",
+    "source": "diff",
+    "sha256": "8afc9307ac2dbe052af90d10966985100f5a4c32e658cfcf492223eeee9fd648",
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "frozen_at": "2026-12-06T06:10:36.757239+00:00",
+    "inputs_sha256": "5cec211d43a5370a39e705bd624870ede9571602e3addba58af4d82e17c6d38a",
+    "inputs": {
+     "title_chars": 0,
+     "body_chars": 0,
+     "base_files": {
+      "isort/identify.py": "de85edc51071b51f532bb9c75e0458e0b60bfdb29e0ef9504a5b8cd2c862151e"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-12-06T06:10:36.957999+00:00",
+ "test_targets": {
+  "main": [
+   "tests/unit/test_identify.py",
+   "tests/unit/test_isort.py"
+  ],
+  "pr": [
+   "tests/unit/test_identify.py",
+   "tests/unit/test_isort.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "isort",
+   "expected": "e45081c143d000978be92d086e47d770a876b994",
+   "installed": "e45081c143d000978be92d086e47d770a876b994",
+   "ok": true
+  },
+  "pr": {
+   "dist": "isort",
+   "expected": "fea81b3d3cdd260a2d82ddc827693827447ad090",
+   "installed": "fea81b3d3cdd260a2d82ddc827693827447ad090",
+   "ok": true
+  }
+ },
+ "base_head_sha": "e45081c143d000978be92d086e47d770a876b994",
+ "comparison": {
+  "same": 259,
+  "same_skipped_both": 1,
+  "regressions": [],
+  "fixed": [
+   "tests.unit.test_identify::test_indented_semicolon_imports"
+  ],
+  "new_tests_passing": 0,
+  "new_tests_passing_ids": [],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [
+   "tests.unit.test_isort::test_settings_path_skip_issue_909",
+   "tests.unit.test_isort::test_skip_paths_issue_938"
+  ],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "failure_signatures": {
+   "tests.unit.test_isort::test_settings_path_skip_issue_909": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "FileNotFoundError"
+    ]
+   },
+   "tests.unit.test_isort::test_skip_paths_issue_938": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "FileNotFoundError"
+    ]
+   }
+  },
+  "executed": {
+   "main": 259,
+   "pr": 259
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.unit.test_identify::test_indented_semicolon_imports": "AssertionError: assert [':2 indented...d import abc'] == [':2 indented...d import abc']"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "pytest exit 1; 2 failure(s)/error(s) pre-existing and identical on both sides"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-p1",
+    "source": "model",
+    "path": "model-probes/model-p1.py",
+    "sha256": "3e047118aee2487815c5477b8a56060a3fa4d2e129119e7663e8d9108e9d9d62",
+    "target": "PyCQA/isort#2848",
+    "about": "Test indented semicolon imports and skip comments",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-p1-main-1.jsonl",
+      "probe-model-p1-main-2.jsonl",
+      "probe-model-p1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-p1-pr-1.jsonl",
+      "probe-model-p1-pr-2.jsonl",
+      "probe-model-p1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c1.two_imports_count": 0,
+       "c1.two_imports_has_false_import": false,
+       "c1.two_imports_modules": [],
+       "c6.two_imports_count": 0,
+       "c6.two_imports_modules": [],
+       "c3.skip_comment_count": 0
+      },
+      {
+       "c1.two_imports_count": 0,
+       "c1.two_imports_has_false_import": false,
+       "c1.two_imports_modules": [],
+       "c6.two_imports_count": 0,
+       "c6.two_imports_modules": [],
+       "c3.skip_comment_count": 0
+      },
+      {
+       "c1.two_imports_count": 0,
+       "c1.two_imports_has_false_import": false,
+       "c1.two_imports_modules": [],
+       "c6.two_imports_count": 0,
+       "c6.two_imports_modules": [],
+       "c3.skip_comment_count": 0
+      }
+     ],
+     "pr": [
+      {
+       "c1.two_imports_count": 0,
+       "c1.two_imports_has_false_import": false,
+       "c1.two_imports_modules": [],
+       "c6.two_imports_count": 0,
+       "c6.two_imports_modules": [],
+       "c3.skip_comment_count": 0
+      },
+      {
+       "c1.two_imports_count": 0,
+       "c1.two_imports_has_false_import": false,
+       "c1.two_imports_modules": [],
+       "c6.two_imports_count": 0,
+       "c6.two_imports_modules": [],
+       "c3.skip_comment_count": 0
+      },
+      {
+       "c1.two_imports_count": 0,
+       "c1.two_imports_has_false_import": false,
+       "c1.two_imports_modules": [],
+       "c6.two_imports_count": 0,
+       "c6.two_imports_modules": [],
+       "c3.skip_comment_count": 0
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c1.two_imports_count",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": 0,
+      "pr": 0,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.two_imports_count\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.two_imports_count\""
+       }
+      }
+     },
+     {
+      "name": "c1.two_imports_has_false_import",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.two_imports_has_false_import\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.two_imports_has_false_import\""
+       }
+      }
+     },
+     {
+      "name": "c1.two_imports_modules",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": [],
+      "pr": [],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c1.two_imports_modules\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c1.two_imports_modules\""
+       }
+      }
+     },
+     {
+      "name": "c3.skip_comment_count",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": 0,
+      "pr": 0,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c3.skip_comment_count\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c3.skip_comment_count\""
+       }
+      }
+     },
+     {
+      "name": "c6.two_imports_count",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": 0,
+      "pr": 0,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c6.two_imports_count\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c6.two_imports_count\""
+       }
+      }
+     },
+     {
+      "name": "c6.two_imports_modules",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": [],
+      "pr": [],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c6.two_imports_modules\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c6.two_imports_modules\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "3e047118aee2487815c5477b8a56060a3fa4d2e129119e7663e8d9108e9d9d62",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-06T06:10:36.755603+00:00",
+     "inputs_sha256": "701c92123a73b39c2fed5567e4bbbaa20a2a7220f8c22f5dc1968316f9baa959",
+     "inputs": {
+      "title_chars": 72,
+      "body_chars": 1481,
+      "base_files": {
+       "isort/identify.py": "de85edc51071b51f532bb9c75e0458e0b60bfdb29e0ef9504a5b8cd2c862151e"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-06T06:10:36.957999+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 1,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "isort/identify.py",
+       "changed_lines_total": 1,
+       "changed_lines_covered": 0
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "ran none of the 1 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-p1.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "diff-api",
+    "source": "diff",
+    "path": "diff-probes/diff-api.py",
+    "sha256": "8afc9307ac2dbe052af90d10966985100f5a4c32e658cfcf492223eeee9fd648",
+    "target": "PyCQA/isort#2848",
+    "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-diff-api-main-1.jsonl",
+      "probe-diff-api-main-2.jsonl",
+      "probe-diff-api-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-diff-api-pr-1.jsonl",
+      "probe-diff-api-pr-2.jsonl",
+      "probe-diff-api-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "isort.identify.imports.input0": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input1": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input10": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input11": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input2": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input3": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input4": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input5": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input6": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input7": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input8": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input9": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       }
+      },
+      {
+       "isort.identify.imports.input0": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input1": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input10": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input11": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input2": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input3": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input4": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input5": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input6": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input7": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input8": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input9": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       }
+      },
+      {
+       "isort.identify.imports.input0": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input1": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input10": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input11": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input2": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input3": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input4": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input5": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input6": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input7": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input8": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input9": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       }
+      }
+     ],
+     "pr": [
+      {
+       "isort.identify.imports.input0": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input1": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input10": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input11": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input2": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input3": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input4": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input5": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input6": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input7": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input8": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input9": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       }
+      },
+      {
+       "isort.identify.imports.input0": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input1": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input10": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input11": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input2": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input3": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input4": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input5": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input6": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input7": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input8": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input9": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       }
+      },
+      {
+       "isort.identify.imports.input0": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input1": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input10": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input11": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input2": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input3": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input4": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input5": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input6": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input7": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input8": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       },
+       "isort.identify.imports.input9": {
+        "repr": "<generator object imports>",
+        "type": "generator"
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "isort.identify.imports.input0",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"isort.identify.imports.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"isort.identify.imports.input0\""
+       }
+      }
+     },
+     {
+      "name": "isort.identify.imports.input1",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"isort.identify.imports.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"isort.identify.imports.input1\""
+       }
+      }
+     },
+     {
+      "name": "isort.identify.imports.input10",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"isort.identify.imports.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"isort.identify.imports.input10\""
+       }
+      }
+     },
+     {
+      "name": "isort.identify.imports.input11",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"isort.identify.imports.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"isort.identify.imports.input11\""
+       }
+      }
+     },
+     {
+      "name": "isort.identify.imports.input2",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"isort.identify.imports.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"isort.identify.imports.input2\""
+       }
+      }
+     },
+     {
+      "name": "isort.identify.imports.input3",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"isort.identify.imports.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"isort.identify.imports.input3\""
+       }
+      }
+     },
+     {
+      "name": "isort.identify.imports.input4",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"isort.identify.imports.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"isort.identify.imports.input4\""
+       }
+      }
+     },
+     {
+      "name": "isort.identify.imports.input5",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"isort.identify.imports.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"isort.identify.imports.input5\""
+       }
+      }
+     },
+     {
+      "name": "isort.identify.imports.input6",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"isort.identify.imports.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"isort.identify.imports.input6\""
+       }
+      }
+     },
+     {
+      "name": "isort.identify.imports.input7",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"isort.identify.imports.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"isort.identify.imports.input7\""
+       }
+      }
+     },
+     {
+      "name": "isort.identify.imports.input8",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"isort.identify.imports.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"isort.identify.imports.input8\""
+       }
+      }
+     },
+     {
+      "name": "isort.identify.imports.input9",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object imports>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"isort.identify.imports.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"isort.identify.imports.input9\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "freeze": {
+     "sha256": "8afc9307ac2dbe052af90d10966985100f5a4c32e658cfcf492223eeee9fd648",
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "frozen_at": "2026-12-06T06:10:36.757239+00:00",
+     "inputs_sha256": "5cec211d43a5370a39e705bd624870ede9571602e3addba58af4d82e17c6d38a",
+     "inputs": {
+      "title_chars": 0,
+      "body_chars": 0,
+      "base_files": {
+       "isort/identify.py": "de85edc51071b51f532bb9c75e0458e0b60bfdb29e0ef9504a5b8cd2c862151e"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-06T06:10:36.957999+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 1,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "isort/identify.py",
+       "changed_lines_total": 1,
+       "changed_lines_covered": 0
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "ran none of the 1 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-diff-api.json"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference"
+   ],
+   "flagged": [],
+   "proven_claims": [],
+   "reason": "probe: 18 other observation(s) identical on both sides",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-p1": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 1,
+    "adequacy": "not_adequate"
+   },
+   "diff-api": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 1,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "diff-api",
+   "model-p1"
+  ]
+ },
+ "verdict": "could_not_verify",
+ "reason": "not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 1 test(s) fail on main and pass on the PR; 259 test(s) ran on main, 259 on the PR; 0 new test(s) pass, 257 unchanged (1 of them skipped on both sides); 2 test failure(s) pre-existing and identical on both sides; probe model-p1 is not_adequate (ran none of the 1 changed line(s) on the main side); its results do not count either way",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "1 test(s) fail on main and pass on the PR; 259 test(s) ran on main, 259 on the PR; 0 new test(s) pass, 257 unchanged (1 of them skipped on both sides); 2 test failure(s) pre-existing and identical on both sides; probe model-p1 is not_adequate (ran none of the 1 changed line(s) on the main side); its results do not count either way",
+ "changed_lines_total": 1,
+ "changed_lines_covered": 1,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "1 of 1 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "verdict_before_ai_probe_gate": "verified",
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "isort/identify.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "tests/unit/test_identify.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 197.5,
+  "tests": 9.3
+ },
+ "cost": {
+  "ai_calls": 3,
+  "failed_ai_calls": 0,
+  "input_tokens": 6914,
+  "output_tokens": 24332,
+  "thinking_tokens": 22991,
+  "cost_usd": 0.023973,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.023973,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 197.5,
+   "tests": 9.3
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.013167,
+  "total_cost_usd": 0.03714,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-06/748f814/isort-2848"
+ }
+}
