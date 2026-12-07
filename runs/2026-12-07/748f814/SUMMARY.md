@@ -1,0 +1,15 @@
+# Proof-of-Change go/no-go: 2026-12-07 on 748f814
+
+2 report(s) in this folder: 0 need attention, 2 could not be verified, 0 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+
+## Needs a decision first
+
+- **COULD NOT VERIFY**: python-attrs/attrs#1572: Handle attrs.asdict sets of instances. Could not verify: claim(s) C2 expect a difference but no observation matches (2 test(s) fail on main and pass on the PR; 91 test(s) ran on main, 91 on the PR; 0 new test(s) pass, 89 unchanged; probe model-p1 is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count; probe model-p2-rewrite is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count)
+- **COULD NOT VERIFY**: pyinvoke/invoke#1110: Allow listing subcollections in insertion order. Could not verify: an agreeing probe result is advisory (the probe input may not reach the changed code; the tests already prove the change); that note does not verify the pull request (3 test(s) fail on main and pass on the PR; 217 test(s) ran on main, 217 on the PR; 0 new test(s) pass, 216 unchanged (2 of them skipped on both sides); probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.subcoll_order_false_flat (C1); probe model-probe1 has no measured line coverage (no coverage data); it does not count as covering the change)
+
+## All reports
+
+| Verdict | Subject | Why | Report |
+|---|---|---|---|
+| COULD NOT VERIFY | python-attrs/attrs#1572: Handle attrs.asdict sets of instances | Could not verify: claim(s) C2 expect a difference but no observation matches (2 test(s) fail on main and pass on the PR; 91 test(s) ran on main, 91 on the PR; 0 new test(s) pass, 89 unchanged; probe model-p1 is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count; probe model-p2-rewrite is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count) | [PDF](attrs-1572/REPORT.pdf) |
+| COULD NOT VERIFY | pyinvoke/invoke#1110: Allow listing subcollections in insertion order | Could not verify: an agreeing probe result is advisory (the probe input may not reach the changed code; the tests already prove the change); that note does not verify the pull request (3 test(s) fail on main and pass on the PR; 217 test(s) ran on main, 217 on the PR; 0 new test(s) pass, 216 unchanged (2 of them skipped on both sides); probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.subcoll_order_false_flat (C1); probe model-probe1 has no measured line coverage (no coverage data); it does not count as covering the change) | [PDF](invoke-1110/REPORT.pdf) |
