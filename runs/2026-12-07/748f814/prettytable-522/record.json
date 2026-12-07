@@ -1,0 +1,2012 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-prettytable-prettytable-522-3f41d145e130-2026-12-07",
+ "date_ist": "2026-12-07 11:44 IST",
+ "run_date": "2026-12-07",
+ "who": "ops/daily_run.py",
+ "repo": "prettytable/prettytable",
+ "library": "prettytable",
+ "pr": {
+  "repo": "prettytable/prettytable",
+  "number": 522,
+  "url": "https://github.com/prettytable/prettytable/pull/522",
+  "title": "Apply column-option callbacks during dictionary updates",
+  "base_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "3f41d145e1304734248e9989e4aa02adc99aeec8",
+  "merge_commit": "4cc78afa2cf6fe8950b0026ad3b368f4fc8ce9ea",
+  "tested_main_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "yuefdev",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-06T22:24:58Z",
+ "updated_at_ist": "2026-12-07 03:54 IST",
+ "ci_state": "none",
+ "ci_detail": "no check runs visible",
+ "tested_at_ist": "2026-12-07 11:44 IST",
+ "files": {
+  "all": [
+   "src/prettytable/prettytable.py",
+   "tests/test_option_updates.py"
+  ],
+  "package_py": [
+   "src/prettytable/prettytable.py"
+  ],
+  "compiled": [],
+  "other": [
+   "tests/test_option_updates.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.18.66+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_option_updates.py, tests/test_prettytable.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 218,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.5,
+   "pytest_summary": "218 passed in 0.86s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 223,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.4,
+   "pytest_summary": "223 passed in 0.84s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 218,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.4,
+   "pytest_summary": "218 passed in 0.84s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 223,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.5,
+   "pytest_summary": "223 passed in 0.84s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 218,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.5,
+   "pytest_summary": "218 passed in 0.84s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 223,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.5,
+   "pytest_summary": "223 passed in 0.85s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "prettytable-522/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 3,
+  "changed_lines_covered": 3,
+  "files": [
+   {
+    "file": "src/prettytable/prettytable.py",
+    "changed_lines_total": 3,
+    "changed_lines_covered": 3
+   }
+  ],
+  "seconds": 2.9,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "3f41d145e1304734248e9989e4aa02adc99aeec8",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 11.0 GB (of 15.6 GB).",
+   "Setup check: free disk 86.3 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: prettytable python setup install instructions https://github.com/prettytable/prettytable site:github.com/prettytable/prettytable",
+   "Query: prettytable python documentation install https://github.com/prettytable/prettytable site:github.com/prettytable/prettytable",
+   "Query: prettytable python install requirements https://pypi.org/project/prettytable/ https://github.com/prettytable/prettytable site:pypi.org",
+   "Source: prettytable/pyproject.toml at main \u00b7 prettytable/prettytable \u00b7 GitHub \u2014 https://github.com/prettytable/prettytable/blob/main/pyproject.toml",
+   "Source: prettytable/README.md at main \u00b7 prettytable/prettytable \u00b7 GitHub \u2014 https://github.com/prettytable/prettytable/blob/master/README.md",
+   "Source: Client Challenge \u2014 https://pypi.org/project/prettytable/",
+   "Source: GitHub - prettytable/prettytable: Display tabular data in a visually appealing ASCII table format \u00b7 GitHub \u2014 https://github.com/prettytable/prettytable",
+   "Source: Unable to import prettytable \u00b7 Issue #120 \u00b7 prettytable/prettytable \u00b7 GitHub \u2014 https://github.com/prettytable/prettytable/issues/120",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: wcwidth is noted, installed with the project.",
+   "Setup plan: install pytest>=9 (listed in the tests extra) on main and pr.",
+   "Setup plan: install pytest-cov (listed in the tests extra) on main and pr.",
+   "Setup plan: install pytest-lazy-fixtures (listed in the tests extra) on main and pr.",
+   "Setup plan: install mypy==2.4.1 (listed in requirements-mypy.txt) on main and pr.",
+   "Setup plan: install types-colorama (listed in requirements-mypy.txt) on main and pr.",
+   "Setup plan: install prek (listed in tox.ini deps) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.11",
+   "Installed pytest 9.2.0 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed pytest-cov 7.1.0 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed pytest-lazy-fixtures 1.4.1 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed mypy 2.4.1 from requirements-mypy.txt (listed in requirements-mypy.txt) on main and pr.",
+   "Installed types-colorama 0.4.15.20260508 from requirements-mypy.txt (listed in requirements-mypy.txt) on main and pr.",
+   "Installed prek 0.6.0 from tox.ini (listed in tox.ini deps) on main and pr."
+  ],
+  "install_docs": [
+   "tox.ini",
+   "pyproject.toml",
+   "README.md",
+   ".github/workflows/test.yml",
+   ".github/workflows/require-pr-label.yml",
+   ".github/workflows/release.yml",
+   ".github/workflows/lint.yml",
+   ".github/workflows/release-drafter.yml",
+   ".github/workflows/labels.yml"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "wcwidth>=0.3.5",
+     "name": "wcwidth",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest>=9",
+     "name": "pytest",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-cov",
+     "name": "pytest-cov",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-lazy-fixtures",
+     "name": "pytest-lazy-fixtures",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "mypy==2.4.1",
+     "name": "mypy",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements-mypy.txt",
+     "reason": "listed in requirements-mypy.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "types-colorama",
+     "name": "types-colorama",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements-mypy.txt",
+     "reason": "listed in requirements-mypy.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "prek",
+     "name": "prek",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "pytest>=9",
+    "pytest-cov",
+    "pytest-lazy-fixtures",
+    "mypy==2.4.1",
+    "types-colorama",
+    "prek"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.11"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 7 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.11",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: pytest>=9, pytest-cov, pytest-lazy-fixtures, mypy==2.4.1, types-colorama, prek. 1 more come with the project install."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 6
+  },
+  "installs": [
+   {
+    "package": "pytest",
+    "requirement": "pytest>=9",
+    "version": "9.2.0",
+    "versions": {
+     "main": "9.2.0",
+     "pr": "9.2.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-cov",
+    "requirement": "pytest-cov",
+    "version": "7.1.0",
+    "versions": {
+     "main": "7.1.0",
+     "pr": "7.1.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-lazy-fixtures",
+    "requirement": "pytest-lazy-fixtures",
+    "version": "1.4.1",
+    "versions": {
+     "main": "1.4.1",
+     "pr": "1.4.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "mypy",
+    "requirement": "mypy==2.4.1",
+    "version": "2.4.1",
+    "versions": {
+     "main": "2.4.1",
+     "pr": "2.4.1"
+    },
+    "source": "requirements-mypy.txt",
+    "reason": "listed in requirements-mypy.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "types-colorama",
+    "requirement": "types-colorama",
+    "version": "0.4.15.20260508",
+    "versions": {
+     "main": "0.4.15.20260508",
+     "pr": "0.4.15.20260508"
+    },
+    "source": "requirements-mypy.txt",
+    "reason": "listed in requirements-mypy.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "prek",
+    "requirement": "prek",
+    "version": "0.6.0",
+    "versions": {
+     "main": "0.6.0",
+     "pr": "0.6.0"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+  "pr_sha": "4cc78afa2cf6fe8950b0026ad3b368f4fc8ce9ea",
+  "merge_commit": "4cc78afa2cf6fe8950b0026ad3b368f4fc8ce9ea",
+  "merge_parents": [
+   "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+   "3f41d145e1304734248e9989e4aa02adc99aeec8"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ a2aae1c13d56 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit 4cc78afa2cf6 (refs/pull/522/merge) of head 3f41d145e130"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": ".update() now triggers ObservableDict assignment callbacks when updating a column-option dictionary.",
+    "source_quote": "Apply column-option callbacks during dictionary updates",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C2",
+    "text": "Route `.update()` entries through `self[key] = value`, keeping mapping, key/value-iterable and keyword inputs supported, including a column named `self`.",
+    "source_quote": "Route `.update()` entries through `self[key] = value`, keeping mapping, key/value-iterable and keyword inputs supported, including a column named `self`.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C3",
+    "text": "Three regressions failed before the change; the keyword-input controls also pass.",
+    "source_quote": "Three regressions failed before the change; the keyword-input controls also pass.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C4",
+    "text": "On Windows/Python 3.13.15, tox's full test environment passes all 342 tests, mypy passes, and the complete lint environment passes (including Ruff, Black and repository configuration checks).",
+    "source_quote": "On Windows/Python 3.13.15, tox's full test environment passes all 342 tests, mypy passes, and the complete lint environment passes (including Ruff, Black and repository configuration checks).",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_retried": {
+   "why": [
+    "some \"covers\" name no observation the probe code records (C1:c1.update_triggers_callback, C2:c2.update_mapping_works, C2:c2.update_iterable_works, C2:c2.update_keyword_works, C2:c2.update_self_key_works, C3:c3.regression1_raises); each cover must be an observation name the code prints, or an fnmatch pattern that matches some of them"
+   ],
+   "kept_first_answer": "the retry had fewer usable probes"
+  },
+  "model_unmatched_covers": [
+   "C1:c1.update_triggers_callback",
+   "C2:c2.update_mapping_works",
+   "C2:c2.update_iterable_works",
+   "C2:c2.update_keyword_works",
+   "C2:c2.update_self_key_works",
+   "C3:c3.regression1_raises",
+   "C3:c3.regression2_removes_float_format",
+   "C3:c3.regression3_raises"
+  ],
+  "diff_targets": [],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe-c1.py",
+    "source": "model",
+    "sha256": "cb171cd3afb03d16ad27c7683df85498d30f81456a20bba9ec3bc90f5e7f115b",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-07T06:16:22.390238+00:00",
+    "inputs_sha256": "90f02bc316cdebf035b397bed0a4ef017f0ac1efd03103592f9443a4456062b1",
+    "inputs": {
+     "title_chars": 55,
+     "body_chars": 753,
+     "base_files": {
+      "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-probe-c2.py",
+    "source": "model",
+    "sha256": "c700c7918df13a9f7a787447949d92704cacc3398e72b124c2474099ab5c605f",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-07T06:16:22.390395+00:00",
+    "inputs_sha256": "90f02bc316cdebf035b397bed0a4ef017f0ac1efd03103592f9443a4456062b1",
+    "inputs": {
+     "title_chars": 55,
+     "body_chars": 753,
+     "base_files": {
+      "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-probe-c3.py",
+    "source": "model",
+    "sha256": "d921abef9069fd30b10742a36829f3738752c447983661749ccf451b57c322b9",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-07T06:16:22.390474+00:00",
+    "inputs_sha256": "90f02bc316cdebf035b397bed0a4ef017f0ac1efd03103592f9443a4456062b1",
+    "inputs": {
+     "title_chars": 55,
+     "body_chars": 753,
+     "base_files": {
+      "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [
+  "pytest",
+  "pytest-cov",
+  "pytest-lazy-fixtures"
+ ],
+ "pr_side_started_at": "2026-12-07T06:16:22.665094+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_prettytable.py"
+  ],
+  "pr": [
+   "tests/test_option_updates.py",
+   "tests/test_prettytable.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "prettytable",
+   "expected": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+   "installed": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+   "ok": true
+  },
+  "pr": {
+   "dist": "prettytable",
+   "expected": "4cc78afa2cf6fe8950b0026ad3b368f4fc8ce9ea",
+   "installed": "4cc78afa2cf6fe8950b0026ad3b368f4fc8ce9ea",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-lazy-fixtures"
+  ],
+  "installed": true
+ },
+ "base_head_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+ "comparison": {
+  "same": 218,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.test_option_updates::test_alignment_update_validates_values",
+   "tests.test_option_updates::test_custom_format_update_overrides_float_format[False]",
+   "tests.test_option_updates::test_custom_format_update_overrides_float_format[True]"
+  ],
+  "new_tests_passing": 2,
+  "new_tests_passing_ids": [
+   "tests.test_option_updates::test_alignment_update_accepts_keywords[self]",
+   "tests.test_option_updates::test_alignment_update_accepts_keywords[value]"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 221,
+   "pr": 223
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.test_option_updates::test_alignment_update_validates_values": "Failed: DID NOT RAISE ValueError",
+   "tests.test_option_updates::test_custom_format_update_overrides_float_format[False]": "AssertionError: assert 'value' not in {'value': '.1'}",
+   "tests.test_option_updates::test_custom_format_update_overrides_float_format[True]": "AssertionError: assert 'value' not in {'value': '.1'}"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "rejected",
+  "items": [
+   {
+    "id": "model-probe-c1-rewrite",
+    "source": "model",
+    "path": "model-probes/model-probe-c1-rewrite.py",
+    "sha256": "b405e3ce3dbf8cbd0383a62483aaf939656c9843fb8ca01f793618ab27d64549",
+    "target": "prettytable/prettytable#522",
+    "about": "Test that .update() triggers ObservableDict callbacks",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": ".update() now triggers ObservableDict assignment callbacks when updating a column-option dictionary.",
+      "covers": [
+       "c1.update_triggers_callback"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe-c1-rewrite-main-1.jsonl",
+      "probe-model-probe-c1-rewrite-main-2.jsonl",
+      "probe-model-probe-c1-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe-c1-rewrite-pr-1.jsonl",
+      "probe-model-probe-c1-rewrite-pr-2.jsonl",
+      "probe-model-probe-c1-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c1_update_triggers_callback": false
+      },
+      {
+       "c1_update_triggers_callback": false
+      },
+      {
+       "c1_update_triggers_callback": false
+      }
+     ],
+     "pr": [
+      {
+       "c1_update_triggers_callback": true
+      },
+      {
+       "c1_update_triggers_callback": true
+      },
+      {
+       "c1_update_triggers_callback": true
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c1_update_triggers_callback",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": false,
+      "pr": true,
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": false,
+        "pr": true
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c1-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1_update_triggers_callback\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c1-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1_update_triggers_callback\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "b405e3ce3dbf8cbd0383a62483aaf939656c9843fb8ca01f793618ab27d64549",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-07T06:16:51.970117+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "cb171cd3afb03d16ad27c7683df85498d30f81456a20bba9ec3bc90f5e7f115b",
+     "verified": true,
+     "pr_started_at": "2026-12-07T06:16:51.970136+00:00"
+    },
+    "rewrite_of": "model-probe-c1",
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "src/prettytable/prettytable.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 2 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe-c1-rewrite.json"
+    },
+    "status": "rejected",
+    "rejected_reason": "rejected: claim pattern(s) C1 match none of this probe's observation names, so the probe is not counted"
+   },
+   {
+    "id": "model-probe-c2-rewrite",
+    "source": "model",
+    "path": "model-probes/model-probe-c2-rewrite.py",
+    "sha256": "b5762343adda1e30ea1c0ddbb1ea9a78d61419ec78c6306dadd2575388e03c01",
+    "target": "prettytable/prettytable#522",
+    "about": "Test that .update() supports various inputs and a key named 'self'",
+    "claims": [
+     {
+      "id": "C2",
+      "source": "PR description",
+      "text": "Route `.update()` entries through `self[key] = value`, keeping mapping, key/value-iterable and keyword inputs supported, including a column named `self`.",
+      "covers": [
+       "c2.update_mapping_works",
+       "c2.update_iterable_works",
+       "c2.update_keyword_works",
+       "c2.update_self_key_works"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe-c2-rewrite-main-1.jsonl",
+      "probe-model-probe-c2-rewrite-main-2.jsonl",
+      "probe-model-probe-c2-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe-c2-rewrite-pr-1.jsonl",
+      "probe-model-probe-c2-rewrite-pr-2.jsonl",
+      "probe-model-probe-c2-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c2_update_mapping_works": true,
+       "c2_update_iterable_works": true,
+       "c2_update_keyword_works": true,
+       "c2_update_self_key_works": true
+      },
+      {
+       "c2_update_mapping_works": true,
+       "c2_update_iterable_works": true,
+       "c2_update_keyword_works": true,
+       "c2_update_self_key_works": true
+      },
+      {
+       "c2_update_mapping_works": true,
+       "c2_update_iterable_works": true,
+       "c2_update_keyword_works": true,
+       "c2_update_self_key_works": true
+      }
+     ],
+     "pr": [
+      {
+       "c2_update_mapping_works": true,
+       "c2_update_iterable_works": true,
+       "c2_update_keyword_works": true,
+       "c2_update_self_key_works": true
+      },
+      {
+       "c2_update_mapping_works": true,
+       "c2_update_iterable_works": true,
+       "c2_update_keyword_works": true,
+       "c2_update_self_key_works": true
+      },
+      {
+       "c2_update_mapping_works": true,
+       "c2_update_iterable_works": true,
+       "c2_update_keyword_works": true,
+       "c2_update_self_key_works": true
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c2_update_iterable_works",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": true,
+      "pr": true,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c2-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2_update_iterable_works\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c2-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2_update_iterable_works\""
+       }
+      }
+     },
+     {
+      "name": "c2_update_keyword_works",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": true,
+      "pr": true,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c2-rewrite-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c2_update_keyword_works\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c2-rewrite-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c2_update_keyword_works\""
+       }
+      }
+     },
+     {
+      "name": "c2_update_mapping_works",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": true,
+      "pr": true,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c2-rewrite-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c2_update_mapping_works\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c2-rewrite-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c2_update_mapping_works\""
+       }
+      }
+     },
+     {
+      "name": "c2_update_self_key_works",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": true,
+      "pr": true,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c2-rewrite-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c2_update_self_key_works\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c2-rewrite-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c2_update_self_key_works\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "b5762343adda1e30ea1c0ddbb1ea9a78d61419ec78c6306dadd2575388e03c01",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-07T06:17:02.361381+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "c700c7918df13a9f7a787447949d92704cacc3398e72b124c2474099ab5c605f",
+     "verified": true,
+     "pr_started_at": "2026-12-07T06:17:02.361408+00:00"
+    },
+    "rewrite_of": "model-probe-c2",
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "src/prettytable/prettytable.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 2 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe-c2-rewrite.json"
+    },
+    "status": "rejected",
+    "rejected_reason": "rejected: claim pattern(s) C2 match none of this probe's observation names, so the probe is not counted"
+   },
+   {
+    "id": "model-probe-c3-rewrite",
+    "source": "model",
+    "path": "model-probes/model-probe-c3-rewrite.py",
+    "sha256": "06695626625e74de3341b9d44dafe42cbc7495d43cd28fff831e80fab2dd601a",
+    "target": "prettytable/prettytable#522",
+    "about": "Test three regressions that were fixed",
+    "claims": [
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "Three regressions failed before the change; the keyword-input controls also pass.",
+      "covers": [
+       "c3.regression1_raises",
+       "c3.regression2_removes_float_format",
+       "c3.regression3_raises"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe-c3-rewrite-main-1.jsonl",
+      "probe-model-probe-c3-rewrite-main-2.jsonl",
+      "probe-model-probe-c3-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe-c3-rewrite-pr-1.jsonl",
+      "probe-model-probe-c3-rewrite-pr-2.jsonl",
+      "probe-model-probe-c3-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c3_regression1_raises": false,
+       "c3_regression2_removes_float_format": false,
+       "c3_regression3_raises": false
+      },
+      {
+       "c3_regression1_raises": false,
+       "c3_regression2_removes_float_format": false,
+       "c3_regression3_raises": false
+      },
+      {
+       "c3_regression1_raises": false,
+       "c3_regression2_removes_float_format": false,
+       "c3_regression3_raises": false
+      }
+     ],
+     "pr": [
+      {
+       "c3_regression1_raises": true,
+       "c3_regression2_removes_float_format": false,
+       "c3_regression3_raises": true
+      },
+      {
+       "c3_regression1_raises": true,
+       "c3_regression2_removes_float_format": false,
+       "c3_regression3_raises": true
+      },
+      {
+       "c3_regression1_raises": true,
+       "c3_regression2_removes_float_format": false,
+       "c3_regression3_raises": true
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c3_regression1_raises",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": false,
+      "pr": true,
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": false,
+        "pr": true
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c3-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3_regression1_raises\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c3-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3_regression1_raises\""
+       }
+      }
+     },
+     {
+      "name": "c3_regression2_removes_float_format",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c3-rewrite-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3_regression2_removes_float_format\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c3-rewrite-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3_regression2_removes_float_format\""
+       }
+      }
+     },
+     {
+      "name": "c3_regression3_raises",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": false,
+      "pr": true,
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": false,
+        "pr": true
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c3-rewrite-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c3_regression3_raises\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c3-rewrite-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c3_regression3_raises\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "06695626625e74de3341b9d44dafe42cbc7495d43cd28fff831e80fab2dd601a",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-07T06:17:11.360783+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "d921abef9069fd30b10742a36829f3738752c447983661749ccf451b57c322b9",
+     "verified": true,
+     "pr_started_at": "2026-12-07T06:17:11.360815+00:00"
+    },
+    "rewrite_of": "model-probe-c3",
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "src/prettytable/prettytable.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 2 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe-c3-rewrite.json"
+    },
+    "status": "rejected",
+    "rejected_reason": "rejected: claim pattern(s) C3 match none of this probe's observation names, so the probe is not counted"
+   }
+  ],
+  "summary": {
+   "labels": [],
+   "flagged": [],
+   "proven_claims": [],
+   "reason": "rejected: claim pattern(s) C1 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C2 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C3 match none of this probe's observation names, so the probe is not counted",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  },
+  "rewrite": {
+   "before": [
+    {
+     "id": "model-probe-c1",
+     "source": "model",
+     "path": "model-probes/model-probe-c1.py",
+     "sha256": "cb171cd3afb03d16ad27c7683df85498d30f81456a20bba9ec3bc90f5e7f115b",
+     "target": "prettytable/prettytable#522",
+     "about": "Test that .update() triggers ObservableDict callbacks",
+     "claims": [
+      {
+       "id": "C1",
+       "source": "PR description",
+       "text": ".update() now triggers ObservableDict assignment callbacks when updating a column-option dictionary.",
+       "covers": [
+        "c1.update_triggers_callback"
+       ],
+       "expect": "differs"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-probe-c1-main-1.jsonl",
+       "probe-model-probe-c1-main-2.jsonl",
+       "probe-model-probe-c1-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-probe-c1-pr-1.jsonl",
+       "probe-model-probe-c1-pr-2.jsonl",
+       "probe-model-probe-c1-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-probe-c1-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-probe-c1-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "cb171cd3afb03d16ad27c7683df85498d30f81456a20bba9ec3bc90f5e7f115b",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-07T06:16:22.390238+00:00",
+      "inputs_sha256": "90f02bc316cdebf035b397bed0a4ef017f0ac1efd03103592f9443a4456062b1",
+      "inputs": {
+       "title_chars": 55,
+       "body_chars": 753,
+       "base_files": {
+        "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-07T06:16:22.665094+00:00"
+     }
+    },
+    {
+     "id": "model-probe-c2",
+     "source": "model",
+     "path": "model-probes/model-probe-c2.py",
+     "sha256": "c700c7918df13a9f7a787447949d92704cacc3398e72b124c2474099ab5c605f",
+     "target": "prettytable/prettytable#522",
+     "about": "Test that .update() supports various inputs and a key named 'self'",
+     "claims": [
+      {
+       "id": "C2",
+       "source": "PR description",
+       "text": "Route `.update()` entries through `self[key] = value`, keeping mapping, key/value-iterable and keyword inputs supported, including a column named `self`.",
+       "covers": [
+        "c2.update_mapping_works",
+        "c2.update_iterable_works",
+        "c2.update_keyword_works",
+        "c2.update_self_key_works"
+       ],
+       "expect": "same"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-probe-c2-main-1.jsonl",
+       "probe-model-probe-c2-main-2.jsonl",
+       "probe-model-probe-c2-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-probe-c2-pr-1.jsonl",
+       "probe-model-probe-c2-pr-2.jsonl",
+       "probe-model-probe-c2-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-probe-c2-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-probe-c2-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "c700c7918df13a9f7a787447949d92704cacc3398e72b124c2474099ab5c605f",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-07T06:16:22.390395+00:00",
+      "inputs_sha256": "90f02bc316cdebf035b397bed0a4ef017f0ac1efd03103592f9443a4456062b1",
+      "inputs": {
+       "title_chars": 55,
+       "body_chars": 753,
+       "base_files": {
+        "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-07T06:16:22.665094+00:00"
+     }
+    },
+    {
+     "id": "model-probe-c3",
+     "source": "model",
+     "path": "model-probes/model-probe-c3.py",
+     "sha256": "d921abef9069fd30b10742a36829f3738752c447983661749ccf451b57c322b9",
+     "target": "prettytable/prettytable#522",
+     "about": "Test three regressions that were fixed",
+     "claims": [
+      {
+       "id": "C3",
+       "source": "PR description",
+       "text": "Three regressions failed before the change; the keyword-input controls also pass.",
+       "covers": [
+        "c3.regression1_raises",
+        "c3.regression2_removes_float_format",
+        "c3.regression3_raises"
+       ],
+       "expect": "differs"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-probe-c3-main-1.jsonl",
+       "probe-model-probe-c3-main-2.jsonl",
+       "probe-model-probe-c3-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-probe-c3-pr-1.jsonl",
+       "probe-model-probe-c3-pr-2.jsonl",
+       "probe-model-probe-c3-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-probe-c3-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-probe-c3-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "d921abef9069fd30b10742a36829f3738752c447983661749ccf451b57c322b9",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-07T06:16:22.390474+00:00",
+      "inputs_sha256": "90f02bc316cdebf035b397bed0a4ef017f0ac1efd03103592f9443a4456062b1",
+      "inputs": {
+       "title_chars": 55,
+       "body_chars": 753,
+       "base_files": {
+        "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-07T06:16:22.665094+00:00"
+     }
+    }
+   ],
+   "probes": [
+    {
+     "probe": "model-probe-c1",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 0}",
+     "parse_error": "non-json output: the last line of stdout is not one JSON object",
+     "rejected_probe": "model-probes/model-probe-c1.rejected.py",
+     "rejected_stdout": [
+      "model-probe-c1.rejected-main-1.stdout",
+      "model-probe-c1.rejected-main-2.stdout",
+      "model-probe-c1.rejected-main-3.stdout",
+      "model-probe-c1.rejected-pr-1.stdout",
+      "model-probe-c1.rejected-pr-2.stdout",
+      "model-probe-c1.rejected-pr-3.stdout"
+     ],
+     "result": "rewritten once for unparsed output"
+    },
+    {
+     "probe": "model-probe-c2",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 0}",
+     "parse_error": "non-json output: the last line of stdout is not one JSON object",
+     "rejected_probe": "model-probes/model-probe-c2.rejected.py",
+     "rejected_stdout": [
+      "model-probe-c2.rejected-main-1.stdout",
+      "model-probe-c2.rejected-main-2.stdout",
+      "model-probe-c2.rejected-main-3.stdout",
+      "model-probe-c2.rejected-pr-1.stdout",
+      "model-probe-c2.rejected-pr-2.stdout",
+      "model-probe-c2.rejected-pr-3.stdout"
+     ],
+     "result": "rewritten once for unparsed output"
+    },
+    {
+     "probe": "model-probe-c3",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 0}",
+     "parse_error": "non-json output: the last line of stdout is not one JSON object",
+     "rejected_probe": "model-probes/model-probe-c3.rejected.py",
+     "rejected_stdout": [
+      "model-probe-c3.rejected-main-1.stdout",
+      "model-probe-c3.rejected-main-2.stdout",
+      "model-probe-c3.rejected-main-3.stdout",
+      "model-probe-c3.rejected-pr-1.stdout",
+      "model-probe-c3.rejected-pr-2.stdout",
+      "model-probe-c3.rejected-pr-3.stdout"
+     ],
+     "result": "rewritten once for unparsed output"
+    }
+   ]
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-probe-c1-rewrite": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 2,
+    "adequacy": "adequate"
+   },
+   "model-probe-c2-rewrite": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 2,
+    "adequacy": "adequate"
+   },
+   "model-probe-c3-rewrite": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 2,
+    "adequacy": "adequate"
+   }
+  },
+  "not_adequate": []
+ },
+ "verdict": "could_not_verify",
+ "reason": "could not verify: claim(s) C1, C3 expect a difference but no observation matches (3 test(s) fail on main and pass on the PR; 221 test(s) ran on main, 223 on the PR; 2 new test(s) pass, 218 unchanged; probe: 3 difference(s) no linked claim covers, shown as advisory only: c1_update_triggers_callback, c3_regression1_raises, c3_regression3_raises; rejected: claim pattern(s) C1 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C2 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C3 match none of this probe's observation names, so the probe is not counted)",
+ "verdict_before_coverage_gate": "could_not_verify",
+ "reason_before_coverage_gate": "could not verify: claim(s) C1, C3 expect a difference but no observation matches (3 test(s) fail on main and pass on the PR; 221 test(s) ran on main, 223 on the PR; 2 new test(s) pass, 218 unchanged; probe: 3 difference(s) no linked claim covers, shown as advisory only: c1_update_triggers_callback, c3_regression1_raises, c3_regression3_raises; rejected: claim pattern(s) C1 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C2 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C3 match none of this probe's observation names, so the probe is not counted)",
+ "changed_lines_total": 3,
+ "changed_lines_covered": 3,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "3 of 3 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "probe_rewrite_cap": {
+  "with_rewrite": "could_not_verify",
+  "without_rewrite": "could_not_verify",
+  "final": "could_not_verify"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "src/prettytable/prettytable.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "tests/test_option_updates.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 161.5,
+  "tests": 8.8
+ },
+ "cost": {
+  "ai_calls": 6,
+  "failed_ai_calls": 0,
+  "input_tokens": 33698,
+  "output_tokens": 18239,
+  "thinking_tokens": 13730,
+  "cost_usd": 0.026525,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.026525,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 161.5,
+   "tests": 8.8
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.010767,
+  "total_cost_usd": 0.037292,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-07/748f814/prettytable-522"
+ }
+}
