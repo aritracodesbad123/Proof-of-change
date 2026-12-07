@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-07 on 748f814
 
-7 report(s) in this folder: 1 need attention, 5 could not be verified, 1 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+8 report(s) in this folder: 1 need attention, 5 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -22,3 +22,4 @@
 | COULD NOT VERIFY | prettytable/prettytable#522: Apply column-option callbacks during dictionary updates | Could not verify: claim(s) C1, C3 expect a difference but no observation matches (3 test(s) fail on main and pass on the PR; 221 test(s) ran on main, 223 on the PR; 2 new test(s) pass, 218 unchanged; probe: 3 difference(s) no linked claim covers, shown as advisory only: c1_update_triggers_callback, c3_regression1_raises, c3_regression3_raises; rejected: claim pattern(s) C1 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C2 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C3 match none of this probe's observation names, so the probe is not counted) | [PDF](prettytable-522/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15515: Fix missing operand explanations in comparison diffs | Tests produced no results on both sides (collection failed; see pytest logs); probe model-c1 is not_adequate (ran none of the 2 changed line(s) on the main side); its results do not count either way | [PDF](pytest-15515/REPORT.pdf) |
 | VERIFIED | Delgan/loguru#1565: Fix pickling error with enqueue=True on unpicklable exception types | 24 test(s) ran on main, 25 on the PR; 1 new test(s) pass, 24 unchanged; probe: 1 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c1.unpickling.error (C1); probe: claim(s) C1 proven | [PDF](loguru-1565/REPORT.pdf) |
+| VERIFIED | urllib3/urllib3#5415: Lowercase the scheme when PoolManager creates a new pool | 3 test(s) fail on main and pass on the PR; 174 test(s) ran on main, 174 on the PR; 0 new test(s) pass, 173 unchanged (2 of them skipped on both sides); probe: claim(s) C5, C6 proven; probe model-probe1 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count | [PDF](urllib3-5415/REPORT.pdf) |
