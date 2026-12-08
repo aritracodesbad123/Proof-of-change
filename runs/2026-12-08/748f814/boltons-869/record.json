@@ -1,0 +1,2432 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-mahmoud-boltons-869-f8ac5eff95ea-2026-12-08",
+ "date_ist": "2026-12-08 12:06 IST",
+ "run_date": "2026-12-08",
+ "who": "ops/daily_run.py",
+ "repo": "mahmoud/boltons",
+ "library": "boltons",
+ "pr": {
+  "repo": "mahmoud/boltons",
+  "number": 869,
+  "url": "https://github.com/mahmoud/boltons/pull/869",
+  "title": "Stop finite day ranges after out-of-range overshoots",
+  "base_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "f8ac5eff95eabfae3b417e481e51e57fdcf37052",
+  "merge_commit": "73bb1b85714612c1e2f924e36c57ecceec7d8a69",
+  "tested_main_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "Gambit-Checkmate",
+ "base_ref": "master",
+ "updated_at_utc": "2026-12-08T00:30:57Z",
+ "updated_at_ist": "2026-12-08 06:00 IST",
+ "ci_state": "none",
+ "ci_detail": "no check runs visible",
+ "tested_at_ist": "2026-12-08 12:06 IST",
+ "files": {
+  "all": [
+   "CHANGELOG.md",
+   "boltons/timeutils.py",
+   "tests/test_timeutils.py"
+  ],
+  "package_py": [
+   "boltons/timeutils.py"
+  ],
+  "compiled": [],
+  "other": [
+   "CHANGELOG.md",
+   "tests/test_timeutils.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.18.66+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_timeutils.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 17,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "17 passed in 0.58s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 49,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.1,
+   "pytest_summary": "49 passed in 0.61s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 17,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "17 passed in 0.54s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 49,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "49 passed in 0.57s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 17,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "17 passed in 0.53s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 49,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "49 passed in 0.58s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "boltons-869/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 12,
+  "changed_lines_covered": 11,
+  "files": [
+   {
+    "file": "boltons/timeutils.py",
+    "changed_lines_total": 12,
+    "changed_lines_covered": 11
+   }
+  ],
+  "seconds": 2.0,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "f8ac5eff95eabfae3b417e481e51e57fdcf37052",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 12.3 GB (of 15.6 GB).",
+   "Setup check: free disk 85.7 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: boltons python setup install instructions https://github.com/mahmoud/boltons site:github.com/mahmoud/boltons",
+   "Query: boltons python documentation install https://github.com/mahmoud/boltons site:github.com/mahmoud/boltons",
+   "Query: boltons python install requirements https://pypi.org/project/boltons/ https://github.com/mahmoud/boltons site:pypi.org",
+   "Source: boltons/README.md at master \u00b7 mahmoud/boltons \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/blob/master/README.md",
+   "Source: boltons/README.md at 4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d \u00b7 mahmoud/boltons \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/blob/4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d/README.md",
+   "Source: boltons \u00b7 PyPI \u2014 https://pypi.org/project/boltons/",
+   "Source: GitHub - mahmoud/boltons: \ud83d\udd29 Like builtins, but boltons. 250+ constructs, recipes, and snippets which extend (and rely on nothing but) the Python standard library. Nothing like Michael Bolton. \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons",
+   "Source: GitHub - mahmoud/boltons at 4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/tree/4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.7"
+  ],
+  "install_docs": [
+   "tox.ini",
+   "pyproject.toml",
+   "README.md",
+   "setup.cfg",
+   ".github/workflows/publish.yml",
+   ".github/workflows/tests.yaml",
+   "docs/Makefile"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.7"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 0 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.7",
+   "install_deps": "Nothing extra to install; the project's own install covers it."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 0
+  }
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "pr_sha": "73bb1b85714612c1e2f924e36c57ecceec7d8a69",
+  "merge_commit": "73bb1b85714612c1e2f924e36c57ecceec7d8a69",
+  "merge_parents": [
+   "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "f8ac5eff95eabfae3b417e481e51e57fdcf37052"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "master @ d31d821d56c8 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit 73bb1b857146 (refs/pull/869/merge) of head f8ac5eff95ea"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "Fixes #868 for finite day-only ranges: integer days, `timedelta` steps and `(0, 0, days)` tuples.",
+    "source_quote": "Fixes #868 for finite day-only ranges: integer days, `timedelta` steps and `(0, 0, days)` tuples.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C2",
+    "text": "An overshoot past `date.min`/`date.max` now ends the range after its valid dates, including when the first probe would overflow.",
+    "source_quote": "An overshoot past `date.min`/`date.max` now ends the range after its valid dates, including when the first probe would overflow.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C3",
+    "text": "Datetime microsecond steps work the same way.",
+    "source_quote": "Datetime microsecond steps work the same way.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C4",
+    "text": "Determine a finite day step's direction without constructing an out-of-range probe, accounting for `date` truncating sub-day components.",
+    "source_quote": "Determine a finite day step's direction without constructing an out-of-range probe, accounting for `date` truncating sub-day components.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C5",
+    "text": "Stop on arithmetic overflow only for bounded day-only ranges.",
+    "source_quote": "Stop on arithmetic overflow only for bounded day-only ranges.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C6",
+    "text": "Stationary steps still raise,",
+    "source_quote": "Stationary steps still raise,",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C8",
+    "text": "and unbounded/calendar-month arithmetic retains its existing errors.",
+    "source_quote": "and unbounded/calendar-month arithmetic retains its existing errors.",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [
+   {
+    "id": "C7",
+    "text": "Wrong-direction ranges remain empty,",
+    "source_quote": "Wrong-direction ranges remain empty,",
+    "testable": true,
+    "expect": "same",
+    "rejected": "source_quote not found in the PR text"
+   }
+  ],
+  "diff_targets": [
+   "boltons.timeutils.daterange"
+  ],
+  "frozen": [
+   {
+    "path": "model-probes/model-c1.py",
+    "source": "model",
+    "sha256": "7bd5d699ce8acbb6769fe448f4935c6d751aaca9441205054c5a35d8cbfd9031",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-08T06:39:16.192111+00:00",
+    "inputs_sha256": "b246acfd24df67a0871abb403af029eae3ba2d9e6dd0021c3e5ba9519e621070",
+    "inputs": {
+     "title_chars": 52,
+     "body_chars": 2849,
+     "base_files": {
+      "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-c2.py",
+    "source": "model",
+    "sha256": "04353f4e962197e4b38cddb2fde142af556bb450f1427069d17bc12a8d36928b",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-08T06:39:16.192290+00:00",
+    "inputs_sha256": "b246acfd24df67a0871abb403af029eae3ba2d9e6dd0021c3e5ba9519e621070",
+    "inputs": {
+     "title_chars": 52,
+     "body_chars": 2849,
+     "base_files": {
+      "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-c3.py",
+    "source": "model",
+    "sha256": "ddc294aa42499859152b18921023891a624b197307bc2f2a554dbeeafc700638",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-08T06:39:16.192403+00:00",
+    "inputs_sha256": "b246acfd24df67a0871abb403af029eae3ba2d9e6dd0021c3e5ba9519e621070",
+    "inputs": {
+     "title_chars": 52,
+     "body_chars": 2849,
+     "base_files": {
+      "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-c4.py",
+    "source": "model",
+    "sha256": "c0dc159400ef53f98692bcbae30f93a3768cc34299b8c083b8f4b0dc24e19eeb",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-08T06:39:16.192489+00:00",
+    "inputs_sha256": "b246acfd24df67a0871abb403af029eae3ba2d9e6dd0021c3e5ba9519e621070",
+    "inputs": {
+     "title_chars": 52,
+     "body_chars": 2849,
+     "base_files": {
+      "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+     }
+    }
+   },
+   {
+    "path": "diff-probes/diff-api.py",
+    "source": "diff",
+    "sha256": "bafa098bf3e6a7e1a0fe0ca3dbe476b518731955ced67e28e12b56c59564b99a",
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "frozen_at": "2026-12-08T06:39:16.194949+00:00",
+    "inputs_sha256": "5dfeeb7b7de7bb7adfba518beaefac3dfb433ed93921a2e87cbff684f96270dc",
+    "inputs": {
+     "title_chars": 0,
+     "body_chars": 0,
+     "base_files": {
+      "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-12-08T06:39:16.401867+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_timeutils.py"
+  ],
+  "pr": [
+   "tests/test_timeutils.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "boltons",
+   "expected": "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "installed": "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "ok": true
+  },
+  "pr": {
+   "dist": "boltons",
+   "expected": "73bb1b85714612c1e2f924e36c57ecceec7d8a69",
+   "installed": "73bb1b85714612c1e2f924e36c57ecceec7d8a69",
+   "ok": true
+  }
+ },
+ "base_head_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+ "comparison": {
+  "same": 17,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.test_timeutils::test_daterange_day_step_wrong_direction_at_boundary",
+   "tests.test_timeutils::test_daterange_finite_datetime_step_overflows[-1]",
+   "tests.test_timeutils::test_daterange_finite_datetime_step_overflows[1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_at_boundary[False-boundary0]",
+   "tests.test_timeutils::test_daterange_finite_day_step_at_boundary[False-boundary1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_at_boundary[True-boundary0]",
+   "tests.test_timeutils::test_daterange_finite_day_step_at_boundary[True-boundary1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-int--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-int-1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-timedelta--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-timedelta-1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-tuple--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-tuple-1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-int--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-int-1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-timedelta--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-timedelta-1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-tuple--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-tuple-1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-int--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-int-1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-timedelta--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-timedelta-1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-tuple--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-tuple-1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-int--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-int-1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-timedelta--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-timedelta-1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-tuple--1]",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-tuple-1]"
+  ],
+  "new_tests_passing": 1,
+  "new_tests_passing_ids": [
+   "tests.test_timeutils::test_daterange_day_step_overflow_controls"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 48,
+   "pr": 49
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.test_timeutils::test_daterange_day_step_wrong_direction_at_boundary": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_datetime_step_overflows[-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_datetime_step_overflows[1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_at_boundary[False-boundary0]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_at_boundary[False-boundary1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_at_boundary[True-boundary0]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_at_boundary[True-boundary1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-int--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-int-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-timedelta--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-timedelta-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-tuple--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-False-tuple-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-int--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-int-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-timedelta--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-timedelta-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-tuple--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[1-True-tuple-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-int--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-int-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-timedelta--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-timedelta-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-tuple--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-False-tuple-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-int--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-int-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-timedelta--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-timedelta-1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-tuple--1]": "OverflowError: date value out of range",
+   "tests.test_timeutils::test_daterange_finite_day_step_overflows[3-True-tuple-1]": "OverflowError: date value out of range"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-c1",
+    "source": "model",
+    "path": "model-probes/model-c1.py",
+    "sha256": "7bd5d699ce8acbb6769fe448f4935c6d751aaca9441205054c5a35d8cbfd9031",
+    "target": "mahmoud/boltons#869",
+    "about": "Finite day-only ranges: integer days, timedelta steps, (0,0,days) tuples",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": "Fixes #868 for finite day-only ranges: integer days, `timedelta` steps and `(0, 0, days)` tuples.",
+      "covers": [
+       "c1.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": false
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c1-main-1.jsonl",
+      "probe-model-c1-main-2.jsonl",
+      "probe-model-c1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c1-pr-1.jsonl",
+      "probe-model-c1-pr-2.jsonl",
+      "probe-model-c1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c1_int_days_result": null,
+       "c1_int_days_exception": "OverflowError",
+       "c1_timedelta_result": null,
+       "c1_timedelta_exception": "OverflowError",
+       "c1_tuple_result": null,
+       "c1_tuple_exception": "OverflowError"
+      },
+      {
+       "c1_int_days_result": null,
+       "c1_int_days_exception": "OverflowError",
+       "c1_timedelta_result": null,
+       "c1_timedelta_exception": "OverflowError",
+       "c1_tuple_result": null,
+       "c1_tuple_exception": "OverflowError"
+      },
+      {
+       "c1_int_days_result": null,
+       "c1_int_days_exception": "OverflowError",
+       "c1_timedelta_result": null,
+       "c1_timedelta_exception": "OverflowError",
+       "c1_tuple_result": null,
+       "c1_tuple_exception": "OverflowError"
+      }
+     ],
+     "pr": [
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c1_int_days_exception",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": "OverflowError",
+      "pr": "<absent>",
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": "OverflowError",
+        "pr": "<absent>"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1_int_days_exception\""
+       }
+      }
+     },
+     {
+      "name": "c1_int_days_result",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": null,
+      "pr": "<absent>",
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": "<absent>"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1_int_days_result\""
+       }
+      }
+     },
+     {
+      "name": "c1_timedelta_exception",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": "OverflowError",
+      "pr": "<absent>",
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": "OverflowError",
+        "pr": "<absent>"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c1-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c1_timedelta_exception\""
+       }
+      }
+     },
+     {
+      "name": "c1_timedelta_result",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": null,
+      "pr": "<absent>",
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": "<absent>"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c1-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c1_timedelta_result\""
+       }
+      }
+     },
+     {
+      "name": "c1_tuple_exception",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": "OverflowError",
+      "pr": "<absent>",
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": "OverflowError",
+        "pr": "<absent>"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c1-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c1_tuple_exception\""
+       }
+      }
+     },
+     {
+      "name": "c1_tuple_result",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": null,
+      "pr": "<absent>",
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": "<absent>"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c1-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c1_tuple_result\""
+       }
+      }
+     },
+     {
+      "name": "probe.error",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": "<absent>",
+      "pr": {
+       "crash": "non-json output",
+       "exit_code": 1
+      },
+      "diffs": [
+       {
+        "field": "",
+        "main": "<absent>",
+        "pr": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       }
+      ],
+      "citations": {
+       "pr": {
+        "file": "probe-model-c1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"probe.error\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "7bd5d699ce8acbb6769fe448f4935c6d751aaca9441205054c5a35d8cbfd9031",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-08T06:39:16.192111+00:00",
+     "inputs_sha256": "b246acfd24df67a0871abb403af029eae3ba2d9e6dd0021c3e5ba9519e621070",
+     "inputs": {
+      "title_chars": 52,
+      "body_chars": 2849,
+      "base_files": {
+       "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-08T06:39:16.401867+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 4,
+     "changed_lines_covered": 1,
+     "files": [
+      {
+       "file": "boltons/timeutils.py",
+       "changed_lines_total": 4,
+       "changed_lines_covered": 1
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 1 of 4 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-c1.json"
+    },
+    "status": "rejected",
+    "rejected_reason": "rejected: claim pattern(s) C1 match none of this probe's observation names, so the probe is not counted"
+   },
+   {
+    "id": "model-c2",
+    "source": "model",
+    "path": "model-probes/model-c2.py",
+    "sha256": "04353f4e962197e4b38cddb2fde142af556bb450f1427069d17bc12a8d36928b",
+    "target": "mahmoud/boltons#869",
+    "about": "Overshoot past date.min/date.max ends range after valid dates, including first probe overflow",
+    "claims": [
+     {
+      "id": "C2",
+      "source": "PR description",
+      "text": "An overshoot past `date.min`/`date.max` now ends the range after its valid dates, including when the first probe would overflow.",
+      "covers": [
+       "c2.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": false
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": false
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c2-main-1.jsonl",
+      "probe-model-c2-main-2.jsonl",
+      "probe-model-c2-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c2-pr-1.jsonl",
+      "probe-model-c2-pr-2.jsonl",
+      "probe-model-c2-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c2_result": null,
+       "c2_exception": "OverflowError"
+      },
+      {
+       "c2_result": null,
+       "c2_exception": "OverflowError"
+      },
+      {
+       "c2_result": null,
+       "c2_exception": "OverflowError"
+      }
+     ],
+     "pr": [
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      },
+      {
+       "probe.error": {
+        "crash": "non-json output",
+        "exit_code": 1
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c2_exception",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": "OverflowError",
+      "pr": "<absent>",
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": "OverflowError",
+        "pr": "<absent>"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c2-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2_exception\""
+       }
+      }
+     },
+     {
+      "name": "c2_result",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": null,
+      "pr": "<absent>",
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": "<absent>"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c2-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c2_result\""
+       }
+      }
+     },
+     {
+      "name": "probe.error",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": "<absent>",
+      "pr": {
+       "crash": "non-json output",
+       "exit_code": 1
+      },
+      "diffs": [
+       {
+        "field": "",
+        "main": "<absent>",
+        "pr": {
+         "crash": "non-json output",
+         "exit_code": 1
+        }
+       }
+      ],
+      "citations": {
+       "pr": {
+        "file": "probe-model-c2-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"probe.error\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "04353f4e962197e4b38cddb2fde142af556bb450f1427069d17bc12a8d36928b",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-08T06:39:16.192290+00:00",
+     "inputs_sha256": "b246acfd24df67a0871abb403af029eae3ba2d9e6dd0021c3e5ba9519e621070",
+     "inputs": {
+      "title_chars": 52,
+      "body_chars": 2849,
+      "base_files": {
+       "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-08T06:39:16.401867+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 4,
+     "changed_lines_covered": 1,
+     "files": [
+      {
+       "file": "boltons/timeutils.py",
+       "changed_lines_total": 4,
+       "changed_lines_covered": 1
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 1 of 4 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-c2.json"
+    },
+    "status": "rejected",
+    "rejected_reason": "rejected: claim pattern(s) C2 match none of this probe's observation names, so the probe is not counted"
+   },
+   {
+    "id": "model-c3",
+    "source": "model",
+    "path": "model-probes/model-c3.py",
+    "sha256": "ddc294aa42499859152b18921023891a624b197307bc2f2a554dbeeafc700638",
+    "target": "mahmoud/boltons#869",
+    "about": "Datetime microsecond steps work the same way (i.e., stop on overflow for bounded ranges)",
+    "claims": [
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "Datetime microsecond steps work the same way.",
+      "covers": [
+       "c3.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c3-main-1.jsonl",
+      "probe-model-c3-main-2.jsonl",
+      "probe-model-c3-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c3-pr-1.jsonl",
+      "probe-model-c3-pr-2.jsonl",
+      "probe-model-c3-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c3_result": null,
+       "c3_exception": "ValueError"
+      },
+      {
+       "c3_result": null,
+       "c3_exception": "ValueError"
+      },
+      {
+       "c3_result": null,
+       "c3_exception": "ValueError"
+      }
+     ],
+     "pr": [
+      {
+       "c3_result": null,
+       "c3_exception": "ValueError"
+      },
+      {
+       "c3_result": null,
+       "c3_exception": "ValueError"
+      },
+      {
+       "c3_result": null,
+       "c3_exception": "ValueError"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c3_exception",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "ValueError",
+      "pr": "ValueError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-c3-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3_exception\""
+       },
+       "pr": {
+        "file": "probe-model-c3-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3_exception\""
+       }
+      }
+     },
+     {
+      "name": "c3_result",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": null,
+      "pr": null,
+      "citations": {
+       "main": {
+        "file": "probe-model-c3-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3_result\""
+       },
+       "pr": {
+        "file": "probe-model-c3-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3_result\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "ddc294aa42499859152b18921023891a624b197307bc2f2a554dbeeafc700638",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-08T06:39:16.192403+00:00",
+     "inputs_sha256": "b246acfd24df67a0871abb403af029eae3ba2d9e6dd0021c3e5ba9519e621070",
+     "inputs": {
+      "title_chars": 52,
+      "body_chars": 2849,
+      "base_files": {
+       "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-08T06:39:16.401867+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 4,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "boltons/timeutils.py",
+       "changed_lines_total": 4,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 4 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-c3.json"
+    },
+    "status": "rejected",
+    "rejected_reason": "rejected: claim pattern(s) C3 match none of this probe's observation names, so the probe is not counted"
+   },
+   {
+    "id": "model-c4",
+    "source": "model",
+    "path": "model-probes/model-c4.py",
+    "sha256": "c0dc159400ef53f98692bcbae30f93a3768cc34299b8c083b8f4b0dc24e19eeb",
+    "target": "mahmoud/boltons#869",
+    "about": "Determine finite day step's direction without constructing out-of-range probe, accounting for date truncating sub-day components",
+    "claims": [
+     {
+      "id": "C4",
+      "source": "PR description",
+      "text": "Determine a finite day step's direction without constructing an out-of-range probe, accounting for `date` truncating sub-day components.",
+      "covers": [
+       "c4.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c4-main-1.jsonl",
+      "probe-model-c4-main-2.jsonl",
+      "probe-model-c4-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c4-pr-1.jsonl",
+      "probe-model-c4-pr-2.jsonl",
+      "probe-model-c4-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c4_result": null,
+       "c4_exception": "OverflowError"
+      },
+      {
+       "c4_result": null,
+       "c4_exception": "OverflowError"
+      },
+      {
+       "c4_result": null,
+       "c4_exception": "OverflowError"
+      }
+     ],
+     "pr": [
+      {
+       "c4_result": [],
+       "c4_exception": null
+      },
+      {
+       "c4_result": [],
+       "c4_exception": null
+      },
+      {
+       "c4_result": [],
+       "c4_exception": null
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c4_exception",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": "OverflowError",
+      "pr": null,
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": "OverflowError",
+        "pr": null
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c4_exception\""
+       },
+       "pr": {
+        "file": "probe-model-c4-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c4_exception\""
+       }
+      }
+     },
+     {
+      "name": "c4_result",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": null,
+      "pr": [],
+      "advisory": true,
+      "linked_by": "id",
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": []
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c4_result\""
+       },
+       "pr": {
+        "file": "probe-model-c4-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c4_result\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "c0dc159400ef53f98692bcbae30f93a3768cc34299b8c083b8f4b0dc24e19eeb",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-08T06:39:16.192489+00:00",
+     "inputs_sha256": "b246acfd24df67a0871abb403af029eae3ba2d9e6dd0021c3e5ba9519e621070",
+     "inputs": {
+      "title_chars": 52,
+      "body_chars": 2849,
+      "base_files": {
+       "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-08T06:39:16.401867+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 4,
+     "changed_lines_covered": 1,
+     "files": [
+      {
+       "file": "boltons/timeutils.py",
+       "changed_lines_total": 4,
+       "changed_lines_covered": 1
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 1 of 4 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-c4.json"
+    },
+    "status": "rejected",
+    "rejected_reason": "rejected: claim pattern(s) C4 match none of this probe's observation names, so the probe is not counted"
+   },
+   {
+    "id": "diff-api",
+    "source": "diff",
+    "path": "diff-probes/diff-api.py",
+    "sha256": "bafa098bf3e6a7e1a0fe0ca3dbe476b518731955ced67e28e12b56c59564b99a",
+    "target": "mahmoud/boltons#869",
+    "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-diff-api-main-1.jsonl",
+      "probe-diff-api-main-2.jsonl",
+      "probe-diff-api-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-diff-api-pr-1.jsonl",
+      "probe-diff-api-pr-2.jsonl",
+      "probe-diff-api-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "boltons.timeutils.daterange.input0": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input1": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input10": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input11": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input2": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input3": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input4": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input5": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input6": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input7": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input8": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input9": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       }
+      },
+      {
+       "boltons.timeutils.daterange.input0": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input1": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input10": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input11": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input2": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input3": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input4": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input5": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input6": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input7": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input8": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input9": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       }
+      },
+      {
+       "boltons.timeutils.daterange.input0": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input1": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input10": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input11": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input2": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input3": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input4": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input5": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input6": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input7": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input8": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input9": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       }
+      }
+     ],
+     "pr": [
+      {
+       "boltons.timeutils.daterange.input0": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input1": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input10": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input11": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input2": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input3": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input4": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input5": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input6": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input7": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input8": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input9": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       }
+      },
+      {
+       "boltons.timeutils.daterange.input0": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input1": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input10": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input11": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input2": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input3": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input4": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input5": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input6": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input7": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input8": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input9": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       }
+      },
+      {
+       "boltons.timeutils.daterange.input0": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input1": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input10": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input11": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input2": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input3": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input4": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input5": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input6": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input7": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input8": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       },
+       "boltons.timeutils.daterange.input9": {
+        "repr": "<generator object daterange>",
+        "type": "generator"
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "boltons.timeutils.daterange.input0",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input0\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.daterange.input1",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input1\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.daterange.input10",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input10\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.daterange.input11",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input11\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.daterange.input2",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input2\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.daterange.input3",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input3\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.daterange.input4",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input4\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.daterange.input5",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input5\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.daterange.input6",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input6\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.daterange.input7",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input7\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.daterange.input8",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input8\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.daterange.input9",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object daterange>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"boltons.timeutils.daterange.input9\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "freeze": {
+     "sha256": "bafa098bf3e6a7e1a0fe0ca3dbe476b518731955ced67e28e12b56c59564b99a",
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "frozen_at": "2026-12-08T06:39:16.194949+00:00",
+     "inputs_sha256": "5dfeeb7b7de7bb7adfba518beaefac3dfb433ed93921a2e87cbff684f96270dc",
+     "inputs": {
+      "title_chars": 0,
+      "body_chars": 0,
+      "base_files": {
+       "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-08T06:39:16.401867+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 4,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "boltons/timeutils.py",
+       "changed_lines_total": 4,
+       "changed_lines_covered": 0
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "ran none of the 4 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-diff-api.json"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference"
+   ],
+   "flagged": [],
+   "proven_claims": [],
+   "reason": "probe: 12 other observation(s) identical on both sides; rejected: claim pattern(s) C1 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C2 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C3 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C4 match none of this probe's observation names, so the probe is not counted",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-c1": {
+    "status": "measured",
+    "changed_lines_covered": 1,
+    "changed_lines_total": 4,
+    "adequacy": "adequate"
+   },
+   "model-c2": {
+    "status": "measured",
+    "changed_lines_covered": 1,
+    "changed_lines_total": 4,
+    "adequacy": "adequate"
+   },
+   "model-c3": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 4,
+    "adequacy": "adequate"
+   },
+   "model-c4": {
+    "status": "measured",
+    "changed_lines_covered": 1,
+    "changed_lines_total": 4,
+    "adequacy": "adequate"
+   },
+   "diff-api": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 4,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "diff-api"
+  ]
+ },
+ "verdict": "needs_attention",
+ "reason": "probe: 2 observation(s) need attention: probe.error differs and no claim covers it; probe.error differs and no claim covers it; probe: 10 difference(s) no linked claim covers, shown as advisory only: c1_int_days_exception, c1_int_days_result, c1_timedelta_exception, c1_timedelta_result (+6 more); rejected: claim pattern(s) C1 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C2 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C3 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C4 match none of this probe's observation names, so the probe is not counted; tests: 31 test(s) fail on main and pass on the PR; 48 test(s) ran on main, 49 on the PR; 1 new test(s) pass, 17 unchanged",
+ "verdict_before_coverage_gate": "needs_attention",
+ "reason_before_coverage_gate": "probe: 2 observation(s) need attention: probe.error differs and no claim covers it; probe.error differs and no claim covers it; probe: 10 difference(s) no linked claim covers, shown as advisory only: c1_int_days_exception, c1_int_days_result, c1_timedelta_exception, c1_timedelta_result (+6 more); rejected: claim pattern(s) C1 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C2 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C3 match none of this probe's observation names, so the probe is not counted; rejected: claim pattern(s) C4 match none of this probe's observation names, so the probe is not counted; tests: 31 test(s) fail on main and pass on the PR; 48 test(s) ran on main, 49 on the PR; 1 new test(s) pass, 17 unchanged",
+ "changed_lines_total": 12,
+ "changed_lines_covered": 11,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "11 of 12 changed executable line(s) ran (92%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "boltons/timeutils.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "CHANGELOG.md",
+   "tests/test_timeutils.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 155.8,
+  "tests": 6.1
+ },
+ "cost": {
+  "ai_calls": 2,
+  "failed_ai_calls": 0,
+  "input_tokens": 9882,
+  "output_tokens": 22464,
+  "thinking_tokens": 19651,
+  "cost_usd": 0.023182,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.023182,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 155.8,
+   "tests": 6.1
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.010387,
+  "total_cost_usd": 0.033569,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-08/748f814/boltons-869"
+ }
+}
