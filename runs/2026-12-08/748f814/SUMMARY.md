@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-08 on 748f814
 
-9 report(s) in this folder: 2 need attention, 4 could not be verified, 3 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+10 report(s) in this folder: 2 need attention, 4 could not be verified, 4 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -24,3 +24,4 @@
 | VERIFIED | python-attrs/attrs#1639: Improve error message for mandatory attributes after defaults | 2 test(s) fail on main and pass on the PR; 447 test(s) ran on main, 447 on the PR; 0 new test(s) pass, 447 unchanged (2 of them skipped on both sides); probe: claim(s) C1, C2 proven | [PDF](attrs-1639/REPORT.pdf) |
 | VERIFIED | mahmoud/boltons#810: Preserve text spool position after invalid seek offsets | 2 test(s) fail on main and pass on the PR; 98 test(s) ran on main, 98 on the PR; 0 new test(s) pass, 96 unchanged; probe: 11 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.seek_result (C1); c1.tell_after (C1); c1.tell_initial (C1); c3.bool_true_tb (C3) (+7 more); probe: claim(s) C1, C3, C4 proven | [PDF](boltons-810/REPORT.pdf) |
 | VERIFIED | PyCQA/isort#2808: Cache compiled known-module patterns across configurations | 1 test(s) fail on main and pass on the PR; 64 test(s) ran on main, 65 on the PR; 1 new test(s) pass, 64 unchanged (1 of them skipped on both sides); probe: 2 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.reuse_pattern_object_same (C1); c6.reuse_test_case_pass (C6); probe: claim(s) C4, C7 proven | [PDF](isort-2808/REPORT.pdf) |
+| VERIFIED | WhyNotHugo/python-barcode#277: Validate Code 39 input before computing its checksum | 3 test(s) fail on main and pass on the PR; 18 test(s) ran on main, 21 on the PR; 3 new test(s) pass, 15 unchanged; probe: claim(s) C1, C5, C6 proven; probe model-p2 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count | [PDF](python_barcode-277/REPORT.pdf) |
