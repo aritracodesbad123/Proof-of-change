@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-09 on 748f814
 
-12 report(s) in this folder: 2 need attention, 5 could not be verified, 5 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+13 report(s) in this folder: 2 need attention, 5 could not be verified, 6 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -28,3 +28,4 @@
 | VERIFIED | Delgan/loguru#1576: Fix falsy BaseException instances being ignored by logger.opt(exception=...) | 1 test(s) fail on main and pass on the PR; 203 test(s) ran on main, 206 on the PR; 3 new test(s) pass, 202 unchanged; probe: claim(s) C2 proven | [PDF](loguru-1576/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#576: Fix rendering of multiline field names | 2 test(s) fail on main and pass on the PR; 274 test(s) ran on main, 274 on the PR; 0 new test(s) pass, 272 unchanged; probe: claim(s) C1 proven | [PDF](prettytable-576/REPORT.pdf) |
 | VERIFIED | psf/requests#7127: fix: use context manager for ZipFile in extract_zipped_paths | 1 test(s) fail on main and pass on the PR; 1 test(s) re-parametrized (2 -> 2 ids); 555 test(s) ran on main, 556 on the PR; 3 new test(s) pass, 555 unchanged (15 of them skipped on both sides); 12 test failure(s) pre-existing and identical on both sides; probe: 1 observation(s) ignored as noise (they change between runs of the same side); probe: claim(s) C3, C4 proven | [PDF](requests-7127/REPORT.pdf) |
+| VERIFIED | urllib3/urllib3#5416: Strip URL userinfo from the absolute-form request target | 5 test(s) fail on main and pass on the PR; 524 test(s) ran on main, 524 on the PR; 0 new test(s) pass, 528 unchanged (9 of them skipped on both sides); probe: claim(s) C1, C2 proven | [PDF](urllib3-5416/REPORT.pdf) |
