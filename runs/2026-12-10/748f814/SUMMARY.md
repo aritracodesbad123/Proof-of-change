@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-10 on 748f814
 
-10 report(s) in this folder: 4 need attention, 6 could not be verified, 0 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+11 report(s) in this folder: 4 need attention, 7 could not be verified, 0 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -14,6 +14,7 @@
 - **COULD NOT VERIFY**: Delgan/loguru#1578: Add missing __version__ attribute to type stub. Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 34 test(s) ran on main, 34 on the PR; 0 new test(s) pass, 34 unchanged
 - **COULD NOT VERIFY**: pytest-dev/pytest#15555: logging: restore capture handler level after each phase. Tests produced no results on both sides (collection failed; see pytest logs); probe: 2 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c1.inside_level (C1); c1.original_level (C1); probe: claim(s) C1 proven; probe: 3 other observation(s) identical on both sides
 - **COULD NOT VERIFY**: urllib3/urllib3#5418: Ignore a UTF-8 byte order mark in HTTPResponse.json(). Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 214 test(s) ran on main, 215 on the PR; 1 new test(s) pass, 264 unchanged (50 of them skipped on both sides)
+- **COULD NOT VERIFY**: urllib3/urllib3#5419: Keep dot segments in absolute-URL request targets. Unverified behaviour claim: "The schemeless `/...` branch already sends the caller's bytes untouched, so the same path produced a different request target depending on which branch ran."; needs a probe (2 test(s) fail on main and pass on the PR; 553 test(s) ran on main, 553 on the PR; 0 new test(s) pass, 553 unchanged (2 of them skipped on both sides); probe model-p1 is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count)
 
 ## All reports
 
@@ -29,3 +30,4 @@
 | COULD NOT VERIFY | Delgan/loguru#1578: Add missing __version__ attribute to type stub | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 34 test(s) ran on main, 34 on the PR; 0 new test(s) pass, 34 unchanged | [PDF](loguru-1578/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15555: logging: restore capture handler level after each phase | Tests produced no results on both sides (collection failed; see pytest logs); probe: 2 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c1.inside_level (C1); c1.original_level (C1); probe: claim(s) C1 proven; probe: 3 other observation(s) identical on both sides | [PDF](pytest-15555/REPORT.pdf) |
 | COULD NOT VERIFY | urllib3/urllib3#5418: Ignore a UTF-8 byte order mark in HTTPResponse.json() | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 214 test(s) ran on main, 215 on the PR; 1 new test(s) pass, 264 unchanged (50 of them skipped on both sides) | [PDF](urllib3-5418/REPORT.pdf) |
+| COULD NOT VERIFY | urllib3/urllib3#5419: Keep dot segments in absolute-URL request targets | Unverified behaviour claim: "The schemeless `/...` branch already sends the caller's bytes untouched, so the same path produced a different request target depending on which branch ran."; needs a probe (2 test(s) fail on main and pass on the PR; 553 test(s) ran on main, 553 on the PR; 0 new test(s) pass, 553 unchanged (2 of them skipped on both sides); probe model-p1 is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count) | [PDF](urllib3-5419/REPORT.pdf) |
