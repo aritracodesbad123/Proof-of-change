@@ -1,0 +1,1795 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-psf-requests-7065-251dd100f16d-2026-12-10",
+ "date_ist": "2026-12-10 11:29 IST",
+ "run_date": "2026-12-10",
+ "who": "ops/daily_run.py",
+ "repo": "psf/requests",
+ "library": "requests",
+ "pr": {
+  "repo": "psf/requests",
+  "number": 7065,
+  "url": "https://github.com/psf/requests/pull/7065",
+  "title": "feat: Add IPv6 zone ID detection and parsing support in HTTPAdapter",
+  "base_sha": "6f66281a1d6326b1b9c4ac09ca30de0fc4e6ef43",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "251dd100f16d4cd5e2f4da7f19929c6ad02dce87",
+  "merge_commit": null,
+  "tested_main_sha": "6f66281a1d6326b1b9c4ac09ca30de0fc4e6ef43",
+  "tested_main_sha_label": "caller-supplied base (an ancestor of the PR head; a newer target tip was not used)"
+ },
+ "author": "tboy1337",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-09T08:25:15Z",
+ "updated_at_ist": "2026-12-09 13:55 IST",
+ "ci_state": "none",
+ "ci_detail": "no check runs visible",
+ "tested_at_ist": "2026-12-10 11:29 IST",
+ "files": {
+  "all": [
+   "src/requests/adapters.py",
+   "src/requests/models.py",
+   "tests/test_adapters.py"
+  ],
+  "package_py": [
+   "src/requests/adapters.py",
+   "src/requests/models.py"
+  ],
+  "compiled": [],
+  "other": [
+   "tests/test_adapters.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_adapters.py, tests/test_requests.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 336,
+   "failed": 4,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 12.7,
+   "pytest_summary": "4 failed, 336 passed, 1 skipped, 1 xfailed, 12 warnings in 11.83s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 401,
+   "failed": 5,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 12.3,
+   "pytest_summary": "5 failed, 401 passed, 1 skipped, 1 xfailed, 12 warnings in 11.37s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 336,
+   "failed": 4,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 12.7,
+   "pytest_summary": "4 failed, 336 passed, 1 skipped, 1 xfailed, 12 warnings in 11.83s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 401,
+   "failed": 5,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 12.3,
+   "pytest_summary": "5 failed, 401 passed, 1 skipped, 1 xfailed, 12 warnings in 11.42s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 336,
+   "failed": 4,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 12.7,
+   "pytest_summary": "4 failed, 336 passed, 1 skipped, 1 xfailed, 12 warnings in 11.84s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 401,
+   "failed": 5,
+   "error": 0,
+   "skipped": 2,
+   "collection_errors": 0,
+   "exit": 1,
+   "seconds": 12.2,
+   "pytest_summary": "5 failed, 401 passed, 1 skipped, 1 xfailed, 12 warnings in 11.34s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [
+  {
+   "source": "PR description",
+   "quote": "Fully backward compatible.",
+   "pattern": "backwards compatible"
+  },
+  {
+   "source": "docstring",
+   "quote": "(which handles zone IDs correctly) or urlparse() for backward compatibility.",
+   "pattern": "backwards compatible"
+  }
+ ],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "requests-7065/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 36,
+  "changed_lines_covered": 36,
+  "files": [
+   {
+    "file": "src/requests/adapters.py",
+    "changed_lines_total": 20,
+    "changed_lines_covered": 20
+   },
+   {
+    "file": "src/requests/models.py",
+    "changed_lines_total": 16,
+    "changed_lines_covered": 16
+   }
+  ],
+  "seconds": 13.5,
+  "exit": 1,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "251dd100f16d4cd5e2f4da7f19929c6ad02dce87",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "model_provider_fallback": "some AI probes were rejected",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 10.6 GB (of 15.6 GB).",
+   "Setup check: free disk 85.9 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: requests python setup install instructions https://github.com/psf/requests site:github.com/psf/requests",
+   "Query: requests python documentation install https://github.com/psf/requests site:github.com/psf/requests",
+   "Query: requests python install requirements https://pypi.org/project/requests/ https://github.com/psf/requests site:pypi.org",
+   "Source: requests/docs/user/install.rst at main \u00b7 psf/requests \u00b7 GitHub \u2014 https://github.com/psf/requests/blob/main/docs/user/install.rst",
+   "Source: requests \u00b7 PyPI \u2014 https://pypi.org/project/requests/",
+   "Source: GitHub - psf/requests: A simple, yet elegant, HTTP library. \u00b7 GitHub \u2014 https://github.com/psf/requests",
+   "Source: requests 2.18.0 breaks docker-py \u00b7 Issue #4160 \u00b7 psf/requests \u00b7 GitHub \u2014 https://github.com/psf/requests/issues/4160",
+   "Source: Localization of The Requests Documentation \u00b7 Issue #7357 \u00b7 psf/requests \u00b7 GitHub \u2014 https://github.com/psf/requests/issues/7357",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: charset_normalizer is noted, installed with the project.",
+   "Setup plan: idna is noted, installed with the project.",
+   "Setup plan: urllib3 is noted, installed with the project.",
+   "Setup plan: certifi is noted, installed with the project.",
+   "Setup plan: install pytest-httpbin==2.1.0 (listed in the test extra) on main and pr.",
+   "Setup plan: install httpbin~=0.10.0 (listed in the test extra) on main and pr.",
+   "Setup plan: install pytest-cov (listed in the test extra) on main and pr.",
+   "Setup plan: install pytest-mock (listed in the test extra) on main and pr.",
+   "Setup plan: install pytest-xdist (listed in the test extra) on main and pr.",
+   "Setup plan: install pytest>=3 (listed in the test extra) on main and pr.",
+   "Setup plan: install trustme (listed in the test extra) on main and pr.",
+   "Setup plan: install wheel (listed in requirements-dev.txt) on main and pr.",
+   "Setup plan: install Sphinx==7.2.6 (listed in requirements.txt) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.10",
+   "Setup plan: refused requ: its PyPI page does not link to this GitHub repository",
+   "Installed pytest-httpbin 2.1.0 from pyproject (listed in the test extra) on main and pr.",
+   "Installed httpbin 0.10.4 from pyproject (listed in the test extra) on main and pr.",
+   "Installed pytest-cov 7.1.0 from pyproject (listed in the test extra) on main and pr.",
+   "Installed pytest-mock 3.17.0 from pyproject (listed in the test extra) on main and pr.",
+   "Installed pytest-xdist 3.8.0 from pyproject (listed in the test extra) on main and pr.",
+   "Installed pytest 9.2.0 from pyproject (listed in the test extra) on main and pr.",
+   "Installed trustme 1.2.1 from pyproject (listed in the test extra) on main and pr.",
+   "Installed wheel 0.48.0 from requirements-dev.txt (listed in requirements-dev.txt) on main and pr.",
+   "Installed Sphinx 7.2.6 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Before rerun: needs_attention: 1 new test(s) fail on the PR; 340 test(s) ran on main, 406 on the PR; 65 new test(s) pass, 338 unchanged (2 of them skipped on both sides); 4 test failure(s) pre-existing and identical on both sides; probe: 1 observation(s) need attention: c5b.prepared_url differs and no claim covers it; probe model-probe2 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; probe model-probe4 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count",
+   "After rerun: not rerun. The collection import was a setup gap, but it was not repaired, so the recorded verdict was kept."
+  ],
+  "install_docs": [
+   "tox.ini",
+   "setup.py",
+   "pyproject.toml",
+   "Makefile",
+   "README.md",
+   "docs/Makefile",
+   ".github/CONTRIBUTING.md",
+   ".github/workflows/publish.yml",
+   ".github/workflows/lint.yml",
+   ".github/workflows/codeql-analysis.yml",
+   ".github/workflows/typecheck.yml",
+   ".github/workflows/run-tests.yml",
+   ".github/workflows/close-issues.yml",
+   ".github/workflows/lock-issues.yml",
+   ".github/workflows/zizmor.yml"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "charset_normalizer>=2,<4",
+     "name": "charset_normalizer",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "idna>=2.5,<4",
+     "name": "idna",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "urllib3>=1.26,<3",
+     "name": "urllib3",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "certifi>=2023.5.7",
+     "name": "certifi",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-httpbin==2.1.0",
+     "name": "pytest-httpbin",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "httpbin~=0.10.0",
+     "name": "httpbin",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-cov",
+     "name": "pytest-cov",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-mock",
+     "name": "pytest-mock",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-xdist",
+     "name": "pytest-xdist",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest>=3",
+     "name": "pytest",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "trustme",
+     "name": "trustme",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "wheel",
+     "name": "wheel",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements-dev.txt",
+     "reason": "listed in requirements-dev.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "Sphinx==7.2.6",
+     "name": "Sphinx",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "pytest-httpbin==2.1.0",
+    "httpbin~=0.10.0",
+    "pytest-cov",
+    "pytest-mock",
+    "pytest-xdist",
+    "pytest>=3",
+    "trustme",
+    "wheel",
+    "Sphinx==7.2.6"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.10"
+   },
+   "system": [],
+   "refused": [
+    {
+     "name": "requ",
+     "reason": "its PyPI page does not link to this GitHub repository"
+    }
+   ],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 13 setup item(s) in the project's files and the web lookup. Refused: requ (its PyPI page does not link to this GitHub repository).",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.10",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: pytest-httpbin==2.1.0, httpbin~=0.10.0, pytest-cov, pytest-mock, pytest-xdist, pytest>=3, trustme, wheel, Sphinx==7.2.6. 4 more come with the project install."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 9
+  },
+  "installs": [
+   {
+    "package": "pytest-httpbin",
+    "requirement": "pytest-httpbin==2.1.0",
+    "version": "2.1.0",
+    "versions": {
+     "main": "2.1.0",
+     "pr": "2.1.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "httpbin",
+    "requirement": "httpbin~=0.10.0",
+    "version": "0.10.4",
+    "versions": {
+     "main": "0.10.4",
+     "pr": "0.10.4"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-cov",
+    "requirement": "pytest-cov",
+    "version": "7.1.0",
+    "versions": {
+     "main": "7.1.0",
+     "pr": "7.1.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-mock",
+    "requirement": "pytest-mock",
+    "version": "3.17.0",
+    "versions": {
+     "main": "3.17.0",
+     "pr": "3.17.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-xdist",
+    "requirement": "pytest-xdist",
+    "version": "3.8.0",
+    "versions": {
+     "main": "3.8.0",
+     "pr": "3.8.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest",
+    "requirement": "pytest>=3",
+    "version": "9.2.0",
+    "versions": {
+     "main": "9.2.0",
+     "pr": "9.2.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "trustme",
+    "requirement": "trustme",
+    "version": "1.2.1",
+    "versions": {
+     "main": "1.2.1",
+     "pr": "1.2.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "wheel",
+    "requirement": "wheel",
+    "version": "0.48.0",
+    "versions": {
+     "main": "0.48.0",
+     "pr": "0.48.0"
+    },
+    "source": "requirements-dev.txt",
+    "reason": "listed in requirements-dev.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "Sphinx",
+    "requirement": "Sphinx==7.2.6",
+    "version": "7.2.6",
+    "versions": {
+     "main": "7.2.6",
+     "pr": "7.2.6"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ],
+  "gap_retry": {
+   "reran": false,
+   "rounds": [
+    {
+     "round": 1,
+     "verdict": "needs_attention",
+     "reason": "1 new test(s) fail on the PR; 340 test(s) ran on main, 406 on the PR; 65 new test(s) pass, 338 unchanged (2 of them skipped on both sides); 4 test failure(s) pre-existing and identical on both sides; probe: 1 observation(s) need attention: c5b.prepared_url differs and no claim covers it; probe model-probe2 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; probe model-probe4 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count"
+    }
+   ],
+   "installed": []
+  }
+ },
+ "sides": {
+  "main_sha": "6f66281a1d6326b1b9c4ac09ca30de0fc4e6ef43",
+  "pr_sha": "251dd100f16d4cd5e2f4da7f19929c6ad02dce87",
+  "behind_target": false,
+  "explicit_base": true,
+  "supplied_base_sha": "6f66281a1d6326b1b9c4ac09ca30de0fc4e6ef43",
+  "authoritative_base": "supplied",
+  "target_tip_sha": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+  "comparison_basis": "caller-supplied base vs PR head (that base is an ancestor of the head; a newer target tip was not substituted)"
+ },
+ "tested": {
+  "main": "main @ 6f66281a1d63 (caller-supplied base, an ancestor of the PR head)",
+  "pr": "PR head 251dd100f16d"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [
+   "probe 'probe1' rejected: requests.adapters._has_ipv6_zone_id does not exist; requests.adapters contains: Any, BaseAdapter, CaseInsensitiveDict, ClosedPoolError, ConnectTimeout, ConnectTimeoutError, ConnectionError, DEFAULT_CA_BUNDLE_PATH, DEFAULT_POOLBLOCK, DEFAULT_POOLSIZE, DEFAULT_POOL_TIMEOUT, DEFAULT_RETRIES (+34 more)"
+  ],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "Add IPv6 zone ID detection and parsing support in HTTPAdapter.",
+    "source_quote": "feat: Add IPv6 zone ID detection and parsing support in HTTPAdapter",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C2",
+    "text": "This PR adds full support for IPv6 zone identifiers (scope IDs) in URLs, enabling correct handling of link-local IPv6 addresses such as `http://[fe80::1%eth0]/`.",
+    "source_quote": "This PR addresses https://github.com/psf/requests/pull/6927, https://github.com/psf/requests/issues/6735 and https://github.com/psf/requests/pull/7088 by adding full support for IPv6 zone identifiers (scope IDs) in URLs, enabling correct handling of link-local IPv6 addresses such as `http://[fe80::1%eth0]/`.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C3",
+    "text": "Previously, requests did not handle these URLs correctly, causing connection failures or parsing errors.",
+    "source_quote": "Previously, requests did not handle these URLs correctly, causing connection failures or parsing errors.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C4a",
+    "text": "_urllib3_request_context() routes zone ID URLs through `urllib3.util.parse_url` (which handles `%` in the host correctly).",
+    "source_quote": "_urllib3_request_context() (modified): Routes zone ID URLs through `urllib3.util.parse_url` (which handles `%` in the host correctly) and all other URLs through the existing `urlparse` path, with no changes to the function's signature or callers.",
+    "testable": true,
+    "expect": "differs",
+    "quote_match": "loose"
+   },
+   {
+    "id": "C4b",
+    "text": "_urllib3_request_context() routes all other URLs through the existing `urlparse` path, with no changes to the function's signature or callers.",
+    "source_quote": "_urllib3_request_context() (modified): Routes zone ID URLs through `urllib3.util.parse_url` (which handles `%` in the host correctly) and all other URLs through the existing `urlparse` path, with no changes to the function's signature or callers.",
+    "testable": true,
+    "expect": "same",
+    "quote_match": "loose"
+   },
+   {
+    "id": "C5a",
+    "text": "After `urllib3.util.parse_url` processes the URL it decodes `%25` to `%`, which can produce ambiguous percent sequences (e.g. `%2550` \u2192 `%50`) that Python 3.14's stricter `urlparse` rejects.",
+    "source_quote": "After `urllib3.util.parse_url` processes the URL it decodes `%25` to `%`, which can produce ambiguous percent sequences (e.g. `%2550` \u2192 `%50`) that Python 3.14's stricter `urlparse` rejects.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C5b",
+    "text": "The fix inspects the *original* URL string before any decoding to determine the correct zone ID form and reconstructs the host with a canonical `%25` delimiter, avoiding false-positive re-encoding of legitimate `%XX` sequences.",
+    "source_quote": "The fix inspects the *original* URL string before any decoding to determine the correct zone ID form and reconstructs the host with a canonical `%25` delimiter, avoiding false-positive re-encoding of legitimate `%XX` sequences.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C6",
+    "text": "The PR is fully backward compatible.",
+    "source_quote": "Fully backward compatible.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C7",
+    "text": "Standard URLs without zone identifiers continue through the unchanged `urlparse` path.",
+    "source_quote": "Standard URLs without zone identifiers continue through the unchanged `urlparse` path.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C8",
+    "text": "No existing function signatures, call sites, or public APIs have been modified.",
+    "source_quote": "No existing function signatures, call sites, or public APIs have been modified.",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_loose_quote_matches": [
+   {
+    "claim": "C4a",
+    "source_quote": "_urllib3_request_context() (modified): Routes zone ID URLs through `urllib3.util.parse_url` (which handles `%` in the host correctly) and all other URLs through the existing `urlparse` path, with no changes to the function's signature or callers."
+   },
+   {
+    "claim": "C4b",
+    "source_quote": "_urllib3_request_context() (modified): Routes zone ID URLs through `urllib3.util.parse_url` (which handles `%` in the host correctly) and all other URLs through the existing `urlparse` path, with no changes to the function's signature or callers."
+   }
+  ],
+  "model_retried": {
+   "why": [
+    "empty probe: the code has no test statements (only imports, comments or a docstring)",
+    "empty probe: the code has no test statements (only imports, comments or a docstring)",
+    "empty probe: the code has no test statements (only imports, comments or a docstring)",
+    "empty probe: the code has no test statements (only imports, comments or a docstring)"
+   ]
+  },
+  "model_unmatched_covers": [
+   "C7:c7_*",
+   "C7:c7_*"
+  ],
+  "model_claims_filled": [
+   {
+    "id": "probe2",
+    "claims": [
+     "C7"
+    ]
+   },
+   {
+    "id": "probe4",
+    "claims": [
+     "C6",
+     "C7",
+     "C8"
+    ]
+   }
+  ],
+  "diff_targets": [],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe2.py",
+    "source": "model",
+    "sha256": "a879f58cf5d1151fa43148a6c045a73d47fc749c1aa16a65060ccd9da9e6f621",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-10T06:01:42.342696+00:00",
+    "inputs_sha256": "04b1172ebc35f7d23e5d6c4cd0a4bf0ce87652592dff717c9fab186079f509b9",
+    "inputs": {
+     "title_chars": 67,
+     "body_chars": 3805,
+     "base_files": {
+      "src/requests/adapters.py": "cc9b1b02694fee0353481fbad84fe3ddbedec4441dba54df7914c63f2aa85937",
+      "src/requests/models.py": "a3351c3c12a86bf5ed211533875350bc4791e9327a685f8c19ba54343e471e26"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-probe3.py",
+    "source": "model",
+    "sha256": "cf66f537b2165b7147613c44c12d7b75b342f54a5c434dbd83cc13fc739da2f4",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-10T06:01:42.342887+00:00",
+    "inputs_sha256": "04b1172ebc35f7d23e5d6c4cd0a4bf0ce87652592dff717c9fab186079f509b9",
+    "inputs": {
+     "title_chars": 67,
+     "body_chars": 3805,
+     "base_files": {
+      "src/requests/adapters.py": "cc9b1b02694fee0353481fbad84fe3ddbedec4441dba54df7914c63f2aa85937",
+      "src/requests/models.py": "a3351c3c12a86bf5ed211533875350bc4791e9327a685f8c19ba54343e471e26"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-probe4.py",
+    "source": "model",
+    "sha256": "da30cd235b577fcc47acc6f3f1d9740357db98f554ad9022b0cd5bcb8e8891ce",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-10T06:01:42.342978+00:00",
+    "inputs_sha256": "04b1172ebc35f7d23e5d6c4cd0a4bf0ce87652592dff717c9fab186079f509b9",
+    "inputs": {
+     "title_chars": 67,
+     "body_chars": 3805,
+     "base_files": {
+      "src/requests/adapters.py": "cc9b1b02694fee0353481fbad84fe3ddbedec4441dba54df7914c63f2aa85937",
+      "src/requests/models.py": "a3351c3c12a86bf5ed211533875350bc4791e9327a685f8c19ba54343e471e26"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [
+  "pytest-httpbin==2.1.0",
+  "pytest-mock",
+  "pytest-xdist"
+ ],
+ "pr_side_started_at": "2026-12-10T06:01:42.543854+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_adapters.py",
+   "tests/test_requests.py"
+  ],
+  "pr": [
+   "tests/test_adapters.py",
+   "tests/test_requests.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "requests",
+   "expected": "6f66281a1d6326b1b9c4ac09ca30de0fc4e6ef43",
+   "installed": "6f66281a1d6326b1b9c4ac09ca30de0fc4e6ef43",
+   "ok": true
+  },
+  "pr": {
+   "dist": "requests",
+   "expected": "251dd100f16d4cd5e2f4da7f19929c6ad02dce87",
+   "installed": "251dd100f16d4cd5e2f4da7f19929c6ad02dce87",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-httpbin==2.1.0",
+   "pytest-mock",
+   "pytest-xdist"
+  ],
+  "installed": true
+ },
+ "base_head_sha": "6f66281a1d6326b1b9c4ac09ca30de0fc4e6ef43",
+ "comparison": {
+  "same": 342,
+  "same_skipped_both": 2,
+  "regressions": [],
+  "fixed": [],
+  "new_tests_passing": 65,
+  "new_tests_passing_ids": [
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://192.168.1.1:8080/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[1200:0000:ab00:1234:0000:2552:7777:1313]:12345/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[2001:db8::1%eth0]:443/-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1%20]/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1%25]/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1%2B]/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1%2F]/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1%41]/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1%AB]/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1%CD]/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1%EF]/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1%aF]/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1]/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1]/path%20with%20percent-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1]/path/[data%25value]-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1]/query?param=%20value-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[::1]:8080/path%20with%20multiple%20percents-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%1]:8080/-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%20]:8080/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%2550]:8080/-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%25Ethernet%203]:8080/-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%25eth%200]:8080/-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%25eth0]/path%20test-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%25eth0]:8080/-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%25lo]:9090/-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%3]:8080/-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%9]:8080/-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%AB]:8080/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%eth0]/path%20test-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1%eth0]:8080/-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::1]:8080/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://[fe80::5054:ff:fe5a:fc0%enp1s0]:80/-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://example.com/api/[data%25value]-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://example.com/foo%20bar-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://example.com/search?q=[tag%25foo]-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://example.com:8080/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[http://localhost/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[https://[2001:db8::1%25wlan0]:443/path-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[https://[fe80::1%lo]/path-True]",
+   "tests.test_adapters.TestIPv6ZoneIDDetection::test_has_ipv6_zone_id[https://google.com/-False]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://192.168.1.1:9000/-192.168.1.1-9000-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://[1200:0000:ab00:1234:0000:2552:7777:1313]:12345/-1200:0000:ab00:1234:0000:2552:7777:1313-12345-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://[::1]/-::1-None-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://[fe80::1%2550]:8080/-fe80::1%50-8080-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://[fe80::1%25eth0]/path%20test-fe80::1%eth0-None-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://[fe80::1%25eth0]:8080/-fe80::1%eth0-8080-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://[fe80::1%25lo]:9090/-fe80::1%lo-9090-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://[fe80::1%eth0]/path%20test-fe80::1%eth0-None-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://[fe80::1%eth0]:8080/path-fe80::1%eth0-8080-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://[fe80::1]:8080/-fe80::1-8080-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://[fe80::5054:ff:fe5a:fc0%enp1s0]:80/-fe80::5054:ff:fe5a:fc0%enp1s0-80-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[http://example.com:8080/-example.com-8080-http]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[https://[2001:db8::1%25wlan0]:443/path-2001:db8::1%wlan0-443-https]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[https://[fe80::1%lo]/-fe80::1%lo-None-https]",
+   "tests.test_adapters.TestIPv6ZoneIDParsing::test_ipv6_zone_id_url_parsing[https://google.com/-google.com-None-https]",
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_connection_pool_key",
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_different_encodings_create_correct_pools",
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_full_request_flow_with_mocking",
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_preserved_through_url_preparation",
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_proxy_connection",
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_request_url[http://[fe80::1%25eth0]/path?q=1-/path?q=1]",
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_request_url[http://[fe80::1%25eth0]:8080/-/]",
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_request_url[http://[fe80::1%25eth0]:8080/api/test-/api/test]",
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_request_url[http://[fe80::1%25lo]:9090/a/b/c-/a/b/c]",
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_with_client_cert"
+  ],
+  "new_tests_failing": [
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_with_percent_encoded_name"
+  ],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [
+   "tests.test_requests.TestTimeout::test_connect_timeout[timeout0]",
+   "tests.test_requests.TestTimeout::test_connect_timeout[timeout1]",
+   "tests.test_requests.TestTimeout::test_total_timeout_connect[timeout0]",
+   "tests.test_requests.TestTimeout::test_total_timeout_connect[timeout1]"
+  ],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "failure_signatures": {
+   "tests.test_requests.TestTimeout::test_connect_timeout[timeout0]": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ConnectionError",
+     "NewConnectionError"
+    ]
+   },
+   "tests.test_requests.TestTimeout::test_connect_timeout[timeout1]": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ConnectionError",
+     "NewConnectionError"
+    ]
+   },
+   "tests.test_requests.TestTimeout::test_total_timeout_connect[timeout0]": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ConnectionError",
+     "NewConnectionError"
+    ]
+   },
+   "tests.test_requests.TestTimeout::test_total_timeout_connect[timeout1]": {
+    "same": true,
+    "outcome": "failed",
+    "exception": [
+     "ConnectionError",
+     "NewConnectionError"
+    ]
+   }
+  },
+  "executed": {
+   "main": 340,
+   "pr": 406
+  },
+  "messages": {
+   "tests.test_adapters.TestIPv6ZoneIDRequests::test_ipv6_zone_id_with_percent_encoded_name": "ValueError: 'fe80::1%25Ethernet%203' does not appear to be an IPv4 or IPv6 address"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "pytest exit 1; 4 failure(s)/error(s) pre-existing and identical on both sides"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-probe2",
+    "source": "model",
+    "path": "model-probes/model-probe2.py",
+    "sha256": "a879f58cf5d1151fa43148a6c045a73d47fc749c1aa16a65060ccd9da9e6f621",
+    "target": "psf/requests#7065",
+    "about": "Tests _urllib3_request_context for zone ID and normal URLs (claims C4a, C4b, C7)",
+    "claims": [
+     {
+      "id": "C7",
+      "source": "PR description",
+      "text": "Standard URLs without zone identifiers continue through the unchanged `urlparse` path.",
+      "covers": [
+       "c7.*",
+       "c7_*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe2-main-1.jsonl",
+      "probe-model-probe2-main-2.jsonl",
+      "probe-model-probe2-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe2-pr-1.jsonl",
+      "probe-model-probe2-pr-2.jsonl",
+      "probe-model-probe2-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c4a.zone_id_error": "AttributeError",
+       "c4a.normal_error": "AttributeError"
+      },
+      {
+       "c4a.zone_id_error": "AttributeError",
+       "c4a.normal_error": "AttributeError"
+      },
+      {
+       "c4a.zone_id_error": "AttributeError",
+       "c4a.normal_error": "AttributeError"
+      }
+     ],
+     "pr": [
+      {
+       "c4a.zone_id_error": "AttributeError",
+       "c4a.normal_error": "AttributeError"
+      },
+      {
+       "c4a.zone_id_error": "AttributeError",
+       "c4a.normal_error": "AttributeError"
+      },
+      {
+       "c4a.zone_id_error": "AttributeError",
+       "c4a.normal_error": "AttributeError"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c4a.normal_error",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "AttributeError",
+      "pr": "AttributeError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe2-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c4a.normal_error\""
+       },
+       "pr": {
+        "file": "probe-model-probe2-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c4a.normal_error\""
+       }
+      }
+     },
+     {
+      "name": "c4a.zone_id_error",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "AttributeError",
+      "pr": "AttributeError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe2-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c4a.zone_id_error\""
+       },
+       "pr": {
+        "file": "probe-model-probe2-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c4a.zone_id_error\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "a879f58cf5d1151fa43148a6c045a73d47fc749c1aa16a65060ccd9da9e6f621",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-10T06:01:42.342696+00:00",
+     "inputs_sha256": "04b1172ebc35f7d23e5d6c4cd0a4bf0ce87652592dff717c9fab186079f509b9",
+     "inputs": {
+      "title_chars": 67,
+      "body_chars": 3805,
+      "base_files": {
+       "src/requests/adapters.py": "cc9b1b02694fee0353481fbad84fe3ddbedec4441dba54df7914c63f2aa85937",
+       "src/requests/models.py": "a3351c3c12a86bf5ed211533875350bc4791e9327a685f8c19ba54343e471e26"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-10T06:01:42.543854+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 16,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "src/requests/adapters.py",
+       "changed_lines_total": 10,
+       "changed_lines_covered": 4
+      },
+      {
+       "file": "src/requests/models.py",
+       "changed_lines_total": 6,
+       "changed_lines_covered": 4
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate",
+     "exit": 0,
+     "data": "probe-cov-model-probe2.json",
+     "changed_lines_touched": 8
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)"
+   },
+   {
+    "id": "model-probe3",
+    "source": "model",
+    "path": "model-probes/model-probe3.py",
+    "sha256": "cf66f537b2165b7147613c44c12d7b75b342f54a5c434dbd83cc13fc739da2f4",
+    "target": "psf/requests#7065",
+    "about": "Tests prepare_url for a URL with zone ID and legitimate percent sequence (claim C5b)",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe3-main-1.jsonl",
+      "probe-model-probe3-main-2.jsonl",
+      "probe-model-probe3-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe3-pr-1.jsonl",
+      "probe-model-probe3-pr-2.jsonl",
+      "probe-model-probe3-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c5b.prepared_url": "http://[fe80::1%25eth0]/path%2520to/resource"
+      },
+      {
+       "c5b.prepared_url": "http://[fe80::1%25eth0]/path%2520to/resource"
+      },
+      {
+       "c5b.prepared_url": "http://[fe80::1%25eth0]/path%2520to/resource"
+      }
+     ],
+     "pr": [
+      {
+       "c5b.prepared_url": "http://[fe80::1%25eth0]/path%20to/resource"
+      },
+      {
+       "c5b.prepared_url": "http://[fe80::1%25eth0]/path%20to/resource"
+      },
+      {
+       "c5b.prepared_url": "http://[fe80::1%25eth0]/path%20to/resource"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c5b.prepared_url",
+      "state": "differs",
+      "label": "unmentioned",
+      "claim": null,
+      "main": "http://[fe80::1%25eth0]/path%2520to/resource",
+      "pr": "http://[fe80::1%25eth0]/path%20to/resource",
+      "diffs": [
+       {
+        "field": "",
+        "main": "http://[fe80::1%25eth0]/path%2520to/resource",
+        "pr": "http://[fe80::1%25eth0]/path%20to/resource"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe3-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c5b.prepared_url\""
+       },
+       "pr": {
+        "file": "probe-model-probe3-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c5b.prepared_url\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "cf66f537b2165b7147613c44c12d7b75b342f54a5c434dbd83cc13fc739da2f4",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-10T06:01:42.342887+00:00",
+     "inputs_sha256": "04b1172ebc35f7d23e5d6c4cd0a4bf0ce87652592dff717c9fab186079f509b9",
+     "inputs": {
+      "title_chars": 67,
+      "body_chars": 3805,
+      "base_files": {
+       "src/requests/adapters.py": "cc9b1b02694fee0353481fbad84fe3ddbedec4441dba54df7914c63f2aa85937",
+       "src/requests/models.py": "a3351c3c12a86bf5ed211533875350bc4791e9327a685f8c19ba54343e471e26"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-10T06:01:42.543854+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 16,
+     "changed_lines_covered": 9,
+     "files": [
+      {
+       "file": "src/requests/adapters.py",
+       "changed_lines_total": 10,
+       "changed_lines_covered": 4
+      },
+      {
+       "file": "src/requests/models.py",
+       "changed_lines_total": 6,
+       "changed_lines_covered": 5
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 9 of 16 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe3.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-probe4",
+    "source": "model",
+    "path": "model-probes/model-probe4.py",
+    "sha256": "da30cd235b577fcc47acc6f3f1d9740357db98f554ad9022b0cd5bcb8e8891ce",
+    "target": "psf/requests#7065",
+    "about": "Tests backward compatibility and function signatures (claims C6, C7, C8)",
+    "claims": [
+     {
+      "id": "C6",
+      "source": "PR description",
+      "text": "The PR is fully backward compatible.",
+      "covers": [
+       "c6.*"
+      ],
+      "expect": "same"
+     },
+     {
+      "id": "C7",
+      "source": "PR description",
+      "text": "Standard URLs without zone identifiers continue through the unchanged `urlparse` path.",
+      "covers": [
+       "c7.*",
+       "c7_*"
+      ],
+      "expect": "same"
+     },
+     {
+      "id": "C8",
+      "source": "PR description",
+      "text": "No existing function signatures, call sites, or public APIs have been modified.",
+      "covers": [
+       "c8.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe4-main-1.jsonl",
+      "probe-model-probe4-main-2.jsonl",
+      "probe-model-probe4-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe4-pr-1.jsonl",
+      "probe-model-probe4-pr-2.jsonl",
+      "probe-model-probe4-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c6.prepare_url_standard": "http://example.com/path",
+       "c6.urllib3_request_context_standard_error": "AttributeError",
+       "c8.signature_urllib3_request_context_error": "AttributeError",
+       "c8.signature_prepare_url": "(self, url: '_t.UriType', params: '_t.ParamsType') -> 'None'"
+      },
+      {
+       "c6.prepare_url_standard": "http://example.com/path",
+       "c6.urllib3_request_context_standard_error": "AttributeError",
+       "c8.signature_urllib3_request_context_error": "AttributeError",
+       "c8.signature_prepare_url": "(self, url: '_t.UriType', params: '_t.ParamsType') -> 'None'"
+      },
+      {
+       "c6.prepare_url_standard": "http://example.com/path",
+       "c6.urllib3_request_context_standard_error": "AttributeError",
+       "c8.signature_urllib3_request_context_error": "AttributeError",
+       "c8.signature_prepare_url": "(self, url: '_t.UriType', params: '_t.ParamsType') -> 'None'"
+      }
+     ],
+     "pr": [
+      {
+       "c6.prepare_url_standard": "http://example.com/path",
+       "c6.urllib3_request_context_standard_error": "AttributeError",
+       "c8.signature_urllib3_request_context_error": "AttributeError",
+       "c8.signature_prepare_url": "(self, url: '_t.UriType', params: '_t.ParamsType') -> 'None'"
+      },
+      {
+       "c6.prepare_url_standard": "http://example.com/path",
+       "c6.urllib3_request_context_standard_error": "AttributeError",
+       "c8.signature_urllib3_request_context_error": "AttributeError",
+       "c8.signature_prepare_url": "(self, url: '_t.UriType', params: '_t.ParamsType') -> 'None'"
+      },
+      {
+       "c6.prepare_url_standard": "http://example.com/path",
+       "c6.urllib3_request_context_standard_error": "AttributeError",
+       "c8.signature_urllib3_request_context_error": "AttributeError",
+       "c8.signature_prepare_url": "(self, url: '_t.UriType', params: '_t.ParamsType') -> 'None'"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c6.prepare_url_standard",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C6",
+      "main": "http://example.com/path",
+      "pr": "http://example.com/path",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe4-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c6.prepare_url_standard\""
+       },
+       "pr": {
+        "file": "probe-model-probe4-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c6.prepare_url_standard\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "c6.urllib3_request_context_standard_error",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C6",
+      "main": "AttributeError",
+      "pr": "AttributeError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe4-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c6.urllib3_request_context_standard_error\""
+       },
+       "pr": {
+        "file": "probe-model-probe4-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c6.urllib3_request_context_standard_error\""
+       }
+      }
+     },
+     {
+      "name": "c8.signature_prepare_url",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C8",
+      "main": "(self, url: '_t.UriType', params: '_t.ParamsType') -> 'None'",
+      "pr": "(self, url: '_t.UriType', params: '_t.ParamsType') -> 'None'",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe4-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c8.signature_prepare_url\""
+       },
+       "pr": {
+        "file": "probe-model-probe4-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c8.signature_prepare_url\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "c8.signature_urllib3_request_context_error",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C8",
+      "main": "AttributeError",
+      "pr": "AttributeError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe4-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c8.signature_urllib3_request_context_error\""
+       },
+       "pr": {
+        "file": "probe-model-probe4-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c8.signature_urllib3_request_context_error\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "da30cd235b577fcc47acc6f3f1d9740357db98f554ad9022b0cd5bcb8e8891ce",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-10T06:01:42.342978+00:00",
+     "inputs_sha256": "04b1172ebc35f7d23e5d6c4cd0a4bf0ce87652592dff717c9fab186079f509b9",
+     "inputs": {
+      "title_chars": 67,
+      "body_chars": 3805,
+      "base_files": {
+       "src/requests/adapters.py": "cc9b1b02694fee0353481fbad84fe3ddbedec4441dba54df7914c63f2aa85937",
+       "src/requests/models.py": "a3351c3c12a86bf5ed211533875350bc4791e9327a685f8c19ba54343e471e26"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-10T06:01:42.543854+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 16,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "src/requests/adapters.py",
+       "changed_lines_total": 10,
+       "changed_lines_covered": 4
+      },
+      {
+       "file": "src/requests/models.py",
+       "changed_lines_total": 6,
+       "changed_lines_covered": 5
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate",
+     "exit": 0,
+     "data": "probe-cov-model-probe4.json",
+     "changed_lines_touched": 9
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "unmentioned"
+   ],
+   "flagged": [
+    {
+     "probe": "model-probe3",
+     "name": "c5b.prepared_url",
+     "label": "unmentioned",
+     "claim": null
+    }
+   ],
+   "proven_claims": [],
+   "reason": "probe: 1 observation(s) need attention: c5b.prepared_url differs and no claim covers it; uninformative: every observation is probe-broken (the same exception or skip value on both sides); uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-probe2": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 16,
+    "adequacy": "not_adequate"
+   },
+   "model-probe3": {
+    "status": "measured",
+    "changed_lines_covered": 9,
+    "changed_lines_total": 16,
+    "adequacy": "adequate"
+   },
+   "model-probe4": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 16,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "model-probe2",
+   "model-probe4"
+  ]
+ },
+ "verdict": "needs_attention",
+ "reason": "1 new test(s) fail on the PR; 340 test(s) ran on main, 406 on the PR; 65 new test(s) pass, 338 unchanged (2 of them skipped on both sides); 4 test failure(s) pre-existing and identical on both sides; probe: 1 observation(s) need attention: c5b.prepared_url differs and no claim covers it; probe model-probe2 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; probe model-probe4 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count",
+ "verdict_before_coverage_gate": "needs_attention",
+ "reason_before_coverage_gate": "1 new test(s) fail on the PR; 340 test(s) ran on main, 406 on the PR; 65 new test(s) pass, 338 unchanged (2 of them skipped on both sides); 4 test failure(s) pre-existing and identical on both sides; probe: 1 observation(s) need attention: c5b.prepared_url differs and no claim covers it; probe model-probe2 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; probe model-probe4 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count",
+ "changed_lines_total": 36,
+ "changed_lines_covered": 36,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "36 of 36 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "src/requests/adapters.py",
+   "src/requests/models.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "tests/test_adapters.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 248.6,
+  "tests": 74.9
+ },
+ "cost": {
+  "ai_calls": 3,
+  "failed_ai_calls": 0,
+  "input_tokens": 34098,
+  "output_tokens": 30561,
+  "thinking_tokens": 27476,
+  "cost_usd": 0.037734,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.037734,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 248.6,
+   "tests": 74.9
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.016573,
+  "total_cost_usd": 0.054307,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-10/748f814/requests-7065"
+ }
+}
