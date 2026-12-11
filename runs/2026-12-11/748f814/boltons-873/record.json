@@ -1,0 +1,1968 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-mahmoud-boltons-873-1af3e69ef331-2026-12-11",
+ "date_ist": "2026-12-11 12:02 IST",
+ "run_date": "2026-12-11",
+ "who": "ops/daily_run.py",
+ "repo": "mahmoud/boltons",
+ "library": "boltons",
+ "pr": {
+  "repo": "mahmoud/boltons",
+  "number": 873,
+  "url": "https://github.com/mahmoud/boltons/pull/873",
+  "title": "Read hour-only ISO 8601 offsets in isoparse",
+  "base_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "1af3e69ef331194024e8993e4dc136178e7a5d9a",
+  "merge_commit": "3f1f279d9ecd29995bba03ef3683c5387982d890",
+  "tested_main_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "OnlineBunker",
+ "base_ref": "master",
+ "updated_at_utc": "2026-12-10T12:10:08Z",
+ "updated_at_ist": "2026-12-10 17:40 IST",
+ "ci_state": "none",
+ "ci_detail": "no check runs visible",
+ "tested_at_ist": "2026-12-11 12:02 IST",
+ "files": {
+  "all": [
+   "CHANGELOG.md",
+   "boltons/timeutils.py",
+   "tests/test_timeutils.py"
+  ],
+  "package_py": [
+   "boltons/timeutils.py"
+  ],
+  "compiled": [],
+  "other": [
+   "CHANGELOG.md",
+   "tests/test_timeutils.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_timeutils.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 17,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 0.9,
+   "pytest_summary": "17 passed in 0.51s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 18,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "18 passed in 0.51s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 17,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "17 passed in 0.53s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 18,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.0,
+   "pytest_summary": "18 passed in 0.59s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 17,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 0.9,
+   "pytest_summary": "17 passed in 0.52s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 18,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 0.9,
+   "pytest_summary": "18 passed in 0.50s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "boltons-873/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 6,
+  "changed_lines_covered": 6,
+  "files": [
+   {
+    "file": "boltons/timeutils.py",
+    "changed_lines_total": 6,
+    "changed_lines_covered": 6
+   }
+  ],
+  "seconds": 1.8,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "1af3e69ef331194024e8993e4dc136178e7a5d9a",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 12.2 GB (of 15.6 GB).",
+   "Setup check: free disk 85.7 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: boltons python setup install instructions https://github.com/mahmoud/boltons site:github.com/mahmoud/boltons",
+   "Query: boltons python documentation install https://github.com/mahmoud/boltons site:github.com/mahmoud/boltons",
+   "Query: boltons python install requirements https://pypi.org/project/boltons/ https://github.com/mahmoud/boltons site:pypi.org",
+   "Source: boltons/README.md at master \u00b7 mahmoud/boltons \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/blob/master/README.md",
+   "Source: boltons/README.md at 4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d \u00b7 mahmoud/boltons \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/blob/4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d/README.md",
+   "Source: Client Challenge \u2014 https://pypi.org/project/boltons/",
+   "Source: GitHub - mahmoud/boltons: \ud83d\udd29 Like builtins, but boltons. 250+ constructs, recipes, and snippets which extend (and rely on nothing but) the Python standard library. Nothing like Michael Bolton. \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons",
+   "Source: boltons/docs/index.rst at master \u00b7 mahmoud/boltons \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/blob/master/docs/index.rst",
+   "Source: boltons/.readthedocs.yaml at master \u00b7 mahmoud/boltons \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/blob/master/.readthedocs.yaml",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.7"
+  ],
+  "install_docs": [
+   "setup.cfg",
+   "tox.ini",
+   "pyproject.toml",
+   "README.md",
+   "docs/Makefile",
+   ".github/workflows/publish.yml",
+   ".github/workflows/tests.yaml"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.7"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 0 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.7",
+   "install_deps": "Nothing extra to install; the project's own install covers it."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 0
+  }
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "pr_sha": "3f1f279d9ecd29995bba03ef3683c5387982d890",
+  "merge_commit": "3f1f279d9ecd29995bba03ef3683c5387982d890",
+  "merge_parents": [
+   "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "1af3e69ef331194024e8993e4dc136178e7a5d9a"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "master @ d31d821d56c8 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit 3f1f279d9ecd (refs/pull/873/merge) of head 1af3e69ef331"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "Parsing '1970-01-01T00:00:00+05' with isoparse returns a datetime with microsecond 50000 (treating the offset as fractional seconds).",
+    "source_quote": ">>> isoparse('1970-01-01T00:00:00+05')\ndatetime.datetime(1970, 1, 1, 0, 0, 0, 50000)",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C2",
+    "text": "Parsing '1970-01-01T00:00:00.5+05' with isoparse raises a TypeError about conflicting tzinfo argument.",
+    "source_quote": ">>> isoparse('1970-01-01T00:00:00.5+05')\nTypeError: argument for function given by name ('tzinfo') and position (8)",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "After the change, parsing '1970-01-01T00:00:00+05' returns a datetime with tzinfo set to UTC+05:00 (timedelta seconds=18000).",
+    "source_quote": ">>> isoparse('1970-01-01T00:00:00+05')\ndatetime.datetime(1970, 1, 1, 0, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=18000)))",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C4",
+    "text": "After the change, parsing '1970-01-01T00:00:00.5+05' returns a datetime with microsecond 500000 and tzinfo set to UTC+05:00.",
+    "source_quote": ">>> isoparse('1970-01-01T00:00:00.5+05')\ndatetime.datetime(1970, 1, 1, 0, 0, 0, 500000, tzinfo=datetime.timezone(datetime.timedelta(seconds=18000)))",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C5",
+    "text": "After the change, parsing a date-only string such as '2020-01-05' yields a datetime with no timezone and the same day, preserving existing behavior.",
+    "source_quote": ">>> isoparse('2020-01-05')\ndatetime.datetime(2020, 1, 5, 0, 0)",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C6a",
+    "text": "Four-digit offsets (\u00b1HHMM), colon-separated offsets (\u00b1HH:MM), compact offsets (\u00b1HHMM), optional\u2011second fractions, and Zulu (Z) offsets continue to parse exactly as they did before the change.",
+    "source_quote": "Four-digit, `+HH:MM`, `+HHMM`, optional-seconds and `Z` offsets parse as before;",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C6b",
+    "text": "An offset like '+25:00' still raises a ValueError after the change.",
+    "source_quote": "`+25:00` still raises `ValueError`.",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ],
+   "kept_first_answer": "the retry linked no claim either"
+  },
+  "model_claims_filled": [
+   {
+    "id": "p1",
+    "claims": [
+     "C3",
+     "C4",
+     "C5"
+    ]
+   }
+  ],
+  "diff_targets": [
+   "boltons.timeutils.isoparse"
+  ],
+  "frozen": [
+   {
+    "path": "model-probes/model-p1.py",
+    "source": "model",
+    "sha256": "e99eecb27b9822474a9354a25cd86ae061845c8fff3a628d00438518350bd02c",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-11T06:34:40.522288+00:00",
+    "inputs_sha256": "616171f67af5e6647651c27cbf8675cbb708c92b4ed284eca0a6124293d13f3c",
+    "inputs": {
+     "title_chars": 43,
+     "body_chars": 1631,
+     "base_files": {
+      "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+     }
+    }
+   },
+   {
+    "path": "diff-probes/diff-api.py",
+    "source": "diff",
+    "sha256": "81d29deab3b99061bca524048fbd7bef99901c5322681283f3e7295df5b31743",
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "frozen_at": "2026-12-11T06:34:40.524435+00:00",
+    "inputs_sha256": "801ab6f94275ee67333a3ba363a1111619b470e9d36427a0acfe5691e0974077",
+    "inputs": {
+     "title_chars": 0,
+     "body_chars": 0,
+     "base_files": {
+      "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-12-11T06:34:40.693193+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_timeutils.py"
+  ],
+  "pr": [
+   "tests/test_timeutils.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "boltons",
+   "expected": "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "installed": "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "ok": true
+  },
+  "pr": {
+   "dist": "boltons",
+   "expected": "3f1f279d9ecd29995bba03ef3683c5387982d890",
+   "installed": "3f1f279d9ecd29995bba03ef3683c5387982d890",
+   "ok": true
+  }
+ },
+ "base_head_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+ "comparison": {
+  "same": 17,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.test_timeutils::test_isoparse_hour_only_offset"
+  ],
+  "new_tests_passing": 0,
+  "new_tests_passing_ids": [],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 18,
+   "pr": 18
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.test_timeutils::test_isoparse_hour_only_offset": "AssertionError: assert None == datetime.timedelta(seconds=18000)"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-p1",
+    "source": "model",
+    "path": "model-probes/model-p1.py",
+    "sha256": "e99eecb27b9822474a9354a25cd86ae061845c8fff3a628d00438518350bd02c",
+    "target": "mahmoud/boltons#873",
+    "about": "Test isoparse behavior for claims C3-C6b",
+    "claims": [
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "After the change, parsing '1970-01-01T00:00:00+05' returns a datetime with tzinfo set to UTC+05:00 (timedelta seconds=18000).",
+      "covers": [
+       "c3.*"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C4",
+      "source": "PR description",
+      "text": "After the change, parsing '1970-01-01T00:00:00.5+05' returns a datetime with microsecond 500000 and tzinfo set to UTC+05:00.",
+      "covers": [
+       "c4.*"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C5",
+      "source": "PR description",
+      "text": "After the change, parsing a date-only string such as '2020-01-05' yields a datetime with no timezone and the same day, preserving existing behavior.",
+      "covers": [
+       "c5.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-p1-main-1.jsonl",
+      "probe-model-p1-main-2.jsonl",
+      "probe-model-p1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-p1-pr-1.jsonl",
+      "probe-model-p1-pr-2.jsonl",
+      "probe-model-p1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c3.offset_seconds": null,
+       "c3.tzinfo_is_none": true,
+       "c4.exception": "TypeError",
+       "c5.year": 2020,
+       "c5.month": 1,
+       "c5.day": 5,
+       "c5.tzinfo_is_none": true,
+       "c6a_plus0530.offset_seconds": 19800,
+       "c6a_plus0530.tzinfo_is_none": false,
+       "c6a_minus0400.offset_seconds": -14400,
+       "c6a_minus0400.tzinfo_is_none": false,
+       "c6a_z.offset_seconds": 0,
+       "c6a_z.tzinfo_is_none": false,
+       "c6a_plus0530_nocolon.offset_seconds": 19800,
+       "c6a_plus0530_nocolon.tzinfo_is_none": false,
+       "c6a_frac_sec_offset.offset_seconds": 7200,
+       "c6a_frac_sec_offset.tzinfo_is_none": false,
+       "c6b.exception": "ValueError"
+      },
+      {
+       "c3.offset_seconds": null,
+       "c3.tzinfo_is_none": true,
+       "c4.exception": "TypeError",
+       "c5.year": 2020,
+       "c5.month": 1,
+       "c5.day": 5,
+       "c5.tzinfo_is_none": true,
+       "c6a_plus0530.offset_seconds": 19800,
+       "c6a_plus0530.tzinfo_is_none": false,
+       "c6a_minus0400.offset_seconds": -14400,
+       "c6a_minus0400.tzinfo_is_none": false,
+       "c6a_z.offset_seconds": 0,
+       "c6a_z.tzinfo_is_none": false,
+       "c6a_plus0530_nocolon.offset_seconds": 19800,
+       "c6a_plus0530_nocolon.tzinfo_is_none": false,
+       "c6a_frac_sec_offset.offset_seconds": 7200,
+       "c6a_frac_sec_offset.tzinfo_is_none": false,
+       "c6b.exception": "ValueError"
+      },
+      {
+       "c3.offset_seconds": null,
+       "c3.tzinfo_is_none": true,
+       "c4.exception": "TypeError",
+       "c5.year": 2020,
+       "c5.month": 1,
+       "c5.day": 5,
+       "c5.tzinfo_is_none": true,
+       "c6a_plus0530.offset_seconds": 19800,
+       "c6a_plus0530.tzinfo_is_none": false,
+       "c6a_minus0400.offset_seconds": -14400,
+       "c6a_minus0400.tzinfo_is_none": false,
+       "c6a_z.offset_seconds": 0,
+       "c6a_z.tzinfo_is_none": false,
+       "c6a_plus0530_nocolon.offset_seconds": 19800,
+       "c6a_plus0530_nocolon.tzinfo_is_none": false,
+       "c6a_frac_sec_offset.offset_seconds": 7200,
+       "c6a_frac_sec_offset.tzinfo_is_none": false,
+       "c6b.exception": "ValueError"
+      }
+     ],
+     "pr": [
+      {
+       "c3.offset_seconds": 18000,
+       "c3.tzinfo_is_none": false,
+       "c4.microsecond": 500000,
+       "c4.offset_seconds": 18000,
+       "c4.tzinfo_is_none": false,
+       "c5.year": 2020,
+       "c5.month": 1,
+       "c5.day": 5,
+       "c5.tzinfo_is_none": true,
+       "c6a_plus0530.offset_seconds": 19800,
+       "c6a_plus0530.tzinfo_is_none": false,
+       "c6a_minus0400.offset_seconds": -14400,
+       "c6a_minus0400.tzinfo_is_none": false,
+       "c6a_z.offset_seconds": 0,
+       "c6a_z.tzinfo_is_none": false,
+       "c6a_plus0530_nocolon.offset_seconds": 19800,
+       "c6a_plus0530_nocolon.tzinfo_is_none": false,
+       "c6a_frac_sec_offset.offset_seconds": 7200,
+       "c6a_frac_sec_offset.tzinfo_is_none": false,
+       "c6b.exception": "ValueError"
+      },
+      {
+       "c3.offset_seconds": 18000,
+       "c3.tzinfo_is_none": false,
+       "c4.microsecond": 500000,
+       "c4.offset_seconds": 18000,
+       "c4.tzinfo_is_none": false,
+       "c5.year": 2020,
+       "c5.month": 1,
+       "c5.day": 5,
+       "c5.tzinfo_is_none": true,
+       "c6a_plus0530.offset_seconds": 19800,
+       "c6a_plus0530.tzinfo_is_none": false,
+       "c6a_minus0400.offset_seconds": -14400,
+       "c6a_minus0400.tzinfo_is_none": false,
+       "c6a_z.offset_seconds": 0,
+       "c6a_z.tzinfo_is_none": false,
+       "c6a_plus0530_nocolon.offset_seconds": 19800,
+       "c6a_plus0530_nocolon.tzinfo_is_none": false,
+       "c6a_frac_sec_offset.offset_seconds": 7200,
+       "c6a_frac_sec_offset.tzinfo_is_none": false,
+       "c6b.exception": "ValueError"
+      },
+      {
+       "c3.offset_seconds": 18000,
+       "c3.tzinfo_is_none": false,
+       "c4.microsecond": 500000,
+       "c4.offset_seconds": 18000,
+       "c4.tzinfo_is_none": false,
+       "c5.year": 2020,
+       "c5.month": 1,
+       "c5.day": 5,
+       "c5.tzinfo_is_none": true,
+       "c6a_plus0530.offset_seconds": 19800,
+       "c6a_plus0530.tzinfo_is_none": false,
+       "c6a_minus0400.offset_seconds": -14400,
+       "c6a_minus0400.tzinfo_is_none": false,
+       "c6a_z.offset_seconds": 0,
+       "c6a_z.tzinfo_is_none": false,
+       "c6a_plus0530_nocolon.offset_seconds": 19800,
+       "c6a_plus0530_nocolon.tzinfo_is_none": false,
+       "c6a_frac_sec_offset.offset_seconds": 7200,
+       "c6a_frac_sec_offset.tzinfo_is_none": false,
+       "c6b.exception": "ValueError"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c3.offset_seconds",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C3",
+      "main": null,
+      "pr": 18000,
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": 18000
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.offset_seconds\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.offset_seconds\""
+       }
+      }
+     },
+     {
+      "name": "c3.tzinfo_is_none",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C3",
+      "main": true,
+      "pr": false,
+      "diffs": [
+       {
+        "field": "",
+        "main": true,
+        "pr": false
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.tzinfo_is_none\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.tzinfo_is_none\""
+       }
+      }
+     },
+     {
+      "name": "c4.exception",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": "TypeError",
+      "pr": "<absent>",
+      "diffs": [
+       {
+        "field": "",
+        "main": "TypeError",
+        "pr": "<absent>"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c4.exception\""
+       }
+      }
+     },
+     {
+      "name": "c4.microsecond",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": "<absent>",
+      "pr": 500000,
+      "diffs": [
+       {
+        "field": "",
+        "main": "<absent>",
+        "pr": 500000
+       }
+      ],
+      "citations": {
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c4.microsecond\""
+       }
+      }
+     },
+     {
+      "name": "c4.offset_seconds",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": "<absent>",
+      "pr": 18000,
+      "diffs": [
+       {
+        "field": "",
+        "main": "<absent>",
+        "pr": 18000
+       }
+      ],
+      "citations": {
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c4.offset_seconds\""
+       }
+      }
+     },
+     {
+      "name": "c4.tzinfo_is_none",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": "<absent>",
+      "pr": false,
+      "diffs": [
+       {
+        "field": "",
+        "main": "<absent>",
+        "pr": false
+       }
+      ],
+      "citations": {
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c4.tzinfo_is_none\""
+       }
+      }
+     },
+     {
+      "name": "c5.day",
+      "state": "same",
+      "label": "proven",
+      "claim": "C5",
+      "main": 5,
+      "pr": 5,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c5.day\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c5.day\""
+       }
+      }
+     },
+     {
+      "name": "c5.month",
+      "state": "same",
+      "label": "proven",
+      "claim": "C5",
+      "main": 1,
+      "pr": 1,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c5.month\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c5.month\""
+       }
+      }
+     },
+     {
+      "name": "c5.tzinfo_is_none",
+      "state": "same",
+      "label": "proven",
+      "claim": "C5",
+      "main": true,
+      "pr": true,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c5.tzinfo_is_none\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c5.tzinfo_is_none\""
+       }
+      }
+     },
+     {
+      "name": "c5.year",
+      "state": "same",
+      "label": "proven",
+      "claim": "C5",
+      "main": 2020,
+      "pr": 2020,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c5.year\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c5.year\""
+       }
+      }
+     },
+     {
+      "name": "c6a_frac_sec_offset.offset_seconds",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": 7200,
+      "pr": 7200,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c6a_frac_sec_offset.offset_seconds\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c6a_frac_sec_offset.offset_seconds\""
+       }
+      }
+     },
+     {
+      "name": "c6a_frac_sec_offset.tzinfo_is_none",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c6a_frac_sec_offset.tzinfo_is_none\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c6a_frac_sec_offset.tzinfo_is_none\""
+       }
+      }
+     },
+     {
+      "name": "c6a_minus0400.offset_seconds",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": -14400,
+      "pr": -14400,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c6a_minus0400.offset_seconds\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"c6a_minus0400.offset_seconds\""
+       }
+      }
+     },
+     {
+      "name": "c6a_minus0400.tzinfo_is_none",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c6a_minus0400.tzinfo_is_none\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"c6a_minus0400.tzinfo_is_none\""
+       }
+      }
+     },
+     {
+      "name": "c6a_plus0530.offset_seconds",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": 19800,
+      "pr": 19800,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"c6a_plus0530.offset_seconds\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"c6a_plus0530.offset_seconds\""
+       }
+      }
+     },
+     {
+      "name": "c6a_plus0530.tzinfo_is_none",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"c6a_plus0530.tzinfo_is_none\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"c6a_plus0530.tzinfo_is_none\""
+       }
+      }
+     },
+     {
+      "name": "c6a_plus0530_nocolon.offset_seconds",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": 19800,
+      "pr": 19800,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"c6a_plus0530_nocolon.offset_seconds\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 16,
+        "quote": "\"observation\": \"c6a_plus0530_nocolon.offset_seconds\""
+       }
+      }
+     },
+     {
+      "name": "c6a_plus0530_nocolon.tzinfo_is_none",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"c6a_plus0530_nocolon.tzinfo_is_none\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 17,
+        "quote": "\"observation\": \"c6a_plus0530_nocolon.tzinfo_is_none\""
+       }
+      }
+     },
+     {
+      "name": "c6a_z.offset_seconds",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": 0,
+      "pr": 0,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 16,
+        "quote": "\"observation\": \"c6a_z.offset_seconds\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 18,
+        "quote": "\"observation\": \"c6a_z.offset_seconds\""
+       }
+      }
+     },
+     {
+      "name": "c6a_z.tzinfo_is_none",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 17,
+        "quote": "\"observation\": \"c6a_z.tzinfo_is_none\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 19,
+        "quote": "\"observation\": \"c6a_z.tzinfo_is_none\""
+       }
+      }
+     },
+     {
+      "name": "c6b.exception",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "ValueError",
+      "pr": "ValueError",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 18,
+        "quote": "\"observation\": \"c6b.exception\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 20,
+        "quote": "\"observation\": \"c6b.exception\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "e99eecb27b9822474a9354a25cd86ae061845c8fff3a628d00438518350bd02c",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-11T06:34:40.522288+00:00",
+     "inputs_sha256": "616171f67af5e6647651c27cbf8675cbb708c92b4ed284eca0a6124293d13f3c",
+     "inputs": {
+      "title_chars": 43,
+      "body_chars": 1631,
+      "base_files": {
+       "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-11T06:34:40.693193+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 5,
+     "changed_lines_covered": 5,
+     "files": [
+      {
+       "file": "boltons/timeutils.py",
+       "changed_lines_total": 5,
+       "changed_lines_covered": 5
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 5 of 5 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-p1.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "diff-api",
+    "source": "diff",
+    "path": "diff-probes/diff-api.py",
+    "sha256": "81d29deab3b99061bca524048fbd7bef99901c5322681283f3e7295df5b31743",
+    "target": "mahmoud/boltons#873",
+    "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-diff-api-main-1.jsonl",
+      "probe-diff-api-main-2.jsonl",
+      "probe-diff-api-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-diff-api-pr-1.jsonl",
+      "probe-diff-api-pr-2.jsonl",
+      "probe-diff-api-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "boltons.timeutils.isoparse.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input4": {
+        "raises": "ValueError"
+       },
+       "boltons.timeutils.isoparse.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input9": {
+        "raises": "ValueError"
+       }
+      },
+      {
+       "boltons.timeutils.isoparse.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input4": {
+        "raises": "ValueError"
+       },
+       "boltons.timeutils.isoparse.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input9": {
+        "raises": "ValueError"
+       }
+      },
+      {
+       "boltons.timeutils.isoparse.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input4": {
+        "raises": "ValueError"
+       },
+       "boltons.timeutils.isoparse.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input9": {
+        "raises": "ValueError"
+       }
+      }
+     ],
+     "pr": [
+      {
+       "boltons.timeutils.isoparse.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input4": {
+        "raises": "ValueError"
+       },
+       "boltons.timeutils.isoparse.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input9": {
+        "raises": "ValueError"
+       }
+      },
+      {
+       "boltons.timeutils.isoparse.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input4": {
+        "raises": "ValueError"
+       },
+       "boltons.timeutils.isoparse.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input9": {
+        "raises": "ValueError"
+       }
+      },
+      {
+       "boltons.timeutils.isoparse.input0": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input1": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input10": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input11": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input2": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input3": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input4": {
+        "raises": "ValueError"
+       },
+       "boltons.timeutils.isoparse.input5": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input6": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input7": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input8": {
+        "raises": "TypeError"
+       },
+       "boltons.timeutils.isoparse.input9": {
+        "raises": "ValueError"
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "boltons.timeutils.isoparse.input0",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input0\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.isoparse.input1",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input1\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.isoparse.input10",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input10\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.isoparse.input11",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input11\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.isoparse.input2",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input2\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.isoparse.input3",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input3\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.isoparse.input4",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "ValueError"
+      },
+      "pr": {
+       "raises": "ValueError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input4\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.isoparse.input5",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input5\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.isoparse.input6",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input6\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.isoparse.input7",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input7\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.isoparse.input8",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "TypeError"
+      },
+      "pr": {
+       "raises": "TypeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input8\""
+       }
+      }
+     },
+     {
+      "name": "boltons.timeutils.isoparse.input9",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "ValueError"
+      },
+      "pr": {
+       "raises": "ValueError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"boltons.timeutils.isoparse.input9\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "freeze": {
+     "sha256": "81d29deab3b99061bca524048fbd7bef99901c5322681283f3e7295df5b31743",
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "frozen_at": "2026-12-11T06:34:40.524435+00:00",
+     "inputs_sha256": "801ab6f94275ee67333a3ba363a1111619b470e9d36427a0acfe5691e0974077",
+     "inputs": {
+      "title_chars": 0,
+      "body_chars": 0,
+      "base_files": {
+       "boltons/timeutils.py": "316c05c7061bfc8da0184523a6d3e87600112c4c4be9c4d6619d3f9605b7f321"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-11T06:34:40.693193+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 5,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "boltons/timeutils.py",
+       "changed_lines_total": 5,
+       "changed_lines_covered": 4
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate",
+     "exit": 0,
+     "data": "probe-cov-diff-api.json",
+     "changed_lines_touched": 4
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "not_testable"
+   ],
+   "flagged": [],
+   "proven_claims": [
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "reason": "probe: claim(s) C3, C4, C5 proven; probe: 10 other observation(s) identical on both sides; probe: 1 probe(s) could not run on either side; uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-p1": {
+    "status": "measured",
+    "changed_lines_covered": 5,
+    "changed_lines_total": 5,
+    "adequacy": "adequate"
+   },
+   "diff-api": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 5,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "diff-api"
+  ]
+ },
+ "verdict": "verified",
+ "reason": "1 test(s) fail on main and pass on the PR; 18 test(s) ran on main, 18 on the PR; 0 new test(s) pass, 17 unchanged; probe: claim(s) C3, C4, C5 proven; probe: 10 other observation(s) identical on both sides; probe: 1 probe(s) could not run on either side",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "1 test(s) fail on main and pass on the PR; 18 test(s) ran on main, 18 on the PR; 0 new test(s) pass, 17 unchanged; probe: claim(s) C3, C4, C5 proven; probe: 10 other observation(s) identical on both sides; probe: 1 probe(s) could not run on either side",
+ "changed_lines_total": 6,
+ "changed_lines_covered": 6,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "6 of 6 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "boltons/timeutils.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "CHANGELOG.md",
+   "tests/test_timeutils.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 122.1,
+  "tests": 5.7
+ },
+ "cost": {
+  "ai_calls": 3,
+  "failed_ai_calls": 0,
+  "input_tokens": 19181,
+  "output_tokens": 9208,
+  "thinking_tokens": 7224,
+  "cost_usd": 0.014042,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.014042,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 122.1,
+   "tests": 5.7
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.00814,
+  "total_cost_usd": 0.022182,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-11/748f814/boltons-873"
+ }
+}
