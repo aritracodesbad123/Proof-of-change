@@ -2175,7 +2175,7 @@
  },
  "pdf_push": {
   "ok": true,
-  "attempts": 1,
+  "attempts": 2,
   "error": null,
   "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-12/748f814/boltons-884"
  }
