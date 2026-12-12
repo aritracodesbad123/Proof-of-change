@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-12 on 748f814
 
-10 report(s) in this folder: 1 need attention, 4 could not be verified, 5 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+11 report(s) in this folder: 1 need attention, 4 could not be verified, 6 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -24,3 +24,4 @@
 | VERIFIED | Delgan/loguru#1574: Prevent enqueue from blocking producers while slow sinks run | Cross-run settled differs claim(s) C1, C2, C3 as proven (2 new or changed test(s) fail on the base and pass on the PR: tests.test_add_option_enqueue::test_enqueue_does_not_block_when_sink_is_busy, tests.test_multiprocessing::test_complete_after_handler_removed_in_parent); 2 test(s) fail on main and pass on the PR; 114 test(s) ran on main, 115 on the PR; 1 new test(s) pass, 112 unchanged; probe model-probe-c1 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; probe model-probe-c2 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count | [PDF](loguru-1574/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#579: Keep HTML headers unique when an apostrophe suffix is already taken | 1 test(s) fail on main and pass on the PR; 241 test(s) ran on main, 241 on the PR; 0 new test(s) pass, 240 unchanged; probe: 8 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c3.test_0 (C3); c3.test_1 (C3); c3.test_3 (C3); c3.test_4 (C3) (+4 more); probe: claim(s) C3, C4 proven | [PDF](prettytable-579/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#587: Honor vertical_char overrides when rendering table rows | 2 test(s) fail on main and pass on the PR; 286 test(s) ran on main, 286 on the PR; 0 new test(s) pass, 284 unchanged; probe: claim(s) C3 proven | [PDF](prettytable-587/REPORT.pdf) |
+| VERIFIED | lincolnloop/python-qrcode#448: Rebuild the QR matrix after changing the version | 1 test(s) fail on main and pass on the PR; 34 test(s) ran on main, 34 on the PR; 0 new test(s) pass, 33 unchanged; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c4.cache_preserved_on_same_version (C4); probe: claim(s) C2, C3 proven | [PDF](python_qrcode-448/REPORT.pdf) |
