@@ -1,9 +1,10 @@
 # Proof-of-Change go/no-go: 2026-12-12 on 748f814
 
-9 report(s) in this folder: 0 need attention, 4 could not be verified, 5 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+10 report(s) in this folder: 1 need attention, 4 could not be verified, 5 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
+- **NEEDS ATTENTION**: WhyNotHugo/python-barcode#280: Raise BarcodeError for too-short Codabar data instead of IndexError. Probe: 3 observation(s) need attention: c1.empty_exception differs and no claim covers it; c1.single_char_exception differs and no claim covers it; c1.two_char_exception differs and no claim covers it; probe: 1 other observation(s) identical on both sides; tests: 3 test(s) fail on main and pass on the PR; 57 test(s) ran on main, 57 on the PR; 0 new test(s) pass, 54 unchanged
 - **COULD NOT VERIFY**: mahmoud/boltons#884: fix(urlutils): reject ports outside 0-65535. Unverified behaviour claim: "`0` and `65535` still parse, `None` (no port) is untouched, and an empty port is still accepted per RFC 3986 6.2.3."; needs a probe (1 test(s) fail on main and pass on the PR; 173 test(s) ran on main, 173 on the PR; 0 new test(s) pass, 172 unchanged)
 - **COULD NOT VERIFY**: pytest-dev/pytest#15214: fixtures: announce fixture setup before execution (#13169). Tests produced no results on both sides (collection failed; see pytest logs); probe model-probe1 has no measured line coverage (coverage produced no data (exit 0); see probe-coverage.log); it does not count as covering the change
 - **COULD NOT VERIFY**: pytest-dev/pytest#15596: subtests: report test as skipped when all subtests skip. Tests produced no results on both sides (collection failed; see pytest logs)
@@ -13,6 +14,7 @@
 
 | Verdict | Subject | Why | Report |
 |---|---|---|---|
+| NEEDS ATTENTION | WhyNotHugo/python-barcode#280: Raise BarcodeError for too-short Codabar data instead of IndexError | Probe: 3 observation(s) need attention: c1.empty_exception differs and no claim covers it; c1.single_char_exception differs and no claim covers it; c1.two_char_exception differs and no claim covers it; probe: 1 other observation(s) identical on both sides; tests: 3 test(s) fail on main and pass on the PR; 57 test(s) ran on main, 57 on the PR; 0 new test(s) pass, 54 unchanged | [PDF](python_barcode-280/REPORT.pdf) |
 | COULD NOT VERIFY | mahmoud/boltons#884: fix(urlutils): reject ports outside 0-65535 | Unverified behaviour claim: "`0` and `65535` still parse, `None` (no port) is untouched, and an empty port is still accepted per RFC 3986 6.2.3."; needs a probe (1 test(s) fail on main and pass on the PR; 173 test(s) ran on main, 173 on the PR; 0 new test(s) pass, 172 unchanged) | [PDF](boltons-884/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15214: fixtures: announce fixture setup before execution (#13169) | Tests produced no results on both sides (collection failed; see pytest logs); probe model-probe1 has no measured line coverage (coverage produced no data (exit 0); see probe-coverage.log); it does not count as covering the change | [PDF](pytest-15214/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15596: subtests: report test as skipped when all subtests skip | Tests produced no results on both sides (collection failed; see pytest logs) | [PDF](pytest-15596/REPORT.pdf) |
