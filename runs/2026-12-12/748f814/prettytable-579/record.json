@@ -1,0 +1,1485 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-prettytable-prettytable-579-1ad95600a5f7-2026-12-12",
+ "date_ist": "2026-12-12 11:58 IST",
+ "run_date": "2026-12-12",
+ "who": "ops/daily_run.py",
+ "repo": "prettytable/prettytable",
+ "library": "prettytable",
+ "pr": {
+  "repo": "prettytable/prettytable",
+  "number": 579,
+  "url": "https://github.com/prettytable/prettytable/pull/579",
+  "title": "Keep HTML headers unique when an apostrophe suffix is already taken",
+  "base_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "1ad95600a5f78dd1e936b1ae180f90ae56d95a19",
+  "merge_commit": "1ba18c0215b7deeca6b583479af0c18d0b273c0e",
+  "tested_main_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "malawadd",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-12T01:12:07Z",
+ "updated_at_ist": "2026-12-12 06:42 IST",
+ "ci_state": "passing",
+ "ci_detail": "1 check runs completed without failure",
+ "tested_at_ist": "2026-12-12 11:58 IST",
+ "files": {
+  "all": [
+   "src/prettytable/prettytable.py",
+   "tests/test_html.py"
+  ],
+  "package_py": [
+   "src/prettytable/prettytable.py"
+  ],
+  "compiled": [],
+  "other": [
+   "tests/test_html.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_html.py, tests/test_prettytable.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 240,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "240 passed in 0.76s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 241,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "241 passed in 0.77s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 240,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "240 passed in 0.73s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 241,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "241 passed in 0.74s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 240,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "240 passed in 0.78s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 241,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "241 passed in 0.79s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "prettytable-579/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 6,
+  "changed_lines_covered": 6,
+  "files": [
+   {
+    "file": "src/prettytable/prettytable.py",
+    "changed_lines_total": 6,
+    "changed_lines_covered": 6
+   }
+  ],
+  "seconds": 2.4,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "1ad95600a5f78dd1e936b1ae180f90ae56d95a19",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 11.6 GB (of 15.6 GB).",
+   "Setup check: free disk 85.4 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: prettytable python setup install instructions https://github.com/prettytable/prettytable site:github.com/prettytable/prettytable",
+   "Query: prettytable python documentation install https://github.com/prettytable/prettytable site:github.com/prettytable/prettytable",
+   "Query: prettytable python install requirements https://pypi.org/project/prettytable/ https://github.com/prettytable/prettytable site:pypi.org",
+   "Source: prettytable/README.md at main \u00b7 prettytable/prettytable \u00b7 GitHub \u2014 https://github.com/prettytable/prettytable/blob/master/README.md",
+   "Source: Client Challenge \u2014 https://pypi.org/project/prettytable/",
+   "Source: GitHub - prettytable/prettytable: Display tabular data in a visually appealing ASCII table format \u00b7 GitHub \u2014 https://github.com/prettytable/prettytable",
+   "Source: Unable to import prettytable \u00b7 Issue #120 \u00b7 prettytable/prettytable \u00b7 GitHub \u2014 https://github.com/prettytable/prettytable/issues/120",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: wcwidth is noted, installed with the project.",
+   "Setup plan: install pytest>=9 (listed in the tests extra) on main and pr.",
+   "Setup plan: install pytest-cov (listed in the tests extra) on main and pr.",
+   "Setup plan: install pytest-lazy-fixtures (listed in the tests extra) on main and pr.",
+   "Setup plan: install mypy==2.4.1 (listed in requirements-mypy.txt) on main and pr.",
+   "Setup plan: install types-colorama (listed in requirements-mypy.txt) on main and pr.",
+   "Setup plan: install prek (listed in tox.ini deps) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.11",
+   "Installed pytest 9.2.0 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed pytest-cov 7.1.0 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed pytest-lazy-fixtures 1.4.1 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed mypy 2.4.1 from requirements-mypy.txt (listed in requirements-mypy.txt) on main and pr.",
+   "Installed types-colorama 0.4.15.20260508 from requirements-mypy.txt (listed in requirements-mypy.txt) on main and pr.",
+   "Installed prek 0.6.1 from tox.ini (listed in tox.ini deps) on main and pr."
+  ],
+  "install_docs": [
+   "tox.ini",
+   "pyproject.toml",
+   "README.md",
+   ".github/workflows/labels.yml",
+   ".github/workflows/lint.yml",
+   ".github/workflows/release.yml",
+   ".github/workflows/release-drafter.yml",
+   ".github/workflows/require-pr-label.yml",
+   ".github/workflows/test.yml"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "wcwidth>=0.3.5",
+     "name": "wcwidth",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest>=9",
+     "name": "pytest",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-cov",
+     "name": "pytest-cov",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-lazy-fixtures",
+     "name": "pytest-lazy-fixtures",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "mypy==2.4.1",
+     "name": "mypy",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements-mypy.txt",
+     "reason": "listed in requirements-mypy.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "types-colorama",
+     "name": "types-colorama",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements-mypy.txt",
+     "reason": "listed in requirements-mypy.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "prek",
+     "name": "prek",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "pytest>=9",
+    "pytest-cov",
+    "pytest-lazy-fixtures",
+    "mypy==2.4.1",
+    "types-colorama",
+    "prek"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.11"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 7 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.11",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: pytest>=9, pytest-cov, pytest-lazy-fixtures, mypy==2.4.1, types-colorama, prek. 1 more come with the project install."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 6
+  },
+  "installs": [
+   {
+    "package": "pytest",
+    "requirement": "pytest>=9",
+    "version": "9.2.0",
+    "versions": {
+     "main": "9.2.0",
+     "pr": "9.2.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-cov",
+    "requirement": "pytest-cov",
+    "version": "7.1.0",
+    "versions": {
+     "main": "7.1.0",
+     "pr": "7.1.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-lazy-fixtures",
+    "requirement": "pytest-lazy-fixtures",
+    "version": "1.4.1",
+    "versions": {
+     "main": "1.4.1",
+     "pr": "1.4.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "mypy",
+    "requirement": "mypy==2.4.1",
+    "version": "2.4.1",
+    "versions": {
+     "main": "2.4.1",
+     "pr": "2.4.1"
+    },
+    "source": "requirements-mypy.txt",
+    "reason": "listed in requirements-mypy.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "types-colorama",
+    "requirement": "types-colorama",
+    "version": "0.4.15.20260508",
+    "versions": {
+     "main": "0.4.15.20260508",
+     "pr": "0.4.15.20260508"
+    },
+    "source": "requirements-mypy.txt",
+    "reason": "listed in requirements-mypy.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "prek",
+    "requirement": "prek",
+    "version": "0.6.1",
+    "versions": {
+     "main": "0.6.1",
+     "pr": "0.6.1"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+  "pr_sha": "1ba18c0215b7deeca6b583479af0c18d0b273c0e",
+  "merge_commit": "1ba18c0215b7deeca6b583479af0c18d0b273c0e",
+  "merge_parents": [
+   "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+   "1ad95600a5f78dd1e936b1ae180f90ae56d95a19"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ a2aae1c13d56 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit 1ba18c0215b7 (refs/pull/579/merge) of head 1ad95600a5f7"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "`from_html_one()` raises `ValueError: Field names must be unique` for a table with headers `x'`, `x`, `x`.",
+    "source_quote": "`from_html_one()` raises `ValueError: Field names must be unique` for a table with headers `x'`, `x`, `x`.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C2",
+    "text": "The pairwise comparison renames the third column to `x'` after it has already compared it with the first column.",
+    "source_quote": "The pairwise comparison renames the third column to `x'` after it has already compared it with the first column.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "The parser now checks each candidate against all previously assigned names.",
+    "source_quote": "The parser now checks each candidate against all previously assigned names.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C4",
+    "text": "It keeps the existing apostrophe convention, so these headers become `x'`, `x`, `x''`.",
+    "source_quote": "It keeps the existing apostrophe convention, so these headers become `x'`, `x`, `x''`.",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [],
+  "diff_targets": [],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe1.py",
+    "source": "model",
+    "sha256": "464408fe31275c10fe70c2e832e5660fcec6f6d21652b3af0f2bdcc4e26c10f0",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-12T06:29:45.212406+00:00",
+    "inputs_sha256": "fc6ceea65bc7a3fa7444ca0137d7fd8f2a993a8e9bac11cfdf2ff21d0b40b98d",
+    "inputs": {
+     "title_chars": 67,
+     "body_chars": 643,
+     "base_files": {
+      "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [
+  "pytest",
+  "pytest-cov",
+  "pytest-lazy-fixtures"
+ ],
+ "pr_side_started_at": "2026-12-12T06:29:45.402251+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_html.py",
+   "tests/test_prettytable.py"
+  ],
+  "pr": [
+   "tests/test_html.py",
+   "tests/test_prettytable.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "prettytable",
+   "expected": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+   "installed": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+   "ok": true
+  },
+  "pr": {
+   "dist": "prettytable",
+   "expected": "1ba18c0215b7deeca6b583479af0c18d0b273c0e",
+   "installed": "1ba18c0215b7deeca6b583479af0c18d0b273c0e",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-lazy-fixtures"
+  ],
+  "installed": true
+ },
+ "base_head_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+ "comparison": {
+  "same": 240,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.test_html.TestHtmlConstructor::test_duplicate_headers_with_existing_apostrophe"
+  ],
+  "new_tests_passing": 0,
+  "new_tests_passing_ids": [],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 241,
+   "pr": 241
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.test_html.TestHtmlConstructor::test_duplicate_headers_with_existing_apostrophe": "ValueError: Field names must be unique"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-probe1",
+    "source": "model",
+    "path": "model-probes/model-probe1.py",
+    "sha256": "464408fe31275c10fe70c2e832e5660fcec6f6d21652b3af0f2bdcc4e26c10f0",
+    "target": "prettytable/prettytable#579",
+    "about": "Test the from_html_one function for handling duplicate headers",
+    "claims": [
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "The parser now checks each candidate against all previously assigned names.",
+      "covers": [
+       "c3.*"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C4",
+      "source": "PR description",
+      "text": "It keeps the existing apostrophe convention, so these headers become `x'`, `x`, `x''`.",
+      "covers": [
+       "c4.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe1-main-1.jsonl",
+      "probe-model-probe1-main-2.jsonl",
+      "probe-model-probe1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe1-pr-1.jsonl",
+      "probe-model-probe1-pr-2.jsonl",
+      "probe-model-probe1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c3.test_0": [
+        "a",
+        "b"
+       ],
+       "c4.test_0": [
+        "a",
+        "b"
+       ],
+       "c3.test_1": [
+        "x",
+        "x'"
+       ],
+       "c4.test_1": [
+        "x",
+        "x'"
+       ],
+       "c3.test_2": "ValueError",
+       "c4.test_2": "ValueError",
+       "c3.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c4.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c3.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ],
+       "c4.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ]
+      },
+      {
+       "c3.test_0": [
+        "a",
+        "b"
+       ],
+       "c4.test_0": [
+        "a",
+        "b"
+       ],
+       "c3.test_1": [
+        "x",
+        "x'"
+       ],
+       "c4.test_1": [
+        "x",
+        "x'"
+       ],
+       "c3.test_2": "ValueError",
+       "c4.test_2": "ValueError",
+       "c3.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c4.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c3.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ],
+       "c4.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ]
+      },
+      {
+       "c3.test_0": [
+        "a",
+        "b"
+       ],
+       "c4.test_0": [
+        "a",
+        "b"
+       ],
+       "c3.test_1": [
+        "x",
+        "x'"
+       ],
+       "c4.test_1": [
+        "x",
+        "x'"
+       ],
+       "c3.test_2": "ValueError",
+       "c4.test_2": "ValueError",
+       "c3.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c4.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c3.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ],
+       "c4.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ]
+      }
+     ],
+     "pr": [
+      {
+       "c3.test_0": [
+        "a",
+        "b"
+       ],
+       "c4.test_0": [
+        "a",
+        "b"
+       ],
+       "c3.test_1": [
+        "x",
+        "x'"
+       ],
+       "c4.test_1": [
+        "x",
+        "x'"
+       ],
+       "c3.test_2": [
+        "x'",
+        "x",
+        "x''"
+       ],
+       "c4.test_2": [
+        "x'",
+        "x",
+        "x''"
+       ],
+       "c3.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c4.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c3.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ],
+       "c4.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ]
+      },
+      {
+       "c3.test_0": [
+        "a",
+        "b"
+       ],
+       "c4.test_0": [
+        "a",
+        "b"
+       ],
+       "c3.test_1": [
+        "x",
+        "x'"
+       ],
+       "c4.test_1": [
+        "x",
+        "x'"
+       ],
+       "c3.test_2": [
+        "x'",
+        "x",
+        "x''"
+       ],
+       "c4.test_2": [
+        "x'",
+        "x",
+        "x''"
+       ],
+       "c3.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c4.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c3.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ],
+       "c4.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ]
+      },
+      {
+       "c3.test_0": [
+        "a",
+        "b"
+       ],
+       "c4.test_0": [
+        "a",
+        "b"
+       ],
+       "c3.test_1": [
+        "x",
+        "x'"
+       ],
+       "c4.test_1": [
+        "x",
+        "x'"
+       ],
+       "c3.test_2": [
+        "x'",
+        "x",
+        "x''"
+       ],
+       "c4.test_2": [
+        "x'",
+        "x",
+        "x''"
+       ],
+       "c3.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c4.test_3": [
+        "x",
+        "x'",
+        "x''",
+        "x'''"
+       ],
+       "c3.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ],
+       "c4.test_4": [
+        "a",
+        "b",
+        "a'",
+        "b'"
+       ]
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c3.test_0",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C3",
+      "main": [
+       "a",
+       "b"
+      ],
+      "pr": [
+       "a",
+       "b"
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.test_0\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.test_0\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c3.test_1",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C3",
+      "main": [
+       "x",
+       "x'"
+      ],
+      "pr": [
+       "x",
+       "x'"
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.test_1\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c3.test_1\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c3.test_2",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C3",
+      "main": "ValueError",
+      "pr": [
+       "x'",
+       "x",
+       "x''"
+      ],
+      "diffs": [
+       {
+        "field": "",
+        "main": "ValueError",
+        "pr": [
+         "x'",
+         "x",
+         "x''"
+        ]
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c3.test_2\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c3.test_2\""
+       }
+      }
+     },
+     {
+      "name": "c3.test_3",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C3",
+      "main": [
+       "x",
+       "x'",
+       "x''",
+       "x'''"
+      ],
+      "pr": [
+       "x",
+       "x'",
+       "x''",
+       "x'''"
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c3.test_3\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c3.test_3\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c3.test_4",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C3",
+      "main": [
+       "a",
+       "b",
+       "a'",
+       "b'"
+      ],
+      "pr": [
+       "a",
+       "b",
+       "a'",
+       "b'"
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c3.test_4\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c3.test_4\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c4.test_0",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": [
+       "a",
+       "b"
+      ],
+      "pr": [
+       "a",
+       "b"
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4.test_0\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4.test_0\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c4.test_1",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": [
+       "x",
+       "x'"
+      ],
+      "pr": [
+       "x",
+       "x'"
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c4.test_1\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c4.test_1\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c4.test_2",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": "ValueError",
+      "pr": [
+       "x'",
+       "x",
+       "x''"
+      ],
+      "diffs": [
+       {
+        "field": "",
+        "main": "ValueError",
+        "pr": [
+         "x'",
+         "x",
+         "x''"
+        ]
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c4.test_2\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c4.test_2\""
+       }
+      }
+     },
+     {
+      "name": "c4.test_3",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": [
+       "x",
+       "x'",
+       "x''",
+       "x'''"
+      ],
+      "pr": [
+       "x",
+       "x'",
+       "x''",
+       "x'''"
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c4.test_3\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c4.test_3\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c4.test_4",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C4",
+      "main": [
+       "a",
+       "b",
+       "a'",
+       "b'"
+      ],
+      "pr": [
+       "a",
+       "b",
+       "a'",
+       "b'"
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c4.test_4\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c4.test_4\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "464408fe31275c10fe70c2e832e5660fcec6f6d21652b3af0f2bdcc4e26c10f0",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-12T06:29:45.212406+00:00",
+     "inputs_sha256": "fc6ceea65bc7a3fa7444ca0137d7fd8f2a993a8e9bac11cfdf2ff21d0b40b98d",
+     "inputs": {
+      "title_chars": 67,
+      "body_chars": 643,
+      "base_files": {
+       "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-12T06:29:45.402251+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 4,
+     "changed_lines_covered": 4,
+     "files": [
+      {
+       "file": "src/prettytable/prettytable.py",
+       "changed_lines_total": 4,
+       "changed_lines_covered": 4
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 4 of 4 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe1.json"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "needs_human",
+    "needs_human",
+    "proven",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "proven",
+    "needs_human",
+    "needs_human"
+   ],
+   "flagged": [],
+   "proven_claims": [
+    "C3",
+    "C4"
+   ],
+   "reason": "probe: 8 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c3.test_0 (C3); c3.test_1 (C3); c3.test_3 (C3); c3.test_4 (C3); probe: claim(s) C3, C4 proven",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [
+    "c3.test_0",
+    "c3.test_1",
+    "c3.test_3",
+    "c3.test_4",
+    "c4.test_0",
+    "c4.test_1",
+    "c4.test_3",
+    "c4.test_4"
+   ],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-probe1": {
+    "status": "measured",
+    "changed_lines_covered": 4,
+    "changed_lines_total": 4,
+    "adequacy": "adequate"
+   }
+  },
+  "not_adequate": []
+ },
+ "verdict": "verified",
+ "reason": "1 test(s) fail on main and pass on the PR; 241 test(s) ran on main, 241 on the PR; 0 new test(s) pass, 240 unchanged; probe: 8 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c3.test_0 (C3); c3.test_1 (C3); c3.test_3 (C3); c3.test_4 (C3) (+4 more); probe: claim(s) C3, C4 proven",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "1 test(s) fail on main and pass on the PR; 241 test(s) ran on main, 241 on the PR; 0 new test(s) pass, 240 unchanged; probe: 8 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c3.test_0 (C3); c3.test_1 (C3); c3.test_3 (C3); c3.test_4 (C3) (+4 more); probe: claim(s) C3, C4 proven",
+ "changed_lines_total": 6,
+ "changed_lines_covered": 6,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "6 of 6 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "src/prettytable/prettytable.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "tests/test_html.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 81.1,
+  "tests": 7.8
+ },
+ "cost": {
+  "ai_calls": 2,
+  "failed_ai_calls": 0,
+  "input_tokens": 15093,
+  "output_tokens": 7385,
+  "thinking_tokens": 6414,
+  "cost_usd": 0.011174,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.011174,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 81.1,
+   "tests": 7.8
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.005407,
+  "total_cost_usd": 0.016581,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-12/748f814/prettytable-579"
+ }
+}
