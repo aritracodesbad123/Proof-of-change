@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-12 on 748f814
 
-13 report(s) in this folder: 2 need attention, 5 could not be verified, 6 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+14 report(s) in this folder: 2 need attention, 5 could not be verified, 7 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -29,3 +29,4 @@
 | VERIFIED | prettytable/prettytable#579: Keep HTML headers unique when an apostrophe suffix is already taken | 1 test(s) fail on main and pass on the PR; 241 test(s) ran on main, 241 on the PR; 0 new test(s) pass, 240 unchanged; probe: 8 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c3.test_0 (C3); c3.test_1 (C3); c3.test_3 (C3); c3.test_4 (C3) (+4 more); probe: claim(s) C3, C4 proven | [PDF](prettytable-579/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#587: Honor vertical_char overrides when rendering table rows | 2 test(s) fail on main and pass on the PR; 286 test(s) ran on main, 286 on the PR; 0 new test(s) pass, 284 unchanged; probe: claim(s) C3 proven | [PDF](prettytable-587/REPORT.pdf) |
 | VERIFIED | lincolnloop/python-qrcode#448: Rebuild the QR matrix after changing the version | 1 test(s) fail on main and pass on the PR; 34 test(s) ran on main, 34 on the PR; 0 new test(s) pass, 33 unchanged; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c4.cache_preserved_on_same_version (C4); probe: claim(s) C2, C3 proven | [PDF](python_qrcode-448/REPORT.pdf) |
+| VERIFIED | urllib3/urllib3#5421: Reject Content-Length that mismatches a known request body length | 5 test(s) fail on main and pass on the PR; 1 test(s) re-parametrized (6 -> 6 ids); 705 test(s) ran on main, 714 on the PR; 15 new test(s) pass, 703 unchanged (9 of them skipped on both sides); probe: 4 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c3.filelike (C3); c3.iterable (C3); c5.matching (C5); c5.unknown_length (C5); probe: claim(s) C2, C4 proven | [PDF](urllib3-5421/REPORT.pdf) |
