@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-13 on 748f814
 
-9 report(s) in this folder: 2 need attention, 5 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+10 report(s) in this folder: 2 need attention, 6 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -11,6 +11,7 @@
 - **COULD NOT VERIFY**: prettytable/prettytable#589: Allow a leading plus sign in int_format and float_format. Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 5 test(s) fail on main and pass on the PR; 289 test(s) ran on main, 291 on the PR; 2 new test(s) pass, 284 unchanged
 - **COULD NOT VERIFY**: prettytable/prettytable#591: Avoid blank trailing pages when row_filter removes rows. Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 2 test(s) fail on main and pass on the PR; 286 test(s) ran on main, 287 on the PR; 1 new test(s) pass, 284 unchanged
 - **COULD NOT VERIFY**: pytest-dev/pytest#15607: Fix absolute-only pytest.approx comparisons for large Python integers. Tests produced no results on both sides (collection failed; see pytest logs); probe: 3 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c5.assertion_passed (C5); c5.message_has_expected (C5); c5.message_has_obtained (C5); probe: claim(s) C3, C5 proven; probe: 2 probe(s) could not run on either side
+- **COULD NOT VERIFY**: pytest-dev/pytest#15610: approx: do not raise OverflowError for integers beyond the float range. Tests produced no results on both sides (collection failed; see pytest logs); probe: claim(s) C2, C4, C5, C6, C7 proven; probe model-probe-c8 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count
 
 ## All reports
 
@@ -23,5 +24,6 @@
 | COULD NOT VERIFY | prettytable/prettytable#589: Allow a leading plus sign in int_format and float_format | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 5 test(s) fail on main and pass on the PR; 289 test(s) ran on main, 291 on the PR; 2 new test(s) pass, 284 unchanged | [PDF](prettytable-589/REPORT.pdf) |
 | COULD NOT VERIFY | prettytable/prettytable#591: Avoid blank trailing pages when row_filter removes rows | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 2 test(s) fail on main and pass on the PR; 286 test(s) ran on main, 287 on the PR; 1 new test(s) pass, 284 unchanged | [PDF](prettytable-591/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15607: Fix absolute-only pytest.approx comparisons for large Python integers | Tests produced no results on both sides (collection failed; see pytest logs); probe: 3 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c5.assertion_passed (C5); c5.message_has_expected (C5); c5.message_has_obtained (C5); probe: claim(s) C3, C5 proven; probe: 2 probe(s) could not run on either side | [PDF](pytest-15607/REPORT.pdf) |
+| COULD NOT VERIFY | pytest-dev/pytest#15610: approx: do not raise OverflowError for integers beyond the float range | Tests produced no results on both sides (collection failed; see pytest logs); probe: claim(s) C2, C4, C5, C6, C7 proven; probe model-probe-c8 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count | [PDF](pytest-15610/REPORT.pdf) |
 | VERIFIED | Delgan/loguru#1579: Reject None inside rotation collections at logger.add() time | 5 test(s) fail on main and pass on the PR; 192 test(s) ran on main, 192 on the PR; 0 new test(s) pass, 190 unchanged (3 of them skipped on both sides); probe: claim(s) C1, C2 proven | [PDF](loguru-1579/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#590: Honor the per-call vertical separator in table rows | 2 test(s) fail on main and pass on the PR; 286 test(s) ran on main, 286 on the PR; 0 new test(s) pass, 284 unchanged; probe: 6 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c3all.r0.c0 (C3); c3all.r0.c4 (C3); c3all.r0.c8 (C3); c3frame.r0.c0 (C3) (+2 more); probe: claim(s) C2, C3 proven | [PDF](prettytable-590/REPORT.pdf) |
