@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-13 on 748f814
 
-11 report(s) in this folder: 2 need attention, 7 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+12 report(s) in this folder: 2 need attention, 7 could not be verified, 3 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -29,3 +29,4 @@
 | COULD NOT VERIFY | pytoolz/toolz#672: Document staticmethod for composed class attributes | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; docstring-only change (AST equal after blanking docstrings); behaviour claims hold by construction | [PDF](toolz-672/REPORT.pdf) |
 | VERIFIED | Delgan/loguru#1579: Reject None inside rotation collections at logger.add() time | 5 test(s) fail on main and pass on the PR; 192 test(s) ran on main, 192 on the PR; 0 new test(s) pass, 190 unchanged (3 of them skipped on both sides); probe: claim(s) C1, C2 proven | [PDF](loguru-1579/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#590: Honor the per-call vertical separator in table rows | 2 test(s) fail on main and pass on the PR; 286 test(s) ran on main, 286 on the PR; 0 new test(s) pass, 284 unchanged; probe: 6 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c3all.r0.c0 (C3); c3all.r0.c4 (C3); c3all.r0.c8 (C3); c3frame.r0.c0 (C3) (+2 more); probe: claim(s) C2, C3 proven | [PDF](prettytable-590/REPORT.pdf) |
+| VERIFIED | pytoolz/toolz#673: pluck: return the default when the index does not fit the item | 1 test(s) fail on main and pass on the PR; 78 test(s) ran on main, 78 on the PR; 0 new test(s) pass, 77 unchanged; probe: claim(s) C1, C2, C3 proven; probe model-probe-c4 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count | [PDF](toolz-673/REPORT.pdf) |
