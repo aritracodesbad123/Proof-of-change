@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-14 on 748f814
 
-13 report(s) in this folder: 2 need attention, 7 could not be verified, 4 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+14 report(s) in this folder: 2 need attention, 7 could not be verified, 5 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -31,3 +31,4 @@
 | VERIFIED | PyCQA/isort#2865: Stop parenthesized import collection at closing parenthesis before semicolon | 8 test(s) fail on main and pass on the PR; 186 test(s) ran on main, 188 on the PR; 2 new test(s) pass, 178 unchanged; probe: claim(s) C1, C2 proven | [PDF](isort-2865/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#594: Account for both borders when limiting a single column to max_table_width | 1 test(s) fail on main and pass on the PR; 284 test(s) ran on main, 284 on the PR; 0 new test(s) pass, 283 unchanged; probe: claim(s) C1, C5, C6 proven | [PDF](prettytable-594/REPORT.pdf) |
 | VERIFIED | urllib3/urllib3#5417: Fix parse_url accepting an empty host inside a non-empty authority | 14 test(s) fail on main and pass on the PR; 609 test(s) ran on main, 613 on the PR; 4 new test(s) pass, 601 unchanged (6 of them skipped on both sides); probe: 8 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c4.url0.exception (C4); c4.url0.host (C4); c4.url2.exception (C4); c4.url2.host (C4) (+4 more); probe: claim(s) C4 proven | [PDF](urllib3-5417/REPORT.pdf) |
+| VERIFIED | urllib3/urllib3#5432: Release the connection of a preloaded response when release_conn=False | 2 test(s) fail on main and pass on the PR; 382 test(s) ran on main, 382 on the PR; 0 new test(s) pass, 380 unchanged; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c5.connection_released_after_read (C5); probe: claim(s) C1, C6, C7 proven | [PDF](urllib3-5432/REPORT.pdf) |
