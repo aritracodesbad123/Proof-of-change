@@ -1,0 +1,14 @@
+# Proof-of-Change go/no-go: 2026-12-14 on 748f814
+
+2 report(s) in this folder: 0 need attention, 1 could not be verified, 1 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+
+## Needs a decision first
+
+- **COULD NOT VERIFY**: urllib3/urllib3#5426: Skip loading default certs when cert_reqs is CERT_NONE. Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 2 test(s) fail on main and pass on the PR; 383 test(s) ran on main, 384 on the PR; 1 new test(s) pass, 381 unchanged; probe model-p1-rewrite is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count
+
+## All reports
+
+| Verdict | Subject | Why | Report |
+|---|---|---|---|
+| COULD NOT VERIFY | urllib3/urllib3#5426: Skip loading default certs when cert_reqs is CERT_NONE | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 2 test(s) fail on main and pass on the PR; 383 test(s) ran on main, 384 on the PR; 1 new test(s) pass, 381 unchanged; probe model-p1-rewrite is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count | [PDF](urllib3-5426/REPORT.pdf) |
+| VERIFIED | mahmoud/boltons#883: fix(strutils): strip the whole -es from sibilant plurals in singularize | 1 test(s) fail on main and pass on the PR; 47 test(s) ran on main, 47 on the PR; 0 new test(s) pass, 46 unchanged; probe: claim(s) C1 proven | [PDF](boltons-883/REPORT.pdf) |
