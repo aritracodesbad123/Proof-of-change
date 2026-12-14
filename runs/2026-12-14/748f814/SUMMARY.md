@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-14 on 748f814
 
-14 report(s) in this folder: 2 need attention, 7 could not be verified, 5 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+15 report(s) in this folder: 2 need attention, 8 could not be verified, 5 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -13,6 +13,7 @@
 - **COULD NOT VERIFY**: Textualize/rich#4286: Stop traceback chain walk on cause/context cycles. Install failed (2); see setup-main.log
 - **COULD NOT VERIFY**: Textualize/rich#4287: Clamp negative stylize start to the beginning of the text. Install failed (2); see setup-main.log
 - **COULD NOT VERIFY**: urllib3/urllib3#5426: Skip loading default certs when cert_reqs is CERT_NONE. Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 2 test(s) fail on main and pass on the PR; 383 test(s) ran on main, 384 on the PR; 1 new test(s) pass, 381 unchanged; probe model-p1-rewrite is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count
+- **COULD NOT VERIFY**: urllib3/urllib3#5433: resolve redirect locations against an absolute request URL. Could not verify: claim(s) C1 expect a difference but no observation matches (4 test(s) fail on main and pass on the PR; 175 test(s) ran on main, 175 on the PR; 0 new test(s) pass, 173 unchanged (2 of them skipped on both sides); probe model-p1-rewrite is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count)
 
 ## All reports
 
@@ -27,6 +28,7 @@
 | COULD NOT VERIFY | Textualize/rich#4286: Stop traceback chain walk on cause/context cycles | Install failed (2); see setup-main.log | [PDF](rich-4286/REPORT.pdf) |
 | COULD NOT VERIFY | Textualize/rich#4287: Clamp negative stylize start to the beginning of the text | Install failed (2); see setup-main.log | [PDF](rich-4287/REPORT.pdf) |
 | COULD NOT VERIFY | urllib3/urllib3#5426: Skip loading default certs when cert_reqs is CERT_NONE | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 2 test(s) fail on main and pass on the PR; 383 test(s) ran on main, 384 on the PR; 1 new test(s) pass, 381 unchanged; probe model-p1-rewrite is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count | [PDF](urllib3-5426/REPORT.pdf) |
+| COULD NOT VERIFY | urllib3/urllib3#5433: resolve redirect locations against an absolute request URL | Could not verify: claim(s) C1 expect a difference but no observation matches (4 test(s) fail on main and pass on the PR; 175 test(s) ran on main, 175 on the PR; 0 new test(s) pass, 173 unchanged (2 of them skipped on both sides); probe model-p1-rewrite is not_adequate (the probe crashed or printed no parsed output on every main-side run; not counted as ran or adequate); its matching results do not count) | [PDF](urllib3-5433/REPORT.pdf) |
 | VERIFIED | mahmoud/boltons#883: fix(strutils): strip the whole -es from sibilant plurals in singularize | 1 test(s) fail on main and pass on the PR; 47 test(s) ran on main, 47 on the PR; 0 new test(s) pass, 46 unchanged; probe: claim(s) C1 proven | [PDF](boltons-883/REPORT.pdf) |
 | VERIFIED | PyCQA/isort#2865: Stop parenthesized import collection at closing parenthesis before semicolon | 8 test(s) fail on main and pass on the PR; 186 test(s) ran on main, 188 on the PR; 2 new test(s) pass, 178 unchanged; probe: claim(s) C1, C2 proven | [PDF](isort-2865/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#594: Account for both borders when limiting a single column to max_table_width | 1 test(s) fail on main and pass on the PR; 284 test(s) ran on main, 284 on the PR; 0 new test(s) pass, 283 unchanged; probe: claim(s) C1, C5, C6 proven | [PDF](prettytable-594/REPORT.pdf) |
