@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-15 on 748f814
 
-11 report(s) in this folder: 2 need attention, 4 could not be verified, 5 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+12 report(s) in this folder: 2 need attention, 4 could not be verified, 6 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -26,3 +26,4 @@
 | VERIFIED | PyCQA/isort#2842: Preserve comments on multi-member lines in aliased imports | 5 test(s) fail on main and pass on the PR; 181 test(s) ran on main, 181 on the PR; 0 new test(s) pass, 176 unchanged; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.comment_found (C1) | [PDF](isort-2842/REPORT.pdf) |
 | VERIFIED | Delgan/loguru#1585: Reject Decimal NaN rotation sizes with ValueError | 2 test(s) fail on main and pass on the PR; 189 test(s) ran on main, 189 on the PR; 0 new test(s) pass, 190 unchanged (3 of them skipped on both sides); probe: claim(s) C1 proven | [PDF](loguru-1585/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#595: Read mapping rows in column order in from_db_cursor | 1 test(s) fail on main and pass on the PR; 285 test(s) ran on main, 285 on the PR; 0 new test(s) pass, 284 unchanged; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c2.row (C2); probe: claim(s) C3 proven | [PDF](prettytable-595/REPORT.pdf) |
+| VERIFIED | prettytable/prettytable#597: Keep the literal string "None" when none_format is set | 2 test(s) fail on main and pass on the PR; 286 test(s) ran on main, 286 on the PR; 0 new test(s) pass, 284 unchanged; probe: 1 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.none_replaced (C1); probe: claim(s) C1, C2 proven | [PDF](prettytable-597/REPORT.pdf) |
