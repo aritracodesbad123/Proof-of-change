@@ -1,0 +1,2241 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-mahmoud-boltons-890-bdc521431ea6-2026-12-15",
+ "date_ist": "2026-12-15 11:44 IST",
+ "run_date": "2026-12-15",
+ "who": "ops/daily_run.py",
+ "repo": "mahmoud/boltons",
+ "library": "boltons",
+ "pr": {
+  "repo": "mahmoud/boltons",
+  "number": 890,
+  "url": "https://github.com/mahmoud/boltons/pull/890",
+  "title": "fix: singularize -es plurals",
+  "base_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "bdc521431ea6a9815b85503aa3a963f982d5b7ca",
+  "merge_commit": "d9f50d108e2a30e834e2db0af051d8f2ed1088b2",
+  "tested_main_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "jenam977-dot",
+ "base_ref": "master",
+ "updated_at_utc": "2026-12-14T18:19:22Z",
+ "updated_at_ist": "2026-12-14 23:49 IST",
+ "ci_state": "none",
+ "ci_detail": "no check runs visible",
+ "tested_at_ist": "2026-12-15 11:44 IST",
+ "files": {
+  "all": [
+   "boltons/strutils.py",
+   "tests/test_strutils.py"
+  ],
+  "package_py": [
+   "boltons/strutils.py"
+  ],
+  "compiled": [],
+  "other": [
+   "tests/test_strutils.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_strutils.py, tests/test_fileutils.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 46,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "46 passed in 0.78s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 47,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "47 passed in 0.72s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 46,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "46 passed in 0.72s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 47,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "47 passed in 0.74s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 46,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.2,
+   "pytest_summary": "46 passed in 0.70s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 47,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "47 passed in 0.73s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "boltons-890/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 2,
+  "changed_lines_covered": 2,
+  "files": [
+   {
+    "file": "boltons/strutils.py",
+    "changed_lines_total": 2,
+    "changed_lines_covered": 2
+   }
+  ],
+  "seconds": 2.5,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "bdc521431ea6a9815b85503aa3a963f982d5b7ca",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 12.2 GB (of 15.6 GB).",
+   "Setup check: free disk 82.9 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: boltons python setup install instructions https://github.com/mahmoud/boltons site:github.com/mahmoud/boltons",
+   "Query: boltons python documentation install https://github.com/mahmoud/boltons site:github.com/mahmoud/boltons",
+   "Query: boltons python install requirements https://pypi.org/project/boltons/ https://github.com/mahmoud/boltons site:pypi.org",
+   "Source: boltons/README.md at master \u00b7 mahmoud/boltons \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/blob/master/README.md",
+   "Source: boltons/README.md at 4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d \u00b7 mahmoud/boltons \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/blob/4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d/README.md",
+   "Source: boltons \u00b7 PyPI \u2014 https://pypi.org/project/boltons/",
+   "Source: strata \u00b7 PyPI \u2014 https://pypi.org/project/strata/",
+   "Source: GitHub - mahmoud/boltons at 4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/tree/4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d",
+   "Source: boltons/docs/index.rst at master \u00b7 mahmoud/boltons \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/blob/master/docs/index.rst",
+   "Source: boltons/.readthedocs.yaml at master \u00b7 mahmoud/boltons \u00b7 GitHub \u2014 https://github.com/mahmoud/boltons/blob/master/.readthedocs.yaml",
+   "Source: PyPI recent updates for boltons \u2014 https://pypi.org/rss/project/boltons/releases.xml",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.7"
+  ],
+  "install_docs": [
+   "setup.cfg",
+   "pyproject.toml",
+   "README.md",
+   "tox.ini",
+   ".github/workflows/publish.yml",
+   ".github/workflows/tests.yaml",
+   "docs/Makefile"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.7"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 0 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.7",
+   "install_deps": "Nothing extra to install; the project's own install covers it."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 0
+  }
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "pr_sha": "d9f50d108e2a30e834e2db0af051d8f2ed1088b2",
+  "merge_commit": "d9f50d108e2a30e834e2db0af051d8f2ed1088b2",
+  "merge_parents": [
+   "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "bdc521431ea6a9815b85503aa3a963f982d5b7ca"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "master @ d31d821d56c8 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit d9f50d108e2a (refs/pull/890/merge) of head bdc521431ea6"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "The singularize function now correctly handles words ending in '-es' plural forms.",
+    "source_quote": "fix: singularize -es plurals",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ],
+   "kept_first_answer": "the retry linked no claim either"
+  },
+  "model_claims_filled": [
+   {
+    "id": "p1",
+    "claims": [
+     "C1"
+    ]
+   }
+  ],
+  "diff_targets": [
+   "boltons.strutils.singularize"
+  ],
+  "frozen": [
+   {
+    "path": "model-probes/model-p1.py",
+    "source": "model",
+    "sha256": "9c14dcc459df61c9ae7b74037a2280ad88671cb65e2613e7fc658611b970ab91",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-15T06:16:41.399906+00:00",
+    "inputs_sha256": "03430d8964e5bd2fbe007c46659b6bd8eafa38b8dc6770227922b235461b5168",
+    "inputs": {
+     "title_chars": 28,
+     "body_chars": 172,
+     "base_files": {
+      "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3"
+     }
+    }
+   },
+   {
+    "path": "diff-probes/diff-api.py",
+    "source": "diff",
+    "sha256": "1be7c74c0ce8eaba445db934b3f1b7023ad0d7b81c81d0e3bf4bb88f9bf0f0ce",
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "frozen_at": "2026-12-15T06:16:41.404834+00:00",
+    "inputs_sha256": "9f793d89e39940070384804a9c4392562fabfd3ac93044cefe42ef633c2367ad",
+    "inputs": {
+     "title_chars": 0,
+     "body_chars": 0,
+     "base_files": {
+      "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-12-15T06:16:41.659793+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_strutils.py",
+   "tests/test_fileutils.py"
+  ],
+  "pr": [
+   "tests/test_strutils.py",
+   "tests/test_fileutils.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "boltons",
+   "expected": "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "installed": "d31d821d56c8f7756af9c30a864077f2e5855321",
+   "ok": true
+  },
+  "pr": {
+   "dist": "boltons",
+   "expected": "d9f50d108e2a30e834e2db0af051d8f2ed1088b2",
+   "installed": "d9f50d108e2a30e834e2db0af051d8f2ed1088b2",
+   "ok": true
+  }
+ },
+ "base_head_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+ "comparison": {
+  "same": 46,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.test_strutils::test_singularize_es_plurals"
+  ],
+  "new_tests_passing": 0,
+  "new_tests_passing_ids": [],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 47,
+   "pr": 47
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.test_strutils::test_singularize_es_plurals": "AssertionError: assert 'boxe' == ' '"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-p1",
+    "source": "model",
+    "path": "model-probes/model-p1.py",
+    "sha256": "9c14dcc459df61c9ae7b74037a2280ad88671cb65e2613e7fc658611b970ab91",
+    "target": "mahmoud/boltons#890",
+    "about": "Tests singularize for words ending in -es",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": "The singularize function now correctly handles words ending in '-es' plural forms.",
+      "covers": [
+       "c1.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-p1-main-1.jsonl",
+      "probe-model-p1-main-2.jsonl",
+      "probe-model-p1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-p1-pr-1.jsonl",
+      "probe-model-p1-pr-2.jsonl",
+      "probe-model-p1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c1.0.lower": "glass",
+       "c1.0.capital": "Glass",
+       "c1.0.upper": "GLASS",
+       "c1.1.lower": "bus",
+       "c1.1.capital": "Bus",
+       "c1.1.upper": "BUS",
+       "c1.2.lower": "chance",
+       "c1.2.capital": "Chance",
+       "c1.2.upper": "CHANCE",
+       "c1.3.lower": "foxe",
+       "c1.3.capital": "Foxe",
+       "c1.3.upper": "FOXE",
+       "c1.4.lower": "boxe",
+       "c1.4.capital": "Boxe",
+       "c1.4.upper": "BOXE",
+       "c1.5.lower": "blitze",
+       "c1.5.capital": "Blitze",
+       "c1.5.upper": "BLITZE",
+       "c1.6.lower": "feze",
+       "c1.6.capital": "Feze",
+       "c1.6.upper": "FEZE",
+       "c1.7.lower": "churche",
+       "c1.7.capital": "Churche",
+       "c1.7.upper": "CHURCHE",
+       "c1.8.lower": "wishe",
+       "c1.8.capital": "Wishe",
+       "c1.8.upper": "WISHE"
+      },
+      {
+       "c1.0.lower": "glass",
+       "c1.0.capital": "Glass",
+       "c1.0.upper": "GLASS",
+       "c1.1.lower": "bus",
+       "c1.1.capital": "Bus",
+       "c1.1.upper": "BUS",
+       "c1.2.lower": "chance",
+       "c1.2.capital": "Chance",
+       "c1.2.upper": "CHANCE",
+       "c1.3.lower": "foxe",
+       "c1.3.capital": "Foxe",
+       "c1.3.upper": "FOXE",
+       "c1.4.lower": "boxe",
+       "c1.4.capital": "Boxe",
+       "c1.4.upper": "BOXE",
+       "c1.5.lower": "blitze",
+       "c1.5.capital": "Blitze",
+       "c1.5.upper": "BLITZE",
+       "c1.6.lower": "feze",
+       "c1.6.capital": "Feze",
+       "c1.6.upper": "FEZE",
+       "c1.7.lower": "churche",
+       "c1.7.capital": "Churche",
+       "c1.7.upper": "CHURCHE",
+       "c1.8.lower": "wishe",
+       "c1.8.capital": "Wishe",
+       "c1.8.upper": "WISHE"
+      },
+      {
+       "c1.0.lower": "glass",
+       "c1.0.capital": "Glass",
+       "c1.0.upper": "GLASS",
+       "c1.1.lower": "bus",
+       "c1.1.capital": "Bus",
+       "c1.1.upper": "BUS",
+       "c1.2.lower": "chance",
+       "c1.2.capital": "Chance",
+       "c1.2.upper": "CHANCE",
+       "c1.3.lower": "foxe",
+       "c1.3.capital": "Foxe",
+       "c1.3.upper": "FOXE",
+       "c1.4.lower": "boxe",
+       "c1.4.capital": "Boxe",
+       "c1.4.upper": "BOXE",
+       "c1.5.lower": "blitze",
+       "c1.5.capital": "Blitze",
+       "c1.5.upper": "BLITZE",
+       "c1.6.lower": "feze",
+       "c1.6.capital": "Feze",
+       "c1.6.upper": "FEZE",
+       "c1.7.lower": "churche",
+       "c1.7.capital": "Churche",
+       "c1.7.upper": "CHURCHE",
+       "c1.8.lower": "wishe",
+       "c1.8.capital": "Wishe",
+       "c1.8.upper": "WISHE"
+      }
+     ],
+     "pr": [
+      {
+       "c1.0.lower": "glass",
+       "c1.0.capital": "Glass",
+       "c1.0.upper": "GLASS",
+       "c1.1.lower": "bus",
+       "c1.1.capital": "Bus",
+       "c1.1.upper": "BUS",
+       "c1.2.lower": "chance",
+       "c1.2.capital": "Chance",
+       "c1.2.upper": "CHANCE",
+       "c1.3.lower": "fox",
+       "c1.3.capital": "Fox",
+       "c1.3.upper": "FOX",
+       "c1.4.lower": " ",
+       "c1.4.capital": " ",
+       "c1.4.upper": " ",
+       "c1.5.lower": "blitze",
+       "c1.5.capital": "Blitze",
+       "c1.5.upper": "BLITZE",
+       "c1.6.lower": "feze",
+       "c1.6.capital": "Feze",
+       "c1.6.upper": "FEZE",
+       "c1.7.lower": "church",
+       "c1.7.capital": "Church",
+       "c1.7.upper": "CHURCH",
+       "c1.8.lower": "wish",
+       "c1.8.capital": "Wish",
+       "c1.8.upper": "WISH"
+      },
+      {
+       "c1.0.lower": "glass",
+       "c1.0.capital": "Glass",
+       "c1.0.upper": "GLASS",
+       "c1.1.lower": "bus",
+       "c1.1.capital": "Bus",
+       "c1.1.upper": "BUS",
+       "c1.2.lower": "chance",
+       "c1.2.capital": "Chance",
+       "c1.2.upper": "CHANCE",
+       "c1.3.lower": "fox",
+       "c1.3.capital": "Fox",
+       "c1.3.upper": "FOX",
+       "c1.4.lower": " ",
+       "c1.4.capital": " ",
+       "c1.4.upper": " ",
+       "c1.5.lower": "blitze",
+       "c1.5.capital": "Blitze",
+       "c1.5.upper": "BLITZE",
+       "c1.6.lower": "feze",
+       "c1.6.capital": "Feze",
+       "c1.6.upper": "FEZE",
+       "c1.7.lower": "church",
+       "c1.7.capital": "Church",
+       "c1.7.upper": "CHURCH",
+       "c1.8.lower": "wish",
+       "c1.8.capital": "Wish",
+       "c1.8.upper": "WISH"
+      },
+      {
+       "c1.0.lower": "glass",
+       "c1.0.capital": "Glass",
+       "c1.0.upper": "GLASS",
+       "c1.1.lower": "bus",
+       "c1.1.capital": "Bus",
+       "c1.1.upper": "BUS",
+       "c1.2.lower": "chance",
+       "c1.2.capital": "Chance",
+       "c1.2.upper": "CHANCE",
+       "c1.3.lower": "fox",
+       "c1.3.capital": "Fox",
+       "c1.3.upper": "FOX",
+       "c1.4.lower": " ",
+       "c1.4.capital": " ",
+       "c1.4.upper": " ",
+       "c1.5.lower": "blitze",
+       "c1.5.capital": "Blitze",
+       "c1.5.upper": "BLITZE",
+       "c1.6.lower": "feze",
+       "c1.6.capital": "Feze",
+       "c1.6.upper": "FEZE",
+       "c1.7.lower": "church",
+       "c1.7.capital": "Church",
+       "c1.7.upper": "CHURCH",
+       "c1.8.lower": "wish",
+       "c1.8.capital": "Wish",
+       "c1.8.upper": "WISH"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c1.0.capital",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "Glass",
+      "pr": "Glass",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.0.capital\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.0.capital\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.0.lower",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "glass",
+      "pr": "glass",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.0.lower\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.0.lower\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.0.upper",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "GLASS",
+      "pr": "GLASS",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c1.0.upper\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c1.0.upper\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.1.capital",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "Bus",
+      "pr": "Bus",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c1.1.capital\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c1.1.capital\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.1.lower",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "bus",
+      "pr": "bus",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c1.1.lower\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c1.1.lower\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.1.upper",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "BUS",
+      "pr": "BUS",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c1.1.upper\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c1.1.upper\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.2.capital",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "Chance",
+      "pr": "Chance",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c1.2.capital\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"c1.2.capital\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.2.lower",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "chance",
+      "pr": "chance",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c1.2.lower\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"c1.2.lower\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.2.upper",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "CHANCE",
+      "pr": "CHANCE",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c1.2.upper\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"c1.2.upper\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.3.capital",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "Foxe",
+      "pr": "Fox",
+      "diffs": [
+       {
+        "field": "",
+        "main": "Foxe",
+        "pr": "Fox"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c1.3.capital\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"c1.3.capital\""
+       }
+      }
+     },
+     {
+      "name": "c1.3.lower",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "foxe",
+      "pr": "fox",
+      "diffs": [
+       {
+        "field": "",
+        "main": "foxe",
+        "pr": "fox"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c1.3.lower\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"c1.3.lower\""
+       }
+      }
+     },
+     {
+      "name": "c1.3.upper",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "FOXE",
+      "pr": "FOX",
+      "diffs": [
+       {
+        "field": "",
+        "main": "FOXE",
+        "pr": "FOX"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"c1.3.upper\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"c1.3.upper\""
+       }
+      }
+     },
+     {
+      "name": "c1.4.capital",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "Boxe",
+      "pr": " ",
+      "diffs": [
+       {
+        "field": "",
+        "main": "Boxe",
+        "pr": " "
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"c1.4.capital\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 13,
+        "quote": "\"observation\": \"c1.4.capital\""
+       }
+      }
+     },
+     {
+      "name": "c1.4.lower",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "boxe",
+      "pr": " ",
+      "diffs": [
+       {
+        "field": "",
+        "main": "boxe",
+        "pr": " "
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"c1.4.lower\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 14,
+        "quote": "\"observation\": \"c1.4.lower\""
+       }
+      }
+     },
+     {
+      "name": "c1.4.upper",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "BOXE",
+      "pr": " ",
+      "diffs": [
+       {
+        "field": "",
+        "main": "BOXE",
+        "pr": " "
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"c1.4.upper\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 15,
+        "quote": "\"observation\": \"c1.4.upper\""
+       }
+      }
+     },
+     {
+      "name": "c1.5.capital",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "Blitze",
+      "pr": "Blitze",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 16,
+        "quote": "\"observation\": \"c1.5.capital\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 16,
+        "quote": "\"observation\": \"c1.5.capital\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.5.lower",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "blitze",
+      "pr": "blitze",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 17,
+        "quote": "\"observation\": \"c1.5.lower\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 17,
+        "quote": "\"observation\": \"c1.5.lower\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.5.upper",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "BLITZE",
+      "pr": "BLITZE",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 18,
+        "quote": "\"observation\": \"c1.5.upper\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 18,
+        "quote": "\"observation\": \"c1.5.upper\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.6.capital",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "Feze",
+      "pr": "Feze",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 19,
+        "quote": "\"observation\": \"c1.6.capital\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 19,
+        "quote": "\"observation\": \"c1.6.capital\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.6.lower",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "feze",
+      "pr": "feze",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 20,
+        "quote": "\"observation\": \"c1.6.lower\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 20,
+        "quote": "\"observation\": \"c1.6.lower\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.6.upper",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": "FEZE",
+      "pr": "FEZE",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 21,
+        "quote": "\"observation\": \"c1.6.upper\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 21,
+        "quote": "\"observation\": \"c1.6.upper\""
+       }
+      },
+      "advisory": true,
+      "linked_by": "tests_prove",
+      "note": "the probe input may not reach the changed code; the tests already prove the change"
+     },
+     {
+      "name": "c1.7.capital",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "Churche",
+      "pr": "Church",
+      "diffs": [
+       {
+        "field": "",
+        "main": "Churche",
+        "pr": "Church"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 22,
+        "quote": "\"observation\": \"c1.7.capital\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 22,
+        "quote": "\"observation\": \"c1.7.capital\""
+       }
+      }
+     },
+     {
+      "name": "c1.7.lower",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "churche",
+      "pr": "church",
+      "diffs": [
+       {
+        "field": "",
+        "main": "churche",
+        "pr": "church"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 23,
+        "quote": "\"observation\": \"c1.7.lower\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 23,
+        "quote": "\"observation\": \"c1.7.lower\""
+       }
+      }
+     },
+     {
+      "name": "c1.7.upper",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "CHURCHE",
+      "pr": "CHURCH",
+      "diffs": [
+       {
+        "field": "",
+        "main": "CHURCHE",
+        "pr": "CHURCH"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 24,
+        "quote": "\"observation\": \"c1.7.upper\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 24,
+        "quote": "\"observation\": \"c1.7.upper\""
+       }
+      }
+     },
+     {
+      "name": "c1.8.capital",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "Wishe",
+      "pr": "Wish",
+      "diffs": [
+       {
+        "field": "",
+        "main": "Wishe",
+        "pr": "Wish"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 25,
+        "quote": "\"observation\": \"c1.8.capital\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 25,
+        "quote": "\"observation\": \"c1.8.capital\""
+       }
+      }
+     },
+     {
+      "name": "c1.8.lower",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "wishe",
+      "pr": "wish",
+      "diffs": [
+       {
+        "field": "",
+        "main": "wishe",
+        "pr": "wish"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 26,
+        "quote": "\"observation\": \"c1.8.lower\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 26,
+        "quote": "\"observation\": \"c1.8.lower\""
+       }
+      }
+     },
+     {
+      "name": "c1.8.upper",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": "WISHE",
+      "pr": "WISH",
+      "diffs": [
+       {
+        "field": "",
+        "main": "WISHE",
+        "pr": "WISH"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-main-1.jsonl",
+        "line": 27,
+        "quote": "\"observation\": \"c1.8.upper\""
+       },
+       "pr": {
+        "file": "probe-model-p1-pr-1.jsonl",
+        "line": 27,
+        "quote": "\"observation\": \"c1.8.upper\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "9c14dcc459df61c9ae7b74037a2280ad88671cb65e2613e7fc658611b970ab91",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-15T06:16:41.399906+00:00",
+     "inputs_sha256": "03430d8964e5bd2fbe007c46659b6bd8eafa38b8dc6770227922b235461b5168",
+     "inputs": {
+      "title_chars": 28,
+      "body_chars": 172,
+      "base_files": {
+       "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-15T06:16:41.659793+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 1,
+     "files": [
+      {
+       "file": "boltons/strutils.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 1
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 1 of 2 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-p1.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "diff-api",
+    "source": "diff",
+    "path": "diff-probes/diff-api.py",
+    "sha256": "1be7c74c0ce8eaba445db934b3f1b7023ad0d7b81c81d0e3bf4bb88f9bf0f0ce",
+    "target": "mahmoud/boltons#890",
+    "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-diff-api-main-1.jsonl",
+      "probe-diff-api-main-2.jsonl",
+      "probe-diff-api-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-diff-api-pr-1.jsonl",
+      "probe-diff-api-pr-2.jsonl",
+      "probe-diff-api-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "boltons.strutils.singularize.input0": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input1": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input10": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input11": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input2": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input3": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input4": "abc",
+       "boltons.strutils.singularize.input5": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input6": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input7": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input8": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input9": ""
+      },
+      {
+       "boltons.strutils.singularize.input0": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input1": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input10": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input11": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input2": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input3": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input4": "abc",
+       "boltons.strutils.singularize.input5": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input6": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input7": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input8": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input9": ""
+      },
+      {
+       "boltons.strutils.singularize.input0": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input1": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input10": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input11": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input2": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input3": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input4": "abc",
+       "boltons.strutils.singularize.input5": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input6": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input7": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input8": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input9": ""
+      }
+     ],
+     "pr": [
+      {
+       "boltons.strutils.singularize.input0": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input1": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input10": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input11": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input2": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input3": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input4": "abc",
+       "boltons.strutils.singularize.input5": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input6": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input7": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input8": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input9": ""
+      },
+      {
+       "boltons.strutils.singularize.input0": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input1": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input10": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input11": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input2": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input3": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input4": "abc",
+       "boltons.strutils.singularize.input5": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input6": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input7": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input8": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input9": ""
+      },
+      {
+       "boltons.strutils.singularize.input0": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input1": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input10": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input11": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input2": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input3": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input4": "abc",
+       "boltons.strutils.singularize.input5": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input6": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input7": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input8": {
+        "raises": "AttributeError"
+       },
+       "boltons.strutils.singularize.input9": ""
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "boltons.strutils.singularize.input0",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input0\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.singularize.input1",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input1\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.singularize.input10",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input10\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.singularize.input11",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input11\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.singularize.input2",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input2\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.singularize.input3",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input3\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.singularize.input4",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "abc",
+      "pr": "abc",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input4\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     },
+     {
+      "name": "boltons.strutils.singularize.input5",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input5\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.singularize.input6",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input6\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.singularize.input7",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input7\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.singularize.input8",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": {
+       "raises": "AttributeError"
+      },
+      "pr": {
+       "raises": "AttributeError"
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input8\""
+       }
+      }
+     },
+     {
+      "name": "boltons.strutils.singularize.input9",
+      "state": "same",
+      "label": "not_testable",
+      "claim": null,
+      "main": "",
+      "pr": "",
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"boltons.strutils.singularize.input9\""
+       }
+      },
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call"
+     }
+    ],
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "freeze": {
+     "sha256": "1be7c74c0ce8eaba445db934b3f1b7023ad0d7b81c81d0e3bf4bb88f9bf0f0ce",
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "frozen_at": "2026-12-15T06:16:41.404834+00:00",
+     "inputs_sha256": "9f793d89e39940070384804a9c4392562fabfd3ac93044cefe42ef633c2367ad",
+     "inputs": {
+      "title_chars": 0,
+      "body_chars": 0,
+      "base_files": {
+       "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-15T06:16:41.659793+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "boltons/strutils.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 0
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate",
+     "exit": 0,
+     "data": "probe-cov-diff-api.json"
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "needs_human",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "proven"
+   ],
+   "flagged": [
+    {
+     "probe": "model-p1",
+     "name": "c1.0.capital",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.0.lower",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.0.upper",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.1.capital",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.1.lower",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.1.upper",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.2.capital",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.2.lower",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.2.upper",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.5.capital",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.5.lower",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.5.upper",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.6.capital",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.6.lower",
+     "label": "needs_human",
+     "claim": "C1"
+    },
+    {
+     "probe": "model-p1",
+     "name": "c1.6.upper",
+     "label": "needs_human",
+     "claim": "C1"
+    }
+   ],
+   "proven_claims": [
+    "C1"
+   ],
+   "reason": "probe: 15 observation(s) need attention: c1.0.capital does not differ although the claim says it does (C1); c1.0.lower does not differ although the claim says it does (C1); c1.0.upper does not differ although the claim says it does (C1); c1.1.capital does not differ although the claim says it does (C1); probe: claim(s) C1 proven; uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-p1": {
+    "status": "measured",
+    "changed_lines_covered": 1,
+    "changed_lines_total": 2,
+    "adequacy": "adequate"
+   },
+   "diff-api": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 2,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "diff-api"
+  ]
+ },
+ "verdict": "verified",
+ "reason": "1 test(s) fail on main and pass on the PR; 47 test(s) ran on main, 47 on the PR; 0 new test(s) pass, 46 unchanged; probe: 15 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.0.capital (C1); c1.0.lower (C1); c1.0.upper (C1); c1.1.capital (C1) (+11 more); probe: claim(s) C1 proven",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "1 test(s) fail on main and pass on the PR; 47 test(s) ran on main, 47 on the PR; 0 new test(s) pass, 46 unchanged; probe: 15 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.0.capital (C1); c1.0.lower (C1); c1.0.upper (C1); c1.1.capital (C1) (+11 more); probe: claim(s) C1 proven",
+ "changed_lines_total": 2,
+ "changed_lines_covered": 2,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "2 of 2 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "boltons/strutils.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "tests/test_strutils.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 133.8,
+  "tests": 7.7
+ },
+ "cost": {
+  "ai_calls": 3,
+  "failed_ai_calls": 0,
+  "input_tokens": 29314,
+  "output_tokens": 18299,
+  "thinking_tokens": 17882,
+  "cost_usd": 0.025263,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.025263,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 133.8,
+   "tests": 7.7
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.00892,
+  "total_cost_usd": 0.034183,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-15/748f814/boltons-890"
+ }
+}
