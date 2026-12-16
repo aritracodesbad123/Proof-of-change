@@ -1,0 +1,695 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-lincolnloop-python-qrcode-432-3e99f5b7d2d7-2026-12-16",
+ "date_ist": "2026-12-16 11:38 IST",
+ "run_date": "2026-12-16",
+ "who": "ops/daily_run.py",
+ "repo": "lincolnloop/python-qrcode",
+ "library": "python-qrcode",
+ "pr": {
+  "repo": "lincolnloop/python-qrcode",
+  "number": 432,
+  "url": "https://github.com/lincolnloop/python-qrcode/pull/432",
+  "title": "Add an HTML image factory",
+  "base_sha": "f92c007498d796e4825638b7d50c14ea51e5457a",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "3e99f5b7d2d76bf0c1e90a86b4b23b8d097f76e3",
+  "merge_commit": null,
+  "tested_main_sha": "f92c007498d796e4825638b7d50c14ea51e5457a",
+  "tested_main_sha_label": "caller-supplied base (an ancestor of the PR head; a newer target tip was not used)"
+ },
+ "author": "vsengar26",
+ "base_ref": "main",
+ "updated_at_utc": "2026-08-05T08:53:01Z",
+ "updated_at_ist": "2026-08-05 14:23 IST",
+ "ci_state": "not checked (chosen PR)",
+ "ci_detail": "chosen by name; selection filters not applied",
+ "tested_at_ist": "2026-12-16 11:38 IST",
+ "files": {
+  "all": [
+   "README.rst",
+   "qrcode/console_scripts.py",
+   "qrcode/image/html.py",
+   "qrcode/tests/test_qrcode_html.py",
+   "qrcode/tests/test_script.py"
+  ],
+  "package_py": [
+   "qrcode/console_scripts.py",
+   "qrcode/image/html.py",
+   "qrcode/tests/test_qrcode_html.py",
+   "qrcode/tests/test_script.py"
+  ],
+  "compiled": [],
+  "other": [
+   "README.rst"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: qrcode/tests/test_qrcode_html.py, qrcode/tests/test_script.py, qrcode/tests/test_main.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 9,
+   "failed": 0,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.2,
+   "pytest_summary": "9 passed, 5 skipped in 0.69s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 28,
+   "failed": 0,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "28 passed, 5 skipped in 0.73s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 9,
+   "failed": 0,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "9 passed, 5 skipped in 0.74s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 28,
+   "failed": 0,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.3,
+   "pytest_summary": "28 passed, 5 skipped in 0.73s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 9,
+   "failed": 0,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.2,
+   "pytest_summary": "9 passed, 5 skipped in 0.69s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 28,
+   "failed": 0,
+   "error": 0,
+   "skipped": 5,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.4,
+   "pytest_summary": "28 passed, 5 skipped in 0.81s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "python_qrcode-432/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 60,
+  "changed_lines_covered": 60,
+  "files": [
+   {
+    "file": "qrcode/console_scripts.py",
+    "changed_lines_total": 1,
+    "changed_lines_covered": 1
+   },
+   {
+    "file": "qrcode/image/html.py",
+    "changed_lines_total": 59,
+    "changed_lines_covered": 59
+   }
+  ],
+  "seconds": 2.1,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "3e99f5b7d2d76bf0c1e90a86b4b23b8d097f76e3",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "model_provider_fallback": "the AI answered but no probe was usable, so only fixed probes ran",
+ "state": "open",
+ "mergeable": true,
+ "mergeable_state": "clean",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 8.0 GB (of 15.6 GB).",
+   "Setup check: free disk 81.0 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: python-qrcode python setup install instructions https://github.com/lincolnloop/python-qrcode site:github.com/lincolnloop/python-qrcode",
+   "Query: python-qrcode python documentation install https://github.com/lincolnloop/python-qrcode site:github.com/lincolnloop/python-qrcode",
+   "Query: python-qrcode python install requirements https://pypi.org/project/python-qrcode/ https://github.com/lincolnloop/python-qrcode site:pypi.org",
+   "Source: ImportError: No module named qrcode \u00b7 Issue #103 \u00b7 lincolnloop/python-qrcode \u00b7 GitHub \u2014 https://github.com/lincolnloop/python-qrcode/issues/103",
+   "Source: GitHub - lincolnloop/python-qrcode: Python QR Code image generator \u00b7 GitHub \u2014 https://github.com/lincolnloop/python-qrcode",
+   "Source: GitHub - lincolnloop/python-qrcode at b79ab5b3e5989d6b0f13c2737c9ee8424b4dd21f \u00b7 GitHub \u2014 https://github.com/lincolnloop/python-qrcode/tree/b79ab5b3e5989d6b0f13c2737c9ee8424b4dd21f",
+   "Source: GitHub - lincolnloop/python-qrcode: Python QR Code image generator \u00b7 GitHub \u2014 https://github.com/lincolnloop/python-qrcode/tree/main",
+   "Source: GitHub - lincolnloop/python-qrcode at danmackinlay.name \u00b7 GitHub \u2014 https://github.com/lincolnloop/python-qrcode?ref=danmackinlay.name",
+   "Source: `qrcode` 8.0 requires more work for simplest use case \u00b7 Issue #379 \u00b7 lincolnloop/python-qrcode \u00b7 GitHub \u2014 https://github.com/lincolnloop/python-qrcode/issues/379",
+   "Setup plan: the PR changes install docs (README.rst); setup was read from main's copy and applied the same on both sides.",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: colorama is noted, installed with the project.",
+   "Setup plan: deprecation is noted, installed with the project.",
+   "Setup plan: install qrcode (PyPI page links to this GitHub repository) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.10",
+   "Installed qrcode 8.2 from tavily (PyPI page links to this GitHub repository) on main and pr."
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.rst",
+   ".github/workflows/push.yml",
+   ".github/workflows/linting.yml"
+  ],
+  "install_docs_from": "main",
+  "install_docs_pr_changed": [
+   "README.rst"
+  ],
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "colorama; sys_platform == 'win32'",
+     "name": "colorama",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "deprecation",
+     "name": "deprecation",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "qrcode",
+     "name": "qrcode",
+     "kind": "tavily",
+     "action": "install",
+     "source": "tavily",
+     "reason": "PyPI page links to this GitHub repository",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "qrcode"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.10"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 3 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.10",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: qrcode. 2 more come with the project install."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 1
+  },
+  "installs": [
+   {
+    "package": "qrcode",
+    "requirement": "qrcode",
+    "version": "8.2",
+    "versions": {
+     "main": "8.2",
+     "pr": "8.2"
+    },
+    "source": "tavily",
+    "reason": "PyPI page links to this GitHub repository",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "chosen": {
+  "pr": 432,
+  "head_sha": "3e99f5b7d2d76bf0c1e90a86b4b23b8d097f76e3",
+  "base_sha": "f92c007498d796e4825638b7d50c14ea51e5457a",
+  "install": null,
+  "test_cmd": null
+ },
+ "sides": {
+  "main_sha": "f92c007498d796e4825638b7d50c14ea51e5457a",
+  "pr_sha": "3e99f5b7d2d76bf0c1e90a86b4b23b8d097f76e3",
+  "behind_target": false,
+  "explicit_base": true,
+  "supplied_base_sha": "f92c007498d796e4825638b7d50c14ea51e5457a",
+  "authoritative_base": "supplied",
+  "target_tip_sha": "6c23bef4866442f8ba2960d5b320e8924a4c70b8",
+  "comparison_basis": "caller-supplied base vs PR head (that base is an ancestor of the head; a newer target tip was not substituted)"
+ },
+ "tested": {
+  "main": "main @ f92c007498d7 (caller-supplied base, an ancestor of the PR head)",
+  "pr": "PR head 3e99f5b7d2d7"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [
+   "probe 'probe1' rejected: module qrcode.image.html does not exist; qrcode.image contains: base, pil, pure, styledpil, styles, svg; undefined name: qrcode"
+  ],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "Adds `qrcode.image.html.HtmlImage`, which renders a QR code as an HTML fragment, plus a `--factory=html` shortcut for the `qr` script.",
+    "source_quote": "Adds `qrcode.image.html.HtmlImage`, which renders a QR code as an HTML fragment, plus a `--factory=html` shortcut for the `qr` script.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C2",
+    "text": "The code is drawn as a table of cells.",
+    "source_quote": "The code is drawn as a table of cells.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C3",
+    "text": "runs of same-coloured modules within a row are merged into one `<td>` with `colspan`",
+    "source_quote": "runs of same-coloured modules within a row are merged into one `<td>` with `colspan`",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C4",
+    "text": "identical adjacent rows are merged into a single, taller `<tr>`",
+    "source_quote": "identical adjacent rows are merged into a single, taller `<tr>`",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C5",
+    "text": "For a default version-4 code that is 589 cells across 35 rows, rather than 1681 cells across 41 rows.",
+    "source_quote": "For a default version-4 code that is 589 cells across 35 rows, rather than 1681 cells across 41 rows.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C6",
+    "text": "`box_size` and `border` behave as they do for the other factories, setting the module size in pixels and the width of the quiet zone.",
+    "source_quote": "`box_size` and `border` behave as they do for the other factories, setting the module size in pixels and the width of the quiet zone.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C7",
+    "text": "`make_image()` additionally accepts:",
+    "source_quote": "`make_image()` additionally accepts:",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C8",
+    "text": "`to_string()` returns the markup.",
+    "source_quote": "`to_string()` returns the markup.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C9",
+    "text": "`save()` accepts a path, a binary stream or a text stream.",
+    "source_quote": "`save()` accepts a path, a binary stream or a text stream.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C10",
+    "text": "Attribute values are escaped.",
+    "source_quote": "Attribute values are escaped.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C11",
+    "text": "All scanned back to the original data, as did the fragment written by the `qr` script.",
+    "source_quote": "All scanned back to the original data, as did the fragment written by the `qr` script.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C12",
+    "text": "The markup runs to roughly 23\u201328 KB for a typical code.",
+    "source_quote": "The markup runs to roughly 23\u201328 KB for a typical code.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C13",
+    "text": "`box_size` changes the rendered size but not the markup size.",
+    "source_quote": "`box_size` changes the rendered size but not the markup size.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C14",
+    "text": "Setting an explicit background colour on the table and on the dark cells is deliberate: it also keeps clients that auto-invert unstyled backgrounds in dark mode from inverting the code, which would leave it unreadable to many scanners.",
+    "source_quote": "Setting an explicit background colour on the table and on the dark cells is deliberate: it also keeps clients that auto-invert unstyled backgrounds in dark mode from inverting the code, which would leave it unreadable to many scanners.",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_parse_repairs": [
+   {
+    "attempt": 1,
+    "probe": "probe1",
+    "error": {
+     "message": "invalid syntax",
+     "line": 1,
+     "offset": 21,
+     "code_line": "import json, io, obs={}"
+    },
+    "outcome": "rejected: the repair has fewer observation keys (0 < 52)",
+    "counts": {
+     "before": {
+      "keys": 52,
+      "inputs": 0,
+      "read": "tokens"
+     },
+     "after": {
+      "keys": 0,
+      "inputs": 0,
+      "read": "ast"
+     }
+    }
+   },
+   {
+    "attempt": 2,
+    "probe": "probe1",
+    "error": {
+     "message": "invalid syntax",
+     "line": 1,
+     "offset": 21,
+     "code_line": "import json, io, obs={}"
+    },
+    "outcome": "fixed",
+    "counts": {
+     "before": {
+      "keys": 52,
+      "inputs": 0,
+      "read": "tokens"
+     },
+     "after": {
+      "keys": 52,
+      "inputs": 0,
+      "read": "ast"
+     }
+    }
+   }
+  ],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ],
+   "kept_first_answer": "the retry linked no claim either"
+  },
+  "diff_targets": [],
+  "frozen": []
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-12-16T06:13:02.348366+00:00",
+ "test_targets": {
+  "main": [
+   "qrcode/tests/test_script.py",
+   "qrcode/tests/test_main.py"
+  ],
+  "pr": [
+   "qrcode/tests/test_qrcode_html.py",
+   "qrcode/tests/test_script.py",
+   "qrcode/tests/test_main.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "qrcode",
+   "expected": "f92c007498d796e4825638b7d50c14ea51e5457a",
+   "installed": "f92c007498d796e4825638b7d50c14ea51e5457a",
+   "ok": true
+  },
+  "pr": {
+   "dist": "qrcode",
+   "expected": "3e99f5b7d2d76bf0c1e90a86b4b23b8d097f76e3",
+   "installed": "3e99f5b7d2d76bf0c1e90a86b4b23b8d097f76e3",
+   "ok": true
+  }
+ },
+ "base_head_sha": "f92c007498d796e4825638b7d50c14ea51e5457a",
+ "comparison": {
+  "same": 14,
+  "same_skipped_both": 5,
+  "regressions": [],
+  "fixed": [],
+  "new_tests_passing": 19,
+  "new_tests_passing_ids": [
+   "qrcode.tests.test_qrcode_html::test_alt_and_attrib",
+   "qrcode.tests.test_qrcode_html::test_colors",
+   "qrcode.tests.test_qrcode_html::test_escaped_attributes",
+   "qrcode.tests.test_qrcode_html::test_html_string",
+   "qrcode.tests.test_qrcode_html::test_matches_matrix[1-0]",
+   "qrcode.tests.test_qrcode_html::test_matches_matrix[1-1]",
+   "qrcode.tests.test_qrcode_html::test_matches_matrix[1-4]",
+   "qrcode.tests.test_qrcode_html::test_matches_matrix[7-0]",
+   "qrcode.tests.test_qrcode_html::test_matches_matrix[7-1]",
+   "qrcode.tests.test_qrcode_html::test_matches_matrix[7-4]",
+   "qrcode.tests.test_qrcode_html::test_merged_border_rows",
+   "qrcode.tests.test_qrcode_html::test_render_html",
+   "qrcode.tests.test_qrcode_html::test_save_binary_stream",
+   "qrcode.tests.test_qrcode_html::test_save_path",
+   "qrcode.tests.test_qrcode_html::test_save_text_stream",
+   "qrcode.tests.test_qrcode_html::test_size",
+   "qrcode.tests.test_qrcode_html::test_wrong_kind",
+   "qrcode.tests.test_script::test_html_factory",
+   "qrcode.tests.test_script::test_html_factory_output"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 9,
+   "pr": 28
+  },
+  "messages": {},
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "none",
+  "items": []
+ },
+ "probe_changed_line_coverage": {
+  "status": "no probes",
+  "probes": {}
+ },
+ "verdict": "could_not_verify",
+ "reason": "not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; 9 test(s) ran on main, 28 on the PR; 19 new test(s) pass, 14 unchanged (5 of them skipped on both sides)",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "9 test(s) ran on main, 28 on the PR; 19 new test(s) pass, 14 unchanged (5 of them skipped on both sides)",
+ "changed_lines_total": 60,
+ "changed_lines_covered": 60,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "60 of 60 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "verdict_before_ai_probe_gate": "verified",
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "qrcode/console_scripts.py",
+   "qrcode/image/html.py",
+   "qrcode/tests/test_qrcode_html.py",
+   "qrcode/tests/test_script.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "README.rst"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 291.1,
+  "tests": 7.7
+ },
+ "cost": {
+  "ai_calls": 5,
+  "failed_ai_calls": 0,
+  "input_tokens": 25857,
+  "output_tokens": 57450,
+  "thinking_tokens": 45930,
+  "cost_usd": 0.059462,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.059462,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 291.1,
+   "tests": 7.7
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.019407,
+  "total_cost_usd": 0.078869,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-16/748f814/python_qrcode-432"
+ }
+}
