@@ -1,0 +1,3605 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-pytoolz-toolz-677-083684cc9a78-2026-12-16",
+ "date_ist": "2026-12-16 12:20 IST",
+ "run_date": "2026-12-16",
+ "who": "ops/daily_run.py",
+ "repo": "pytoolz/toolz",
+ "library": "toolz",
+ "pr": {
+  "repo": "pytoolz/toolz",
+  "number": 677,
+  "url": "https://github.com/pytoolz/toolz/pull/677",
+  "title": "Fix unmatched key retention in outer joins",
+  "base_sha": "451af60dec590a6010e2babdbf391ea8f815122f",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "083684cc9a780d0e643bfdeeda6417ac808452e6",
+  "merge_commit": "f593851898ef0c0c959875f0c7486089ed7e7a02",
+  "tested_main_sha": "451af60dec590a6010e2babdbf391ea8f815122f",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "Mohamedajab",
+ "base_ref": "master",
+ "updated_at_utc": "2026-12-15T23:49:43Z",
+ "updated_at_ist": "2026-12-16 05:19 IST",
+ "ci_state": "none",
+ "ci_detail": "no check runs visible",
+ "tested_at_ist": "2026-12-16 12:20 IST",
+ "files": {
+  "all": [
+   "toolz/itertoolz.py",
+   "toolz/tests/test_itertoolz.py"
+  ],
+  "package_py": [
+   "toolz/itertoolz.py",
+   "toolz/tests/test_itertoolz.py"
+  ],
+  "compiled": [],
+  "other": []
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: toolz/tests/test_itertoolz.py, toolz/tests/test_curried.py, toolz/tests/test_inspect_args.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 78,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.5,
+   "pytest_summary": "78 passed in 0.92s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 82,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.5,
+   "pytest_summary": "82 passed in 0.97s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 78,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.9,
+   "pytest_summary": "78 passed in 1.33s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 82,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.5,
+   "pytest_summary": "82 passed in 0.97s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 78,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.4,
+   "pytest_summary": "78 passed in 0.90s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 82,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.5,
+   "pytest_summary": "82 passed in 0.91s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "toolz-677/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 2,
+  "changed_lines_covered": 2,
+  "files": [
+   {
+    "file": "toolz/itertoolz.py",
+    "changed_lines_total": 2,
+    "changed_lines_covered": 2
+   }
+  ],
+  "seconds": 2.5,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "083684cc9a780d0e643bfdeeda6417ac808452e6",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 7.7 GB (of 15.6 GB).",
+   "Setup check: free disk 80.8 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: toolz python setup install instructions https://github.com/pytoolz/toolz site:github.com/pytoolz/toolz",
+   "Query: toolz python documentation install https://github.com/pytoolz/toolz site:github.com/pytoolz/toolz",
+   "Query: toolz python install requirements https://pypi.org/project/toolz/ https://github.com/pytoolz/toolz site:pypi.org",
+   "Source: toolz/doc/source/install.rst at master \u00b7 pytoolz/toolz \u00b7 GitHub \u2014 https://github.com/pytoolz/toolz/blob/master/doc/source/install.rst",
+   "Source: https://github.com/pytoolz/toolz/raw/refs/heads/master/README.rst \u2014 https://github.com/pytoolz/toolz/raw/refs/heads/master/README.rst",
+   "Source: toolz \u00b7 PyPI \u2014 https://pypi.org/project/toolz/",
+   "Source: cytoolz \u00b7 PyPI \u2014 https://pypi.org/project/cytoolz/",
+   "Source: GitHub - pytoolz/toolz: A functional standard library for Python. \u00b7 GitHub \u2014 https://github.com/pytoolz/toolz",
+   "Source: toolz/.readthedocs.yaml at master \u00b7 pytoolz/toolz \u00b7 GitHub \u2014 https://github.com/pytoolz/toolz/blob/master/.readthedocs.yaml",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: install coverage (listed in the test extra) on main and pr.",
+   "Setup plan: install pycodestyle (listed in the test extra) on main and pr.",
+   "Setup plan: install pytest (listed in the test extra) on main and pr.",
+   "Setup plan: install sphinx (listed in requirements.txt) on main and pr.",
+   "Setup plan: install furo (listed in requirements.txt) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.9",
+   "Setup plan: refused cytoolz: its PyPI page does not link to this GitHub repository",
+   "Installed coverage 7.18.0 from pyproject (listed in the test extra) on main and pr.",
+   "Installed pycodestyle 2.15.0 from pyproject (listed in the test extra) on main and pr.",
+   "Installed pytest 9.2.0 from pyproject (listed in the test extra) on main and pr.",
+   "Installed sphinx 9.1.1 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed furo 2025.12.19 from requirements.txt (listed in requirements.txt) on main and pr."
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.rst",
+   "tox.ini",
+   "doc/Makefile",
+   ".github/workflows/pre-commit.yml",
+   ".github/workflows/test.yml",
+   ".github/workflows/publish_pypi.yml"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "coverage",
+     "name": "coverage",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pycodestyle",
+     "name": "pycodestyle",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest",
+     "name": "pytest",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the test extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "sphinx",
+     "name": "sphinx",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "furo",
+     "name": "furo",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "coverage",
+    "pycodestyle",
+    "pytest",
+    "sphinx",
+    "furo"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.9"
+   },
+   "system": [],
+   "refused": [
+    {
+     "name": "cytoolz",
+     "reason": "its PyPI page does not link to this GitHub repository"
+    }
+   ],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 5 setup item(s) in the project's files and the web lookup. Refused: cytoolz (its PyPI page does not link to this GitHub repository).",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.9",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: coverage, pycodestyle, pytest, sphinx, furo."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 5
+  },
+  "installs": [
+   {
+    "package": "coverage",
+    "requirement": "coverage",
+    "version": "7.18.0",
+    "versions": {
+     "main": "7.18.0",
+     "pr": "7.18.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pycodestyle",
+    "requirement": "pycodestyle",
+    "version": "2.15.0",
+    "versions": {
+     "main": "2.15.0",
+     "pr": "2.15.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest",
+    "requirement": "pytest",
+    "version": "9.2.0",
+    "versions": {
+     "main": "9.2.0",
+     "pr": "9.2.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the test extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "sphinx",
+    "requirement": "sphinx",
+    "version": "9.1.1",
+    "versions": {
+     "main": "9.1.1",
+     "pr": "9.1.1"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "furo",
+    "requirement": "furo",
+    "version": "2025.12.19",
+    "versions": {
+     "main": "2025.12.19",
+     "pr": "2025.12.19"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "451af60dec590a6010e2babdbf391ea8f815122f",
+  "pr_sha": "f593851898ef0c0c959875f0c7486089ed7e7a02",
+  "merge_commit": "f593851898ef0c0c959875f0c7486089ed7e7a02",
+  "merge_parents": [
+   "451af60dec590a6010e2babdbf391ea8f815122f",
+   "083684cc9a780d0e643bfdeeda6417ac808452e6"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "master @ 451af60dec59 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit f593851898ef (refs/pull/677/merge) of head 083684cc9a78"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "When `right_default` is set, `join` keeps every distinct key from the right input.",
+    "source_quote": "When `right_default` is set, `join` keeps every distinct key from the right input.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C2",
+    "text": "Keys with no left-side match stay in memory until the join finishes, even though they are not needed to find unmatched left-side rows.",
+    "source_quote": "Keys with no left-side match stay in memory until the join finishes, even though they are not needed to find unmatched left-side rows.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C3",
+    "text": "Only remember a right-side key when it matches the left input.",
+    "source_quote": "Only remember a right-side key when it matches the left input.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C4",
+    "text": "This bounds the number of stored keys by the left input, while keeping repeated matches and output order unchanged.",
+    "source_quote": "This bounds the number of stored keys by the left input, while keeping repeated matches and output order unchanged.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C5",
+    "text": "Both fail on the current master because all 100 unmatched keys remain alive.",
+    "source_quote": "Both fail on the current master because all 100 unmatched keys remain alive.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C6",
+    "text": "Peak memory reported by `tracemalloc` fell from 70,458,376 bytes to 2,496 bytes for both outer joins.",
+    "source_quote": "Peak memory reported by `tracemalloc` fell from 70,458,376 bytes to 2,496 bytes for both outer joins.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C7",
+    "text": "With 100,000 right-side items, it fell from 8,802,120 bytes to 2,496 bytes.",
+    "source_quote": "With 100,000 right-side items, it fell from 8,802,120 bytes to 2,496 bytes.",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [],
+  "diff_targets": [
+   "toolz.itertoolz.join"
+  ],
+  "frozen": [
+   {
+    "path": "model-probes/model-c1.py",
+    "source": "model",
+    "sha256": "6c0f3bd2d34d84f89d97c2d69feb2230fa1545fa301e590d8bc70f7e6b88eeb6",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-16T06:53:36.757172+00:00",
+    "inputs_sha256": "25b570671c5437ce17b40b43cae91762401351da2315b4b14ec2a4a368614e03",
+    "inputs": {
+     "title_chars": 42,
+     "body_chars": 1783,
+     "base_files": {
+      "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-c2.py",
+    "source": "model",
+    "sha256": "3938c6c4ef29362e6b7febafa61c25b977a0f3836a342f46048985dd839f850b",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-16T06:53:36.757347+00:00",
+    "inputs_sha256": "25b570671c5437ce17b40b43cae91762401351da2315b4b14ec2a4a368614e03",
+    "inputs": {
+     "title_chars": 42,
+     "body_chars": 1783,
+     "base_files": {
+      "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-c3.py",
+    "source": "model",
+    "sha256": "24aa67b8830cf22c8af76c4f967af112b72070f52fee14d3c81f50c45ad5d362",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-16T06:53:36.757433+00:00",
+    "inputs_sha256": "25b570671c5437ce17b40b43cae91762401351da2315b4b14ec2a4a368614e03",
+    "inputs": {
+     "title_chars": 42,
+     "body_chars": 1783,
+     "base_files": {
+      "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-c4.py",
+    "source": "model",
+    "sha256": "392e3bf744d0ae315646c97ebed627626fabb35e3d475c1e4c65c63848ccf5ba",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-16T06:53:36.757524+00:00",
+    "inputs_sha256": "25b570671c5437ce17b40b43cae91762401351da2315b4b14ec2a4a368614e03",
+    "inputs": {
+     "title_chars": 42,
+     "body_chars": 1783,
+     "base_files": {
+      "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+     }
+    }
+   },
+   {
+    "path": "diff-probes/diff-api.py",
+    "source": "diff",
+    "sha256": "da96cf4361c30c1b4e166f231f1d07d1699f9c16a0c2c23ff85ffd102482465f",
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "frozen_at": "2026-12-16T06:53:36.760757+00:00",
+    "inputs_sha256": "d0a539d67e59b20c6ba8efe9c30659342c7b43c3f0b39019146cbc9fa896bee5",
+    "inputs": {
+     "title_chars": 0,
+     "body_chars": 0,
+     "base_files": {
+      "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [],
+ "pr_side_started_at": "2026-12-16T06:53:37.041304+00:00",
+ "test_targets": {
+  "main": [
+   "toolz/tests/test_itertoolz.py",
+   "toolz/tests/test_curried.py",
+   "toolz/tests/test_inspect_args.py"
+  ],
+  "pr": [
+   "toolz/tests/test_itertoolz.py",
+   "toolz/tests/test_curried.py",
+   "toolz/tests/test_inspect_args.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "toolz",
+   "expected": "451af60dec590a6010e2babdbf391ea8f815122f",
+   "installed": "451af60dec590a6010e2babdbf391ea8f815122f",
+   "ok": true
+  },
+  "pr": {
+   "dist": "toolz",
+   "expected": "f593851898ef0c0c959875f0c7486089ed7e7a02",
+   "installed": "f593851898ef0c0c959875f0c7486089ed7e7a02",
+   "ok": true
+  }
+ },
+ "base_head_sha": "451af60dec590a6010e2babdbf391ea8f815122f",
+ "comparison": {
+  "same": 78,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "toolz.tests.test_itertoolz::test_outer_join_releases_unmatched_right_keys[defaults0]",
+   "toolz.tests.test_itertoolz::test_outer_join_releases_unmatched_right_keys[defaults1]"
+  ],
+  "new_tests_passing": 2,
+  "new_tests_passing_ids": [
+   "toolz.tests.test_itertoolz::test_outer_join_repeated_matches_and_unmatched_keys[defaults0]",
+   "toolz.tests.test_itertoolz::test_outer_join_repeated_matches_and_unmatched_keys[defaults1]"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 80,
+   "pr": 82
+  },
+  "messages": {},
+  "base_messages": {
+   "toolz.tests.test_itertoolz::test_outer_join_releases_unmatched_right_keys[defaults0]": "AssertionError: assert 100 <= 5",
+   "toolz.tests.test_itertoolz::test_outer_join_releases_unmatched_right_keys[defaults1]": "AssertionError: assert 100 <= 5"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-c1",
+    "source": "model",
+    "path": "model-probes/model-c1.py",
+    "sha256": "6c0f3bd2d34d84f89d97c2d69feb2230fa1545fa301e590d8bc70f7e6b88eeb6",
+    "target": "pytoolz/toolz#677",
+    "about": "Output unchanged when right_default set",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": "When `right_default` is set, `join` keeps every distinct key from the right input.",
+      "covers": [
+       "c1.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c1-main-1.jsonl",
+      "probe-model-c1-main-2.jsonl",
+      "probe-model-c1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c1-pr-1.jsonl",
+      "probe-model-c1-pr-2.jsonl",
+      "probe-model-c1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+      },
+      {
+       "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+      },
+      {
+       "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+      }
+     ],
+     "pr": [
+      {
+       "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+      },
+      {
+       "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+      },
+      {
+       "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c1.output_hash",
+      "state": "same",
+      "label": "proven",
+      "claim": "C1",
+      "main": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0",
+      "pr": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0",
+      "citations": {
+       "main": {
+        "file": "probe-model-c1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.output_hash\""
+       },
+       "pr": {
+        "file": "probe-model-c1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.output_hash\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "6c0f3bd2d34d84f89d97c2d69feb2230fa1545fa301e590d8bc70f7e6b88eeb6",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-16T06:53:36.757172+00:00",
+     "inputs_sha256": "25b570671c5437ce17b40b43cae91762401351da2315b4b14ec2a4a368614e03",
+     "inputs": {
+      "title_chars": 42,
+      "body_chars": 1783,
+      "base_files": {
+       "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-16T06:53:37.041304+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 6,
+     "changed_lines_covered": 3,
+     "files": [
+      {
+       "file": "toolz/itertoolz.py",
+       "changed_lines_total": 6,
+       "changed_lines_covered": 3
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 3 of 6 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-c1.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-c2",
+    "source": "model",
+    "path": "model-probes/model-c2.py",
+    "sha256": "3938c6c4ef29362e6b7febafa61c25b977a0f3836a342f46048985dd839f850b",
+    "target": "pytoolz/toolz#677",
+    "about": "Output unchanged for left join scenario",
+    "claims": [
+     {
+      "id": "C2",
+      "source": "PR description",
+      "text": "Keys with no left-side match stay in memory until the join finishes, even though they are not needed to find unmatched left-side rows.",
+      "covers": [
+       "c2.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c2-main-1.jsonl",
+      "probe-model-c2-main-2.jsonl",
+      "probe-model-c2-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c2-pr-1.jsonl",
+      "probe-model-c2-pr-2.jsonl",
+      "probe-model-c2-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+      },
+      {
+       "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+      },
+      {
+       "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+      }
+     ],
+     "pr": [
+      {
+       "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+      },
+      {
+       "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+      },
+      {
+       "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c2.output_hash",
+      "state": "same",
+      "label": "proven",
+      "claim": "C2",
+      "main": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14",
+      "pr": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14",
+      "citations": {
+       "main": {
+        "file": "probe-model-c2-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2.output_hash\""
+       },
+       "pr": {
+        "file": "probe-model-c2-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2.output_hash\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "3938c6c4ef29362e6b7febafa61c25b977a0f3836a342f46048985dd839f850b",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-16T06:53:36.757347+00:00",
+     "inputs_sha256": "25b570671c5437ce17b40b43cae91762401351da2315b4b14ec2a4a368614e03",
+     "inputs": {
+      "title_chars": 42,
+      "body_chars": 1783,
+      "base_files": {
+       "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-16T06:53:37.041304+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 6,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "toolz/itertoolz.py",
+       "changed_lines_total": 6,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 6 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-c2.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-c3-rewrite",
+    "source": "model",
+    "path": "model-probes/model-c3-rewrite.py",
+    "sha256": "1f25bc5c2fc31e0281ab0ac0f5c7c35f54bf6ac86b9356fc62f5577ce8f163ef",
+    "target": "pytoolz/toolz#677",
+    "about": "Peak memory lower after fix for right_default with many unmatched keys",
+    "claims": [
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "Only remember a right-side key when it matches the left input.",
+      "covers": [
+       "c3.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c3-rewrite-main-1.jsonl",
+      "probe-model-c3-rewrite-main-2.jsonl",
+      "probe-model-c3-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c3-rewrite-pr-1.jsonl",
+      "probe-model-c3-rewrite-pr-2.jsonl",
+      "probe-model-c3-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c3.peak_bytes": 12392
+      },
+      {
+       "c3.peak_bytes": 12392
+      },
+      {
+       "c3.peak_bytes": 12392
+      }
+     ],
+     "pr": [
+      {
+       "c3.peak_bytes": 2360
+      },
+      {
+       "c3.peak_bytes": 2360
+      },
+      {
+       "c3.peak_bytes": 2360
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c3.peak_bytes",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C3",
+      "main": 12392,
+      "pr": 2360,
+      "diffs": [
+       {
+        "field": "",
+        "main": 12392,
+        "pr": 2360
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c3-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.peak_bytes\""
+       },
+       "pr": {
+        "file": "probe-model-c3-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.peak_bytes\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "1f25bc5c2fc31e0281ab0ac0f5c7c35f54bf6ac86b9356fc62f5577ce8f163ef",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-16T06:54:07.780999+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "24aa67b8830cf22c8af76c4f967af112b72070f52fee14d3c81f50c45ad5d362",
+     "verified": true,
+     "pr_started_at": "2026-12-16T06:54:07.781025+00:00"
+    },
+    "rewrite_of": "model-c3",
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 6,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "toolz/itertoolz.py",
+       "changed_lines_total": 6,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 6 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-c3-rewrite.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-c4-rewrite",
+    "source": "model",
+    "path": "model-probes/model-c4-rewrite.py",
+    "sha256": "0b2249fb78e1a25a7b229bccbb98d62bf8b56e71d59efe31310b66180718ca37",
+    "target": "pytoolz/toolz#677",
+    "about": "Peak memory lower after fix for right_default with left size 10, right 100k",
+    "claims": [
+     {
+      "id": "C4",
+      "source": "PR description",
+      "text": "This bounds the number of stored keys by the left input, while keeping repeated matches and output order unchanged.",
+      "covers": [
+       "c4.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.3,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.3,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.3,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.3,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.3,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.3,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-c4-rewrite-main-1.jsonl",
+      "probe-model-c4-rewrite-main-2.jsonl",
+      "probe-model-c4-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-c4-rewrite-pr-1.jsonl",
+      "probe-model-c4-rewrite-pr-2.jsonl",
+      "probe-model-c4-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c4.peak_bytes": 8803016
+      },
+      {
+       "c4.peak_bytes": 8803016
+      },
+      {
+       "c4.peak_bytes": 8803016
+      }
+     ],
+     "pr": [
+      {
+       "c4.peak_bytes": 4320
+      },
+      {
+       "c4.peak_bytes": 4320
+      },
+      {
+       "c4.peak_bytes": 4320
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c4.peak_bytes",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C4",
+      "main": 8803016,
+      "pr": 4320,
+      "diffs": [
+       {
+        "field": "",
+        "main": 8803016,
+        "pr": 4320
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-c4-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c4.peak_bytes\""
+       },
+       "pr": {
+        "file": "probe-model-c4-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c4.peak_bytes\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "0b2249fb78e1a25a7b229bccbb98d62bf8b56e71d59efe31310b66180718ca37",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-16T06:54:15.226161+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "392e3bf744d0ae315646c97ebed627626fabb35e3d475c1e4c65c63848ccf5ba",
+     "verified": true,
+     "pr_started_at": "2026-12-16T06:54:15.226191+00:00"
+    },
+    "rewrite_of": "model-c4",
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 6,
+     "changed_lines_covered": 3,
+     "files": [
+      {
+       "file": "toolz/itertoolz.py",
+       "changed_lines_total": 6,
+       "changed_lines_covered": 3
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 3 of 6 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-c4-rewrite.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "diff-api",
+    "source": "diff",
+    "path": "diff-probes/diff-api.py",
+    "sha256": "da96cf4361c30c1b4e166f231f1d07d1699f9c16a0c2c23ff85ffd102482465f",
+    "target": "pytoolz/toolz#677",
+    "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+    "claims": [],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-diff-api-main-1.jsonl",
+      "probe-diff-api-main-2.jsonl",
+      "probe-diff-api-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-diff-api-pr-1.jsonl",
+      "probe-diff-api-pr-2.jsonl",
+      "probe-diff-api-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "toolz.itertoolz.join.input0": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input1": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input10": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input11": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input2": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input3": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input4": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input5": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input6": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input7": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input8": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input9": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       }
+      },
+      {
+       "toolz.itertoolz.join.input0": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input1": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input10": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input11": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input2": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input3": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input4": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input5": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input6": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input7": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input8": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input9": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       }
+      },
+      {
+       "toolz.itertoolz.join.input0": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input1": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input10": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input11": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input2": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input3": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input4": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input5": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input6": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input7": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input8": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input9": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       }
+      }
+     ],
+     "pr": [
+      {
+       "toolz.itertoolz.join.input0": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input1": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input10": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input11": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input2": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input3": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input4": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input5": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input6": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input7": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input8": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input9": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       }
+      },
+      {
+       "toolz.itertoolz.join.input0": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input1": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input10": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input11": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input2": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input3": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input4": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input5": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input6": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input7": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input8": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input9": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       }
+      },
+      {
+       "toolz.itertoolz.join.input0": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input1": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input10": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input11": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input2": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input3": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input4": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input5": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input6": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input7": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input8": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "toolz.itertoolz.join.input9": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       }
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "toolz.itertoolz.join.input0",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input0\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input0\""
+       }
+      }
+     },
+     {
+      "name": "toolz.itertoolz.join.input1",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input1\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input1\""
+       }
+      }
+     },
+     {
+      "name": "toolz.itertoolz.join.input10",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input10\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input10\""
+       }
+      }
+     },
+     {
+      "name": "toolz.itertoolz.join.input11",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input11\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input11\""
+       }
+      }
+     },
+     {
+      "name": "toolz.itertoolz.join.input2",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input2\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input2\""
+       }
+      }
+     },
+     {
+      "name": "toolz.itertoolz.join.input3",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input3\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input3\""
+       }
+      }
+     },
+     {
+      "name": "toolz.itertoolz.join.input4",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input4\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 7,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input4\""
+       }
+      }
+     },
+     {
+      "name": "toolz.itertoolz.join.input5",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input5\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 8,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input5\""
+       }
+      }
+     },
+     {
+      "name": "toolz.itertoolz.join.input6",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input6\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 9,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input6\""
+       }
+      }
+     },
+     {
+      "name": "toolz.itertoolz.join.input7",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input7\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 10,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input7\""
+       }
+      }
+     },
+     {
+      "name": "toolz.itertoolz.join.input8",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input8\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 11,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input8\""
+       }
+      }
+     },
+     {
+      "name": "toolz.itertoolz.join.input9",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "pr": {
+       "repr": "<generator object join>",
+       "type": "generator"
+      },
+      "citations": {
+       "main": {
+        "file": "probe-diff-api-main-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input9\""
+       },
+       "pr": {
+        "file": "probe-diff-api-pr-1.jsonl",
+        "line": 12,
+        "quote": "\"observation\": \"toolz.itertoolz.join.input9\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "diff",
+     "label": "diff (auto-derived from base-side code, model-free)",
+     "model": null,
+     "provider": null,
+     "provenance": "auto-derived",
+     "blind": false
+    },
+    "freeze": {
+     "sha256": "da96cf4361c30c1b4e166f231f1d07d1699f9c16a0c2c23ff85ffd102482465f",
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "frozen_at": "2026-12-16T06:53:36.760757+00:00",
+     "inputs_sha256": "d0a539d67e59b20c6ba8efe9c30659342c7b43c3f0b39019146cbc9fa896bee5",
+     "inputs": {
+      "title_chars": 0,
+      "body_chars": 0,
+      "base_files": {
+       "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-16T06:53:37.041304+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 6,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "toolz/itertoolz.py",
+       "changed_lines_total": 6,
+       "changed_lines_covered": 0
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "ran none of the 6 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-diff-api.json"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "proven",
+    "proven",
+    "proven",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference",
+    "no_difference"
+   ],
+   "flagged": [],
+   "proven_claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+   ],
+   "reason": "probe: claim(s) C1, C2, C3, C4 proven; probe: 12 other observation(s) identical on both sides",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  },
+  "rewrite": {
+   "before": [
+    {
+     "id": "model-c1",
+     "source": "model",
+     "path": "model-probes/model-c1.py",
+     "sha256": "6c0f3bd2d34d84f89d97c2d69feb2230fa1545fa301e590d8bc70f7e6b88eeb6",
+     "target": "pytoolz/toolz#677",
+     "about": "Output unchanged when right_default set",
+     "claims": [
+      {
+       "id": "C1",
+       "source": "PR description",
+       "text": "When `right_default` is set, `join` keeps every distinct key from the right input.",
+       "covers": [
+        "c1.*"
+       ],
+       "expect": "same"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": true
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-c1-main-1.jsonl",
+       "probe-model-c1-main-2.jsonl",
+       "probe-model-c1-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-c1-pr-1.jsonl",
+       "probe-model-c1-pr-2.jsonl",
+       "probe-model-c1-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+       },
+       {
+        "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+       },
+       {
+        "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+       }
+      ],
+      "pr": [
+       {
+        "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+       },
+       {
+        "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+       },
+       {
+        "c1.output_hash": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0"
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "c1.output_hash",
+       "state": "same",
+       "label": "proven",
+       "claim": "C1",
+       "main": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0",
+       "pr": "6b63f978426f2f9c66c5818cdf2da87c6a47e3d294d6c3f821a785fb736985f0",
+       "citations": {
+        "main": {
+         "file": "probe-model-c1-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"c1.output_hash\""
+        },
+        "pr": {
+         "file": "probe-model-c1-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"c1.output_hash\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "6c0f3bd2d34d84f89d97c2d69feb2230fa1545fa301e590d8bc70f7e6b88eeb6",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-16T06:53:36.757172+00:00",
+      "inputs_sha256": "25b570671c5437ce17b40b43cae91762401351da2315b4b14ec2a4a368614e03",
+      "inputs": {
+       "title_chars": 42,
+       "body_chars": 1783,
+       "base_files": {
+        "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-16T06:53:37.041304+00:00"
+     }
+    },
+    {
+     "id": "model-c2",
+     "source": "model",
+     "path": "model-probes/model-c2.py",
+     "sha256": "3938c6c4ef29362e6b7febafa61c25b977a0f3836a342f46048985dd839f850b",
+     "target": "pytoolz/toolz#677",
+     "about": "Output unchanged for left join scenario",
+     "claims": [
+      {
+       "id": "C2",
+       "source": "PR description",
+       "text": "Keys with no left-side match stay in memory until the join finishes, even though they are not needed to find unmatched left-side rows.",
+       "covers": [
+        "c2.*"
+       ],
+       "expect": "same"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": true
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-c2-main-1.jsonl",
+       "probe-model-c2-main-2.jsonl",
+       "probe-model-c2-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-c2-pr-1.jsonl",
+       "probe-model-c2-pr-2.jsonl",
+       "probe-model-c2-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+       },
+       {
+        "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+       },
+       {
+        "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+       }
+      ],
+      "pr": [
+       {
+        "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+       },
+       {
+        "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+       },
+       {
+        "c2.output_hash": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14"
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "c2.output_hash",
+       "state": "same",
+       "label": "proven",
+       "claim": "C2",
+       "main": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14",
+       "pr": "f68cbc934766599a8e17cf9b288277112a9545aeba78c597cbf7f4d8a87bcc14",
+       "citations": {
+        "main": {
+         "file": "probe-model-c2-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"c2.output_hash\""
+        },
+        "pr": {
+         "file": "probe-model-c2-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"c2.output_hash\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "3938c6c4ef29362e6b7febafa61c25b977a0f3836a342f46048985dd839f850b",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-16T06:53:36.757347+00:00",
+      "inputs_sha256": "25b570671c5437ce17b40b43cae91762401351da2315b4b14ec2a4a368614e03",
+      "inputs": {
+       "title_chars": 42,
+       "body_chars": 1783,
+       "base_files": {
+        "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-16T06:53:37.041304+00:00"
+     }
+    },
+    {
+     "id": "model-c3",
+     "source": "model",
+     "path": "model-probes/model-c3.py",
+     "sha256": "24aa67b8830cf22c8af76c4f967af112b72070f52fee14d3c81f50c45ad5d362",
+     "target": "pytoolz/toolz#677",
+     "about": "Peak memory lower after fix for right_default with many unmatched keys",
+     "claims": [
+      {
+       "id": "C3",
+       "source": "PR description",
+       "text": "Only remember a right-side key when it matches the left input.",
+       "covers": [
+        "c3.*"
+       ],
+       "expect": "differs"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-c3-main-1.jsonl",
+       "probe-model-c3-main-2.jsonl",
+       "probe-model-c3-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-c3-pr-1.jsonl",
+       "probe-model-c3-pr-2.jsonl",
+       "probe-model-c3-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-c3-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-c3-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "24aa67b8830cf22c8af76c4f967af112b72070f52fee14d3c81f50c45ad5d362",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-16T06:53:36.757433+00:00",
+      "inputs_sha256": "25b570671c5437ce17b40b43cae91762401351da2315b4b14ec2a4a368614e03",
+      "inputs": {
+       "title_chars": 42,
+       "body_chars": 1783,
+       "base_files": {
+        "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-16T06:53:37.041304+00:00"
+     }
+    },
+    {
+     "id": "model-c4",
+     "source": "model",
+     "path": "model-probes/model-c4.py",
+     "sha256": "392e3bf744d0ae315646c97ebed627626fabb35e3d475c1e4c65c63848ccf5ba",
+     "target": "pytoolz/toolz#677",
+     "about": "Peak memory lower after fix for right_default with left size 10, right 100k",
+     "claims": [
+      {
+       "id": "C4",
+       "source": "PR description",
+       "text": "This bounds the number of stored keys by the left input, while keeping repeated matches and output order unchanged.",
+       "covers": [
+        "c4.*"
+       ],
+       "expect": "differs"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.3,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.3,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.3,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.3,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.3,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.3,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-c4-main-1.jsonl",
+       "probe-model-c4-main-2.jsonl",
+       "probe-model-c4-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-c4-pr-1.jsonl",
+       "probe-model-c4-pr-2.jsonl",
+       "probe-model-c4-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-c4-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-c4-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "392e3bf744d0ae315646c97ebed627626fabb35e3d475c1e4c65c63848ccf5ba",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-16T06:53:36.757524+00:00",
+      "inputs_sha256": "25b570671c5437ce17b40b43cae91762401351da2315b4b14ec2a4a368614e03",
+      "inputs": {
+       "title_chars": 42,
+       "body_chars": 1783,
+       "base_files": {
+        "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-16T06:53:37.041304+00:00"
+     }
+    },
+    {
+     "id": "diff-api",
+     "source": "diff",
+     "path": "diff-probes/diff-api.py",
+     "sha256": "da96cf4361c30c1b4e166f231f1d07d1699f9c16a0c2c23ff85ffd102482465f",
+     "target": "pytoolz/toolz#677",
+     "about": "Public functions touched by the PR, called with type-appropriate inputs on both sides.",
+     "claims": [],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": true
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.1,
+       "ok": true
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-diff-api-main-1.jsonl",
+       "probe-diff-api-main-2.jsonl",
+       "probe-diff-api-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-diff-api-pr-1.jsonl",
+       "probe-diff-api-pr-2.jsonl",
+       "probe-diff-api-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "toolz.itertoolz.join.input0": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input1": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input10": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input11": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input2": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input3": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input4": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input5": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input6": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input7": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input8": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input9": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        }
+       },
+       {
+        "toolz.itertoolz.join.input0": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input1": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input10": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input11": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input2": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input3": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input4": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input5": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input6": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input7": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input8": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input9": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        }
+       },
+       {
+        "toolz.itertoolz.join.input0": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input1": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input10": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input11": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input2": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input3": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input4": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input5": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input6": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input7": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input8": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input9": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        }
+       }
+      ],
+      "pr": [
+       {
+        "toolz.itertoolz.join.input0": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input1": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input10": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input11": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input2": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input3": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input4": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input5": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input6": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input7": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input8": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input9": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        }
+       },
+       {
+        "toolz.itertoolz.join.input0": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input1": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input10": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input11": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input2": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input3": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input4": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input5": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input6": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input7": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input8": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input9": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        }
+       },
+       {
+        "toolz.itertoolz.join.input0": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input1": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input10": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input11": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input2": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input3": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input4": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input5": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input6": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input7": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input8": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        },
+        "toolz.itertoolz.join.input9": {
+         "repr": "<generator object join>",
+         "type": "generator"
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "toolz.itertoolz.join.input0",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input0\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input0\""
+        }
+       }
+      },
+      {
+       "name": "toolz.itertoolz.join.input1",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 2,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input1\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 2,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input1\""
+        }
+       }
+      },
+      {
+       "name": "toolz.itertoolz.join.input10",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 3,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input10\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 3,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input10\""
+        }
+       }
+      },
+      {
+       "name": "toolz.itertoolz.join.input11",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 4,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input11\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 4,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input11\""
+        }
+       }
+      },
+      {
+       "name": "toolz.itertoolz.join.input2",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 5,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input2\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 5,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input2\""
+        }
+       }
+      },
+      {
+       "name": "toolz.itertoolz.join.input3",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 6,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input3\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 6,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input3\""
+        }
+       }
+      },
+      {
+       "name": "toolz.itertoolz.join.input4",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 7,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input4\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 7,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input4\""
+        }
+       }
+      },
+      {
+       "name": "toolz.itertoolz.join.input5",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 8,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input5\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 8,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input5\""
+        }
+       }
+      },
+      {
+       "name": "toolz.itertoolz.join.input6",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 9,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input6\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 9,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input6\""
+        }
+       }
+      },
+      {
+       "name": "toolz.itertoolz.join.input7",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 10,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input7\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 10,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input7\""
+        }
+       }
+      },
+      {
+       "name": "toolz.itertoolz.join.input8",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 11,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input8\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 11,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input8\""
+        }
+       }
+      },
+      {
+       "name": "toolz.itertoolz.join.input9",
+       "state": "same",
+       "label": "no_difference",
+       "claim": null,
+       "main": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "pr": {
+        "repr": "<generator object join>",
+        "type": "generator"
+       },
+       "citations": {
+        "main": {
+         "file": "probe-diff-api-main-1.jsonl",
+         "line": 12,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input9\""
+        },
+        "pr": {
+         "file": "probe-diff-api-pr-1.jsonl",
+         "line": 12,
+         "quote": "\"observation\": \"toolz.itertoolz.join.input9\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "diff",
+      "label": "diff (auto-derived from base-side code, model-free)",
+      "model": null,
+      "provider": null,
+      "provenance": "auto-derived",
+      "blind": false
+     },
+     "freeze": {
+      "sha256": "da96cf4361c30c1b4e166f231f1d07d1699f9c16a0c2c23ff85ffd102482465f",
+      "generator": {
+       "kind": "diff",
+       "label": "diff (auto-derived from base-side code, model-free)",
+       "model": null,
+       "provider": null,
+       "provenance": "auto-derived",
+       "blind": false
+      },
+      "frozen_at": "2026-12-16T06:53:36.760757+00:00",
+      "inputs_sha256": "d0a539d67e59b20c6ba8efe9c30659342c7b43c3f0b39019146cbc9fa896bee5",
+      "inputs": {
+       "title_chars": 0,
+       "body_chars": 0,
+       "base_files": {
+        "toolz/itertoolz.py": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-16T06:53:37.041304+00:00"
+     }
+    }
+   ],
+   "probes": [
+    {
+     "probe": "model-c3",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 0}",
+     "parse_error": "non-json output: the last line of stdout is not one JSON object",
+     "rejected_probe": "model-probes/model-c3.rejected.py",
+     "rejected_stdout": [
+      "model-c3.rejected-main-1.stdout",
+      "model-c3.rejected-main-2.stdout",
+      "model-c3.rejected-main-3.stdout",
+      "model-c3.rejected-pr-1.stdout",
+      "model-c3.rejected-pr-2.stdout",
+      "model-c3.rejected-pr-3.stdout"
+     ],
+     "result": "rewritten once for unparsed output"
+    },
+    {
+     "probe": "model-c4",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 0}",
+     "parse_error": "non-json output: the last line of stdout is not one JSON object",
+     "rejected_probe": "model-probes/model-c4.rejected.py",
+     "rejected_stdout": [
+      "model-c4.rejected-main-1.stdout",
+      "model-c4.rejected-main-2.stdout",
+      "model-c4.rejected-main-3.stdout",
+      "model-c4.rejected-pr-1.stdout",
+      "model-c4.rejected-pr-2.stdout",
+      "model-c4.rejected-pr-3.stdout"
+     ],
+     "result": "rewritten once for unparsed output"
+    }
+   ]
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-c1": {
+    "status": "measured",
+    "changed_lines_covered": 3,
+    "changed_lines_total": 6,
+    "adequacy": "adequate"
+   },
+   "model-c2": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 6,
+    "adequacy": "adequate"
+   },
+   "model-c3-rewrite": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 6,
+    "adequacy": "adequate"
+   },
+   "model-c4-rewrite": {
+    "status": "measured",
+    "changed_lines_covered": 3,
+    "changed_lines_total": 6,
+    "adequacy": "adequate"
+   },
+   "diff-api": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 6,
+    "adequacy": "not_adequate"
+   }
+  },
+  "not_adequate": [
+   "diff-api"
+  ]
+ },
+ "verdict": "could_not_verify",
+ "reason": "2 test(s) fail on main and pass on the PR; 80 test(s) ran on main, 82 on the PR; 2 new test(s) pass, 78 unchanged; probe: claim(s) C1, C2, C3, C4 proven; a probe rewrite cannot raise the verdict: without the rewrite it is could_not_verify",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "2 test(s) fail on main and pass on the PR; 80 test(s) ran on main, 82 on the PR; 2 new test(s) pass, 78 unchanged; probe: claim(s) C1, C2, C3, C4 proven",
+ "changed_lines_total": 2,
+ "changed_lines_covered": 2,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "2 of 2 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "probe_rewrite_cap": {
+  "with_rewrite": "verified",
+  "without_rewrite": "could_not_verify",
+  "final": "could_not_verify"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "toolz/itertoolz.py",
+   "toolz/tests/test_itertoolz.py"
+  ],
+  "compiled_files": [],
+  "other_files": []
+ },
+ "duration_s": {
+  "total_wall": 212.2,
+  "tests": 9.3
+ },
+ "cost": {
+  "ai_calls": 4,
+  "failed_ai_calls": 0,
+  "input_tokens": 11943,
+  "output_tokens": 29674,
+  "thinking_tokens": 27427,
+  "cost_usd": 0.030289,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.030289,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 212.2,
+   "tests": 9.3
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.014147,
+  "total_cost_usd": 0.044436,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-16/748f814/toolz-677"
+ }
+}
