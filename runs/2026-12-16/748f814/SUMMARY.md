@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-16 on 748f814
 
-7 report(s) in this folder: 3 need attention, 2 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+8 report(s) in this folder: 3 need attention, 2 could not be verified, 3 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -21,3 +21,4 @@
 | COULD NOT VERIFY | PyCQA/isort#2867: Roll the re-export line back by its width in the stream | Unverified behaviour claim: "On main it fails with `___all__` in the diff; with the change the file comes back with `__all__` intact and the comment untouched."; needs a probe (1 test(s) fail on main and pass on the PR; 194 test(s) ran on main, 195 on the PR; 1 new test(s) pass, 193 unchanged; probe model-p1 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; probe model-p2 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count) | [PDF](isort-2867/REPORT.pdf) |
 | VERIFIED | mahmoud/boltons#894: Guard OrderedMultiDict representations against recursive values | 6 test(s) fail on main and pass on the PR; 104 test(s) ran on main, 108 on the PR; 4 new test(s) pass, 98 unchanged; probe: claim(s) C1, C2 proven | [PDF](boltons-894/REPORT.pdf) |
 | VERIFIED | prettytable/prettytable#600: Measure column headers after applying header_style | 1 test(s) fail on main and pass on the PR; 285 test(s) ran on main, 285 on the PR; 0 new test(s) pass, 284 unchanged; probe: claim(s) C2, C3, C5, C6 proven | [PDF](prettytable-600/REPORT.pdf) |
+| VERIFIED | WhyNotHugo/python-barcode#281: Raise NumberOfDigitsError for over-length UPC-A, PZN, ISBN-10 and ISSN input | 10 test(s) fail on main and pass on the PR; 31 test(s) ran on main, 35 on the PR; 4 new test(s) pass, 21 unchanged; probe: claim(s) C1, C11, C13, C14, C6, C8, C9 proven; probe: 5 probe(s) could not run on either side | [PDF](python_barcode-281/REPORT.pdf) |
