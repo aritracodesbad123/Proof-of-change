@@ -1,6 +1,6 @@
 # Proof-of-Change go/no-go: 2026-12-22 on 748f814
 
-14 report(s) in this folder: 6 need attention, 6 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
+15 report(s) in this folder: 6 need attention, 7 could not be verified, 2 verified. Built from every record.json stored in this folder, so a later one-PR run cannot narrow it.
 
 ## Needs a decision first
 
@@ -16,6 +16,7 @@
 - **COULD NOT VERIFY**: prettytable/prettytable#613: Document how to place a divider above a row. Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; docstring-only change (AST equal after blanking docstrings); behaviour claims hold by construction
 - **COULD NOT VERIFY**: pytest-dev/pytest#15693: [PR #15404/0a323d2d backport][9.2.x] fix: resolve cache_dir and guard --cache-clear. Tests produced no results on both sides (collection failed; see pytest logs); probe: 1 observation(s) ignored as noise (they change between runs of the same side); probe: claim(s) C5 proven
 - **COULD NOT VERIFY**: pytest-dev/pytest#15694: Reject an unset pytester_example_dir in copy_example. Tests produced no results on both sides (collection failed; see pytest logs)
+- **COULD NOT VERIFY**: pytest-dev/pytest#15696: Capture parametrized fixture finalizer output with its test. Tests produced no results on both sides (collection failed; see pytest logs); probe model-probe1-rewrite has no measured line coverage (coverage produced no data (exit 0); see probe-coverage.log); it does not count as covering the change
 
 ## All reports
 
@@ -33,5 +34,6 @@
 | COULD NOT VERIFY | prettytable/prettytable#613: Document how to place a divider above a row | Not verified: no AI-written probe ran any changed line, so the change itself was not exercised by a probe; docstring-only change (AST equal after blanking docstrings); behaviour claims hold by construction | [PDF](prettytable-613/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15693: [PR #15404/0a323d2d backport][9.2.x] fix: resolve cache_dir and guard --cache-clear | Tests produced no results on both sides (collection failed; see pytest logs); probe: 1 observation(s) ignored as noise (they change between runs of the same side); probe: claim(s) C5 proven | [PDF](pytest-15693/REPORT.pdf) |
 | COULD NOT VERIFY | pytest-dev/pytest#15694: Reject an unset pytester_example_dir in copy_example | Tests produced no results on both sides (collection failed; see pytest logs) | [PDF](pytest-15694/REPORT.pdf) |
+| COULD NOT VERIFY | pytest-dev/pytest#15696: Capture parametrized fixture finalizer output with its test | Tests produced no results on both sides (collection failed; see pytest logs); probe model-probe1-rewrite has no measured line coverage (coverage produced no data (exit 0); see probe-coverage.log); it does not count as covering the change | [PDF](pytest-15696/REPORT.pdf) |
 | VERIFIED | mahmoud/boltons#914: urlutils: reject ports outside 0-65535 | 1 test(s) fail on main and pass on the PR; 173 test(s) ran on main, 173 on the PR; 0 new test(s) pass, 172 unchanged; probe: 3 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c1.port_0 (C1); c1.port_65535 (C1); c1.port_none (C1); probe: claim(s) C1, C3 proven | [PDF](boltons-914/REPORT.pdf) |
 | VERIFIED | mahmoud/boltons#915: Preserve frozen complement keys during in-place union | 1 test(s) fail on main and pass on the PR; 29 test(s) ran on main, 31 on the PR; 2 new test(s) pass, 28 unchanged; probe: 6 observation(s) shown as advisory only (the probe input may not reach the changed code; the tests already prove the change): c4.test1 (C4); c4.test2 (C4); c4.test3 (C4); c4.test4 (C4) (+2 more); probe: claim(s) C2 proven | [PDF](boltons-915/REPORT.pdf) |

@@ -1,0 +1,2533 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-pytest-dev-pytest-15696-e40f17a9ecd5-2026-12-22",
+ "date_ist": "2026-12-22 11:26 IST",
+ "run_date": "2026-12-22",
+ "who": "ops/daily_run.py",
+ "repo": "pytest-dev/pytest",
+ "library": "pytest",
+ "pr": {
+  "repo": "pytest-dev/pytest",
+  "number": 15696,
+  "url": "https://github.com/pytest-dev/pytest/pull/15696",
+  "title": "Capture parametrized fixture finalizer output with its test",
+  "base_sha": "0a323d2d6a3e528c57919747cb2332417612b4d8",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "e40f17a9ecd5f6b434a15fc0550a0306a8e9cc6c",
+  "merge_commit": "4f7be0439872aeb023057d4d635b00dd8697e66f",
+  "tested_main_sha": "0a323d2d6a3e528c57919747cb2332417612b4d8",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "SemTiOne",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-22T05:15:58Z",
+ "updated_at_ist": "2026-12-22 10:45 IST",
+ "ci_state": "passing",
+ "ci_detail": "35 check runs completed without failure",
+ "tested_at_ist": "2026-12-22 11:26 IST",
+ "files": {
+  "all": [
+   "changelog/440.bugfix.rst",
+   "src/_pytest/fixtures.py",
+   "testing/test_capture.py"
+  ],
+  "package_py": [
+   "src/_pytest/fixtures.py"
+  ],
+  "compiled": [],
+  "other": [
+   "changelog/440.bugfix.rst",
+   "testing/test_capture.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 0,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: testing/test_capture.py, testing/python/fixtures.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 0,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 3,
+   "seconds": 2.2,
+   "pytest_summary": "INTERNALERROR> The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" s",
+   "junit": false
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 0,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 3,
+   "seconds": 2.1,
+   "pytest_summary": "INTERNALERROR> The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" s",
+   "junit": false
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 0,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 3,
+   "seconds": 2.0,
+   "pytest_summary": "INTERNALERROR> The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" s",
+   "junit": false
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 0,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 3,
+   "seconds": 2.1,
+   "pytest_summary": "INTERNALERROR> The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" s",
+   "junit": false
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 0,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 3,
+   "seconds": 2.1,
+   "pytest_summary": "INTERNALERROR> The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" s",
+   "junit": false
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 0,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 3,
+   "seconds": 2.1,
+   "pytest_summary": "INTERNALERROR> The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" s",
+   "junit": false
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "pytest-15696/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "not measured",
+  "why": "coverage has not been run for this check"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "e40f17a9ecd5f6b434a15fc0550a0306a8e9cc6c",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 7.4 GB (of 15.6 GB).",
+   "Setup check: free disk 80.6 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: pytest python setup install instructions https://github.com/pytest-dev/pytest site:github.com/pytest-dev/pytest",
+   "Query: pytest python documentation install https://github.com/pytest-dev/pytest site:github.com/pytest-dev/pytest",
+   "Query: pytest python install requirements https://pypi.org/project/pytest/ https://github.com/pytest-dev/pytest site:pypi.org",
+   "Source: pytest/doc/en/getting-started.rst at main \u00b7 pytest-dev/pytest \u00b7 GitHub \u2014 https://github.com/pytest-dev/pytest/blob/main/doc/en/getting-started.rst",
+   "Source: pytest/doc/en/getting-started.rst at main \u00b7 pytest-dev/pytest \u00b7 GitHub \u2014 https://github.com/pytest-dev/pytest/blob/main/doc/en/getting-started.rst?plain=true",
+   "Source: pytest/doc/en/getting-started.rst at main \u00b7 pytest-dev/pytest \u00b7 GitHub \u2014 https://github.com/pytest-dev/pytest/blob/master/doc/en/getting-started.rst",
+   "Source: pytest-requires \u00b7 PyPI \u2014 https://pypi.org/project/pytest-requires/",
+   "Source: distutils-pytest \u00b7 PyPI \u2014 https://pypi.org/project/distutils-pytest/",
+   "Source: pytest-testrail \u00b7 PyPI \u2014 https://pypi.org/project/pytest-testrail/",
+   "Source: pytest/doc/en/explanation/goodpractices.rst at main \u00b7 pytest-dev/pytest \u00b7 GitHub \u2014 https://github.com/pytest-dev/pytest/blob/main/doc/en/explanation/goodpractices.rst",
+   "Source: ModuleNotFoundError: No module named 'xxx' \u00b7 Issue #2287 \u00b7 pytest-dev/pytest \u00b7 GitHub \u2014 https://github.com/pytest-dev/pytest/issues/2287",
+   "Source: GitHub - pytest-dev/pytest: The pytest framework makes it easy to write small tests, yet scales to support complex functional testing \u00b7 GitHub \u2014 https://github.com/pytest-dev/pytest",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: colorama is noted, installed with the project.",
+   "Setup plan: exceptiongroup is noted, installed with the project.",
+   "Setup plan: iniconfig is noted, installed with the project.",
+   "Setup plan: packaging is noted, installed with the project.",
+   "Setup plan: pluggy is noted, installed with the project.",
+   "Setup plan: pygments is noted, installed with the project.",
+   "Setup plan: tomli is noted, installed with the project.",
+   "Setup plan: install argcomplete (listed in the dev extra) on main and pr.",
+   "Setup plan: install asynctest; python_version<'3.11' (listed in the dev extra) on main and pr.",
+   "Setup plan: install attrs>=23.1 (listed in the dev extra) on main and pr.",
+   "Setup plan: install coverage>=7.5 (listed in the dev extra) on main and pr.",
+   "Setup plan: install hypothesis>=6.75 (listed in the dev extra) on main and pr.",
+   "Setup plan: install mock; python_version<'3.16' (listed in the dev extra) on main and pr.",
+   "Setup plan: install numpy>=1.26 (listed in the dev extra) on main and pr.",
+   "Setup plan: install pexpect>=4.9 (listed in the dev extra) on main and pr.",
+   "Setup plan: install pytest-xdist>=3.5 (listed in the dev extra) on main and pr.",
+   "Setup plan: install pyyaml (listed in the dev extra) on main and pr.",
+   "Setup plan: install requests (listed in the dev extra) on main and pr.",
+   "Setup plan: install setuptools (listed in the dev extra) on main and pr.",
+   "Setup plan: install xmlschema (listed in the dev extra) on main and pr.",
+   "Setup plan: install anyio[trio]==4.16.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install django==6.1.4 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-asyncio==1.5.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-bdd==9.0.1 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-cov==7.1.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-django==4.14.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-flakes==4.0.5 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-html==4.2.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-mock==3.17.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-rerunfailures==16.7 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-sugar==1.1.1 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-trio==0.8.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-twisted==1.14.3 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install twisted==26.10.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pytest-xvfb==3.1.1 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pygments-pytest>=2.5.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install sphinx-removed-in>=0.2.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install sphinx>=9 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install sphinxcontrib-trio>=1.2.0 (listed in requirements.txt) on main and pr.",
+   "Setup plan: install sphinxcontrib-svg2pdfconverter (listed in requirements.txt) on main and pr.",
+   "Setup plan: install furo (listed in requirements.txt) on main and pr.",
+   "Setup plan: install sphinxcontrib-towncrier (listed in requirements.txt) on main and pr.",
+   "Setup plan: install sphinx-issues (listed in requirements.txt) on main and pr.",
+   "Setup plan: install sphinx-inline-tabs (listed in requirements.txt) on main and pr.",
+   "Setup plan: install pre-commit>=4 (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install regendoc>=0.8.1 (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install pyinstaller (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install towncrier (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install pypandoc_binary (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install tabulate[widechars] (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install tqdm (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install requests-cache (listed in tox.ini deps) on main and pr.",
+   "Setup plan: install platformdirs (listed in tox.ini deps) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.10",
+   "Setup plan: refused py: its PyPI page does not link to this GitHub repository",
+   "Setup plan: refused distutils-pytest: its PyPI page does not link to this GitHub repository",
+   "Installed argcomplete 3.9.3 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed asynctest  from pyproject (listed in the dev extra) on main and pr.",
+   "Installed attrs 26.1.0 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed coverage 7.18.0 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed hypothesis 6.177.1 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed mock 5.2.0 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed numpy 2.5.5 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed pexpect 4.9.0 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed pytest-xdist 3.9.0 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed pyyaml 6.0.5 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed requests 2.34.2 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed setuptools 84.2.1 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed xmlschema 4.3.2 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed anyio 4.16.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed django 6.1.4 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-asyncio 1.5.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-bdd 9.0.1 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-cov 7.1.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-django 4.14.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-flakes 4.0.5 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-html 4.2.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-mock 3.17.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-rerunfailures 16.7 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-sugar 1.1.1 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-trio 0.8.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-twisted 1.14.3 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed twisted 26.10.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pytest-xvfb 3.1.1 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pygments-pytest 2.5.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed sphinx-removed-in 0.2.3 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed sphinx 9.1.1 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed sphinxcontrib-trio 1.2.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed sphinxcontrib-svg2pdfconverter 2.1.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed furo 2025.12.19 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed sphinxcontrib-towncrier 0.5.0a0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed sphinx-issues 6.0.0 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed sphinx-inline-tabs 2025.12.21.14 from requirements.txt (listed in requirements.txt) on main and pr.",
+   "Installed pre-commit 4.7.0 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed regendoc 0.9.0 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed pyinstaller 6.22.3 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed towncrier 26.9.0 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed pypandoc_binary 1.17 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed tabulate 0.10.0 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed tqdm 4.70.2 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed requests-cache 1.4.0 from tox.ini (listed in tox.ini deps) on main and pr.",
+   "Installed platformdirs 4.16.0 from tox.ini (listed in tox.ini deps) on main and pr."
+  ],
+  "install_docs": [
+   "CONTRIBUTING.rst",
+   "pyproject.toml",
+   "README.rst",
+   "tox.ini",
+   "changelog/README.rst",
+   ".github/workflows/update-plugin-list.yml",
+   ".github/workflows/doc-check-links.yml",
+   ".github/workflows/deploy.yml",
+   ".github/workflows/prepare-release-pr.yml",
+   ".github/workflows/test.yml",
+   ".github/workflows/stale.yml"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "colorama>=0.4; sys_platform=='win32'",
+     "name": "colorama",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "exceptiongroup>=1; python_version<'3.11'",
+     "name": "exceptiongroup",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "iniconfig>=2",
+     "name": "iniconfig",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "packaging>=24",
+     "name": "packaging",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pluggy>=1.6,<2",
+     "name": "pluggy",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pygments>=2.15",
+     "name": "pygments",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "tomli>=2; python_version<'3.11'",
+     "name": "tomli",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "argcomplete",
+     "name": "argcomplete",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "asynctest; python_version<'3.11'",
+     "name": "asynctest",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "attrs>=23.1",
+     "name": "attrs",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "coverage>=7.5",
+     "name": "coverage",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "hypothesis>=6.75",
+     "name": "hypothesis",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "mock; python_version<'3.16'",
+     "name": "mock",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "numpy>=1.26",
+     "name": "numpy",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pexpect>=4.9",
+     "name": "pexpect",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-xdist>=3.5",
+     "name": "pytest-xdist",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pyyaml",
+     "name": "pyyaml",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "requests",
+     "name": "requests",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "setuptools",
+     "name": "setuptools",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "xmlschema",
+     "name": "xmlschema",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "anyio[trio]==4.16.0",
+     "name": "anyio",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "django==6.1.4",
+     "name": "django",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-asyncio==1.5.0",
+     "name": "pytest-asyncio",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-bdd==9.0.1",
+     "name": "pytest-bdd",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-cov==7.1.0",
+     "name": "pytest-cov",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-django==4.14.0",
+     "name": "pytest-django",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-flakes==4.0.5",
+     "name": "pytest-flakes",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-html==4.2.0",
+     "name": "pytest-html",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-mock==3.17.0",
+     "name": "pytest-mock",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-rerunfailures==16.7",
+     "name": "pytest-rerunfailures",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-sugar==1.1.1",
+     "name": "pytest-sugar",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-trio==0.8.0",
+     "name": "pytest-trio",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-twisted==1.14.3",
+     "name": "pytest-twisted",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "twisted==26.10.0",
+     "name": "twisted",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-xvfb==3.1.1",
+     "name": "pytest-xvfb",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pygments-pytest>=2.5.0",
+     "name": "pygments-pytest",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "sphinx-removed-in>=0.2.0",
+     "name": "sphinx-removed-in",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "sphinx>=9",
+     "name": "sphinx",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "sphinxcontrib-trio>=1.2.0",
+     "name": "sphinxcontrib-trio",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "sphinxcontrib-svg2pdfconverter",
+     "name": "sphinxcontrib-svg2pdfconverter",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "furo",
+     "name": "furo",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "sphinxcontrib-towncrier",
+     "name": "sphinxcontrib-towncrier",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "sphinx-issues",
+     "name": "sphinx-issues",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "sphinx-inline-tabs",
+     "name": "sphinx-inline-tabs",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements.txt",
+     "reason": "listed in requirements.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pre-commit>=4",
+     "name": "pre-commit",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "regendoc>=0.8.1",
+     "name": "regendoc",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pyinstaller",
+     "name": "pyinstaller",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "towncrier",
+     "name": "towncrier",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pypandoc_binary",
+     "name": "pypandoc_binary",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "tabulate[widechars]",
+     "name": "tabulate",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "tqdm",
+     "name": "tqdm",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "requests-cache",
+     "name": "requests-cache",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "platformdirs",
+     "name": "platformdirs",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "argcomplete",
+    "asynctest; python_version<'3.11'",
+    "attrs>=23.1",
+    "coverage>=7.5",
+    "hypothesis>=6.75",
+    "mock; python_version<'3.16'",
+    "numpy>=1.26",
+    "pexpect>=4.9",
+    "pytest-xdist>=3.5",
+    "pyyaml",
+    "requests",
+    "setuptools",
+    "xmlschema",
+    "anyio[trio]==4.16.0",
+    "django==6.1.4",
+    "pytest-asyncio==1.5.0",
+    "pytest-bdd==9.0.1",
+    "pytest-cov==7.1.0",
+    "pytest-django==4.14.0",
+    "pytest-flakes==4.0.5",
+    "pytest-html==4.2.0",
+    "pytest-mock==3.17.0",
+    "pytest-rerunfailures==16.7",
+    "pytest-sugar==1.1.1",
+    "pytest-trio==0.8.0",
+    "pytest-twisted==1.14.3",
+    "twisted==26.10.0",
+    "pytest-xvfb==3.1.1",
+    "pygments-pytest>=2.5.0",
+    "sphinx-removed-in>=0.2.0",
+    "sphinx>=9",
+    "sphinxcontrib-trio>=1.2.0",
+    "sphinxcontrib-svg2pdfconverter",
+    "furo",
+    "sphinxcontrib-towncrier",
+    "sphinx-issues",
+    "sphinx-inline-tabs",
+    "pre-commit>=4",
+    "regendoc>=0.8.1",
+    "pyinstaller",
+    "towncrier",
+    "pypandoc_binary",
+    "tabulate[widechars]",
+    "tqdm",
+    "requests-cache",
+    "platformdirs"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.10"
+   },
+   "system": [],
+   "refused": [
+    {
+     "name": "py",
+     "reason": "its PyPI page does not link to this GitHub repository"
+    },
+    {
+     "name": "distutils-pytest",
+     "reason": "its PyPI page does not link to this GitHub repository"
+    }
+   ],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 53 setup item(s) in the project's files and the web lookup. Refused: py (its PyPI page does not link to this GitHub repository), distutils-pytest (its PyPI page does not link to this GitHub repository).",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.10",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: argcomplete, asynctest; python_version<'3.11', attrs>=23.1, coverage>=7.5, hypothesis>=6.75, mock; python_version<'3.16', numpy>=1.26, pexpect>=4.9, pytest-xdist>=3.5, pyyaml, requests, setuptools. 7 more come with the project install."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 46
+  },
+  "installs": [
+   {
+    "package": "argcomplete",
+    "requirement": "argcomplete",
+    "version": "3.9.3",
+    "versions": {
+     "main": "3.9.3",
+     "pr": "3.9.3"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "asynctest",
+    "requirement": "asynctest; python_version<'3.11'",
+    "version": "",
+    "versions": {
+     "main": "",
+     "pr": ""
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "attrs",
+    "requirement": "attrs>=23.1",
+    "version": "26.1.0",
+    "versions": {
+     "main": "26.1.0",
+     "pr": "26.1.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "coverage",
+    "requirement": "coverage>=7.5",
+    "version": "7.18.0",
+    "versions": {
+     "main": "7.18.0",
+     "pr": "7.18.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "hypothesis",
+    "requirement": "hypothesis>=6.75",
+    "version": "6.177.1",
+    "versions": {
+     "main": "6.177.1",
+     "pr": "6.177.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "mock",
+    "requirement": "mock; python_version<'3.16'",
+    "version": "5.2.0",
+    "versions": {
+     "main": "5.2.0",
+     "pr": "5.2.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "numpy",
+    "requirement": "numpy>=1.26",
+    "version": "2.5.5",
+    "versions": {
+     "main": "2.5.5",
+     "pr": "2.5.5"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pexpect",
+    "requirement": "pexpect>=4.9",
+    "version": "4.9.0",
+    "versions": {
+     "main": "4.9.0",
+     "pr": "4.9.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-xdist",
+    "requirement": "pytest-xdist>=3.5",
+    "version": "3.9.0",
+    "versions": {
+     "main": "3.9.0",
+     "pr": "3.9.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pyyaml",
+    "requirement": "pyyaml",
+    "version": "6.0.5",
+    "versions": {
+     "main": "6.0.5",
+     "pr": "6.0.5"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "requests",
+    "requirement": "requests",
+    "version": "2.34.2",
+    "versions": {
+     "main": "2.34.2",
+     "pr": "2.34.2"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "setuptools",
+    "requirement": "setuptools",
+    "version": "84.2.1",
+    "versions": {
+     "main": "84.2.1",
+     "pr": "84.2.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "xmlschema",
+    "requirement": "xmlschema",
+    "version": "4.3.2",
+    "versions": {
+     "main": "4.3.2",
+     "pr": "4.3.2"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "anyio",
+    "requirement": "anyio[trio]==4.16.0",
+    "version": "4.16.0",
+    "versions": {
+     "main": "4.16.0",
+     "pr": "4.16.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "django",
+    "requirement": "django==6.1.4",
+    "version": "6.1.4",
+    "versions": {
+     "main": "6.1.4",
+     "pr": "6.1.4"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-asyncio",
+    "requirement": "pytest-asyncio==1.5.0",
+    "version": "1.5.0",
+    "versions": {
+     "main": "1.5.0",
+     "pr": "1.5.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-bdd",
+    "requirement": "pytest-bdd==9.0.1",
+    "version": "9.0.1",
+    "versions": {
+     "main": "9.0.1",
+     "pr": "9.0.1"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-cov",
+    "requirement": "pytest-cov==7.1.0",
+    "version": "7.1.0",
+    "versions": {
+     "main": "7.1.0",
+     "pr": "7.1.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-django",
+    "requirement": "pytest-django==4.14.0",
+    "version": "4.14.0",
+    "versions": {
+     "main": "4.14.0",
+     "pr": "4.14.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-flakes",
+    "requirement": "pytest-flakes==4.0.5",
+    "version": "4.0.5",
+    "versions": {
+     "main": "4.0.5",
+     "pr": "4.0.5"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-html",
+    "requirement": "pytest-html==4.2.0",
+    "version": "4.2.0",
+    "versions": {
+     "main": "4.2.0",
+     "pr": "4.2.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-mock",
+    "requirement": "pytest-mock==3.17.0",
+    "version": "3.17.0",
+    "versions": {
+     "main": "3.17.0",
+     "pr": "3.17.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-rerunfailures",
+    "requirement": "pytest-rerunfailures==16.7",
+    "version": "16.7",
+    "versions": {
+     "main": "16.7",
+     "pr": "16.7"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-sugar",
+    "requirement": "pytest-sugar==1.1.1",
+    "version": "1.1.1",
+    "versions": {
+     "main": "1.1.1",
+     "pr": "1.1.1"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-trio",
+    "requirement": "pytest-trio==0.8.0",
+    "version": "0.8.0",
+    "versions": {
+     "main": "0.8.0",
+     "pr": "0.8.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-twisted",
+    "requirement": "pytest-twisted==1.14.3",
+    "version": "1.14.3",
+    "versions": {
+     "main": "1.14.3",
+     "pr": "1.14.3"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "twisted",
+    "requirement": "twisted==26.10.0",
+    "version": "26.10.0",
+    "versions": {
+     "main": "26.10.0",
+     "pr": "26.10.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-xvfb",
+    "requirement": "pytest-xvfb==3.1.1",
+    "version": "3.1.1",
+    "versions": {
+     "main": "3.1.1",
+     "pr": "3.1.1"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pygments-pytest",
+    "requirement": "pygments-pytest>=2.5.0",
+    "version": "2.5.0",
+    "versions": {
+     "main": "2.5.0",
+     "pr": "2.5.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "sphinx-removed-in",
+    "requirement": "sphinx-removed-in>=0.2.0",
+    "version": "0.2.3",
+    "versions": {
+     "main": "0.2.3",
+     "pr": "0.2.3"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "sphinx",
+    "requirement": "sphinx>=9",
+    "version": "9.1.1",
+    "versions": {
+     "main": "9.1.1",
+     "pr": "9.1.1"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "sphinxcontrib-trio",
+    "requirement": "sphinxcontrib-trio>=1.2.0",
+    "version": "1.2.0",
+    "versions": {
+     "main": "1.2.0",
+     "pr": "1.2.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "sphinxcontrib-svg2pdfconverter",
+    "requirement": "sphinxcontrib-svg2pdfconverter",
+    "version": "2.1.0",
+    "versions": {
+     "main": "2.1.0",
+     "pr": "2.1.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "furo",
+    "requirement": "furo",
+    "version": "2025.12.19",
+    "versions": {
+     "main": "2025.12.19",
+     "pr": "2025.12.19"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "sphinxcontrib-towncrier",
+    "requirement": "sphinxcontrib-towncrier",
+    "version": "0.5.0a0",
+    "versions": {
+     "main": "0.5.0a0",
+     "pr": "0.5.0a0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "sphinx-issues",
+    "requirement": "sphinx-issues",
+    "version": "6.0.0",
+    "versions": {
+     "main": "6.0.0",
+     "pr": "6.0.0"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "sphinx-inline-tabs",
+    "requirement": "sphinx-inline-tabs",
+    "version": "2025.12.21.14",
+    "versions": {
+     "main": "2025.12.21.14",
+     "pr": "2025.12.21.14"
+    },
+    "source": "requirements.txt",
+    "reason": "listed in requirements.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pre-commit",
+    "requirement": "pre-commit>=4",
+    "version": "4.7.0",
+    "versions": {
+     "main": "4.7.0",
+     "pr": "4.7.0"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "regendoc",
+    "requirement": "regendoc>=0.8.1",
+    "version": "0.9.0",
+    "versions": {
+     "main": "0.9.0",
+     "pr": "0.9.0"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pyinstaller",
+    "requirement": "pyinstaller",
+    "version": "6.22.3",
+    "versions": {
+     "main": "6.22.3",
+     "pr": "6.22.3"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "towncrier",
+    "requirement": "towncrier",
+    "version": "26.9.0",
+    "versions": {
+     "main": "26.9.0",
+     "pr": "26.9.0"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pypandoc_binary",
+    "requirement": "pypandoc_binary",
+    "version": "1.17",
+    "versions": {
+     "main": "1.17",
+     "pr": "1.17"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "tabulate",
+    "requirement": "tabulate[widechars]",
+    "version": "0.10.0",
+    "versions": {
+     "main": "0.10.0",
+     "pr": "0.10.0"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "tqdm",
+    "requirement": "tqdm",
+    "version": "4.70.2",
+    "versions": {
+     "main": "4.70.2",
+     "pr": "4.70.2"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "requests-cache",
+    "requirement": "requests-cache",
+    "version": "1.4.0",
+    "versions": {
+     "main": "1.4.0",
+     "pr": "1.4.0"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "platformdirs",
+    "requirement": "platformdirs",
+    "version": "4.16.0",
+    "versions": {
+     "main": "4.16.0",
+     "pr": "4.16.0"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "0a323d2d6a3e528c57919747cb2332417612b4d8",
+  "pr_sha": "4f7be0439872aeb023057d4d635b00dd8697e66f",
+  "merge_commit": "4f7be0439872aeb023057d4d635b00dd8697e66f",
+  "merge_parents": [
+   "0a323d2d6a3e528c57919747cb2332417612b4d8",
+   "e40f17a9ecd5f6b434a15fc0550a0306a8e9cc6c"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ 0a323d2d6a3e (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit 4f7be0439872 (refs/pull/15696/merge) of head e40f17a9ecd5"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "Before this PR, `A finalizer` appears in `test_me[B]`'s setup output and `B finalizer` appears in `test_me[C]`'s setup output. `C finalizer` stays under `test_me[C]`.",
+    "source_quote": "Before this PR, `A finalizer` appears in `test_me[B]`'s setup output and `B finalizer` appears in `test_me[C]`'s setup output. `C finalizer` stays under `test_me[C]`.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C2",
+    "text": "After this PR, `test_me[A]`: `A setup`, `A test`, `A finalizer`.",
+    "source_quote": "- `test_me[A]`: `A setup`, `A test`, `A finalizer`",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C3",
+    "text": "After this PR, `test_me[B]`: `B setup`, `B test`, `B finalizer`.",
+    "source_quote": "- `test_me[B]`: `B setup`, `B test`, `B finalizer`",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C4",
+    "text": "After this PR, `test_me[C]`: `C setup`, `C test`, `C finalizer`.",
+    "source_quote": "- `test_me[C]`: `C setup`, `C test`, `C finalizer`",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [],
+  "diff_targets": [],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe1.py",
+    "source": "model",
+    "sha256": "5b0750a857324d28cdaab0493ba3030024fad91bce20e958fe0e68d1865313a6",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-22T05:57:47.376299+00:00",
+    "inputs_sha256": "461d3c156a3806ca2682872ebe44788a42b02185aa86184ab7d8c6cdca5b441b",
+    "inputs": {
+     "title_chars": 59,
+     "body_chars": 1067,
+     "base_files": {
+      "src/_pytest/fixtures.py": "ff306702dbeb162407fd578bf74a2344ee569cbeff94370b031300c913713652"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [
+  "argcomplete",
+  "asynctest",
+  "attrs",
+  "coverage",
+  "hypothesis",
+  "mock",
+  "numpy",
+  "pexpect",
+  "pytest-xdist",
+  "pyyaml",
+  "requests",
+  "setuptools",
+  "xmlschema",
+  "pytest-xdist>=3.5"
+ ],
+ "pr_side_started_at": "2026-12-22T05:57:47.663517+00:00",
+ "test_targets": {
+  "main": [
+   "testing/test_capture.py",
+   "testing/python/fixtures.py"
+  ],
+  "pr": [
+   "testing/test_capture.py",
+   "testing/python/fixtures.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "pytest",
+   "expected": "0a323d2d6a3e528c57919747cb2332417612b4d8",
+   "installed": "0a323d2d6a3e528c57919747cb2332417612b4d8",
+   "ok": true
+  },
+  "pr": {
+   "dist": "pytest",
+   "expected": "4f7be0439872aeb023057d4d635b00dd8697e66f",
+   "installed": "4f7be0439872aeb023057d4d635b00dd8697e66f",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-xdist>=3.5"
+  ],
+  "installed": true
+ },
+ "plugin_retry": {
+  "detection_fired": true,
+  "kind": "startup",
+  "plugins": [
+   "asyncio"
+  ],
+  "plugin_list_read": true,
+  "plugin_list_why": "",
+  "flags": "-p no:asyncio",
+  "outcome": "failed again",
+  "main_error": "pytest.PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.",
+  "pr_error": "pytest.PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset."
+ },
+ "collection_plugin_note": "Setup: detection fired. Pytest stopped at startup the same way on both sides. Plugin chosen: asyncio. The installed pytest plugin list was read. Retry flags: -p no:asyncio. Outcome: failed again. Main: pytest.PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.. PR: pytest.PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.. The first result was kept. This does not change how the verdict is chosen.",
+ "base_head_sha": "0a323d2d6a3e528c57919747cb2332417612b4d8",
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-probe1-rewrite",
+    "source": "model",
+    "path": "model-probes/model-probe1-rewrite.py",
+    "sha256": "b34ad7fd3d271ad8fe4aef573afd441777c81a6b6213dc3c10c3c455dba914f4",
+    "target": "pytest-dev/pytest#15696",
+    "about": "Capture parametrized fixture finalizer output with its test",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": "Before this PR, `A finalizer` appears in `test_me[B]`'s setup output and `B finalizer` appears in `test_me[C]`'s setup output. `C finalizer` stays under `test_me[C]`.",
+      "covers": [
+       "c1.*"
+      ],
+      "expect": "same"
+     },
+     {
+      "id": "C2",
+      "source": "PR description",
+      "text": "After this PR, `test_me[A]`: `A setup`, `A test`, `A finalizer`.",
+      "covers": [
+       "c2.*"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "After this PR, `test_me[B]`: `B setup`, `B test`, `B finalizer`.",
+      "covers": [
+       "c3.*"
+      ],
+      "expect": "differs"
+     },
+     {
+      "id": "C4",
+      "source": "PR description",
+      "text": "After this PR, `test_me[C]`: `C setup`, `C test`, `C finalizer`.",
+      "covers": [
+       "c4.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 2.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 2.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 2.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 2.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 2.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 2.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe1-rewrite-main-1.jsonl",
+      "probe-model-probe1-rewrite-main-2.jsonl",
+      "probe-model-probe1-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe1-rewrite-pr-1.jsonl",
+      "probe-model-probe1-rewrite-pr-2.jsonl",
+      "probe-model-probe1-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c1.a_finalizer_after_a_test": false,
+       "c1.b_finalizer_after_b_test": false,
+       "c1.c_finalizer_after_c_test": false,
+       "c2_a_block_has_setup_test_finalizer_in_order": false,
+       "c3_b_block_has_setup_test_finalizer_in_order": false,
+       "c4_c_block_has_setup_test_finalizer_in_order": false
+      },
+      {
+       "c1.a_finalizer_after_a_test": false,
+       "c1.b_finalizer_after_b_test": false,
+       "c1.c_finalizer_after_c_test": false,
+       "c2_a_block_has_setup_test_finalizer_in_order": false,
+       "c3_b_block_has_setup_test_finalizer_in_order": false,
+       "c4_c_block_has_setup_test_finalizer_in_order": false
+      },
+      {
+       "c1.a_finalizer_after_a_test": false,
+       "c1.b_finalizer_after_b_test": false,
+       "c1.c_finalizer_after_c_test": false,
+       "c2_a_block_has_setup_test_finalizer_in_order": false,
+       "c3_b_block_has_setup_test_finalizer_in_order": false,
+       "c4_c_block_has_setup_test_finalizer_in_order": false
+      }
+     ],
+     "pr": [
+      {
+       "c1.a_finalizer_after_a_test": false,
+       "c1.b_finalizer_after_b_test": false,
+       "c1.c_finalizer_after_c_test": false,
+       "c2_a_block_has_setup_test_finalizer_in_order": false,
+       "c3_b_block_has_setup_test_finalizer_in_order": false,
+       "c4_c_block_has_setup_test_finalizer_in_order": false
+      },
+      {
+       "c1.a_finalizer_after_a_test": false,
+       "c1.b_finalizer_after_b_test": false,
+       "c1.c_finalizer_after_c_test": false,
+       "c2_a_block_has_setup_test_finalizer_in_order": false,
+       "c3_b_block_has_setup_test_finalizer_in_order": false,
+       "c4_c_block_has_setup_test_finalizer_in_order": false
+      },
+      {
+       "c1.a_finalizer_after_a_test": false,
+       "c1.b_finalizer_after_b_test": false,
+       "c1.c_finalizer_after_c_test": false,
+       "c2_a_block_has_setup_test_finalizer_in_order": false,
+       "c3_b_block_has_setup_test_finalizer_in_order": false,
+       "c4_c_block_has_setup_test_finalizer_in_order": false
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c1.a_finalizer_after_a_test",
+      "state": "same",
+      "label": "proven",
+      "claim": "C1",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.a_finalizer_after_a_test\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.a_finalizer_after_a_test\""
+       }
+      }
+     },
+     {
+      "name": "c1.b_finalizer_after_b_test",
+      "state": "same",
+      "label": "proven",
+      "claim": "C1",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-rewrite-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.b_finalizer_after_b_test\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-rewrite-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.b_finalizer_after_b_test\""
+       }
+      }
+     },
+     {
+      "name": "c1.c_finalizer_after_c_test",
+      "state": "same",
+      "label": "proven",
+      "claim": "C1",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-rewrite-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c1.c_finalizer_after_c_test\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-rewrite-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c1.c_finalizer_after_c_test\""
+       }
+      }
+     },
+     {
+      "name": "c2_a_block_has_setup_test_finalizer_in_order",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-rewrite-main-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c2_a_block_has_setup_test_finalizer_in_order\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-rewrite-pr-1.jsonl",
+        "line": 4,
+        "quote": "\"observation\": \"c2_a_block_has_setup_test_finalizer_in_order\""
+       }
+      }
+     },
+     {
+      "name": "c3_b_block_has_setup_test_finalizer_in_order",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-rewrite-main-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c3_b_block_has_setup_test_finalizer_in_order\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-rewrite-pr-1.jsonl",
+        "line": 5,
+        "quote": "\"observation\": \"c3_b_block_has_setup_test_finalizer_in_order\""
+       }
+      }
+     },
+     {
+      "name": "c4_c_block_has_setup_test_finalizer_in_order",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-rewrite-main-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4_c_block_has_setup_test_finalizer_in_order\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-rewrite-pr-1.jsonl",
+        "line": 6,
+        "quote": "\"observation\": \"c4_c_block_has_setup_test_finalizer_in_order\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "b34ad7fd3d271ad8fe4aef573afd441777c81a6b6213dc3c10c3c455dba914f4",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-22T05:59:07.311219+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "5b0750a857324d28cdaab0493ba3030024fad91bce20e958fe0e68d1865313a6",
+     "verified": true,
+     "pr_started_at": "2026-12-22T05:59:07.311257+00:00"
+    },
+    "rewrite_of": "model-probe1",
+    "probe_changed_line_coverage": {
+     "status": "not measured",
+     "why": "coverage produced no data (exit 0); see probe-coverage.log",
+     "adequacy": "unmeasured",
+     "note": "probe coverage not measured (coverage produced no data (exit 0); see probe-coverage.log)"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "proven",
+    "proven",
+    "no_difference",
+    "no_difference",
+    "no_difference"
+   ],
+   "flagged": [],
+   "proven_claims": [
+    "C1"
+   ],
+   "reason": "probe: claim(s) C1 proven; probe: 3 other observation(s) identical on both sides",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  },
+  "rewrite": {
+   "before": [
+    {
+     "id": "model-probe1",
+     "source": "model",
+     "path": "model-probes/model-probe1.py",
+     "sha256": "5b0750a857324d28cdaab0493ba3030024fad91bce20e958fe0e68d1865313a6",
+     "target": "pytest-dev/pytest#15696",
+     "about": "Capture parametrized fixture finalizer output with its test",
+     "claims": [
+      {
+       "id": "C1",
+       "source": "PR description",
+       "text": "Before this PR, `A finalizer` appears in `test_me[B]`'s setup output and `B finalizer` appears in `test_me[C]`'s setup output. `C finalizer` stays under `test_me[C]`.",
+       "covers": [
+        "c1.*"
+       ],
+       "expect": "same"
+      },
+      {
+       "id": "C2",
+       "source": "PR description",
+       "text": "After this PR, `test_me[A]`: `A setup`, `A test`, `A finalizer`.",
+       "covers": [
+        "c2.*"
+       ],
+       "expect": "differs"
+      },
+      {
+       "id": "C3",
+       "source": "PR description",
+       "text": "After this PR, `test_me[B]`: `B setup`, `B test`, `B finalizer`.",
+       "covers": [
+        "c3.*"
+       ],
+       "expect": "differs"
+      },
+      {
+       "id": "C4",
+       "source": "PR description",
+       "text": "After this PR, `test_me[C]`: `C setup`, `C test`, `C finalizer`.",
+       "covers": [
+        "c4.*"
+       ],
+       "expect": "differs"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 2.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 2.1,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 2.1,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 2.2,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 2.2,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 2.1,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-probe1-main-1.jsonl",
+       "probe-model-probe1-main-2.jsonl",
+       "probe-model-probe1-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-probe1-pr-1.jsonl",
+       "probe-model-probe1-pr-2.jsonl",
+       "probe-model-probe1-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-probe1-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-probe1-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "5b0750a857324d28cdaab0493ba3030024fad91bce20e958fe0e68d1865313a6",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-22T05:57:47.376299+00:00",
+      "inputs_sha256": "461d3c156a3806ca2682872ebe44788a42b02185aa86184ab7d8c6cdca5b441b",
+      "inputs": {
+       "title_chars": 59,
+       "body_chars": 1067,
+       "base_files": {
+        "src/_pytest/fixtures.py": "ff306702dbeb162407fd578bf74a2344ee569cbeff94370b031300c913713652"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-22T05:57:47.663517+00:00"
+     }
+    }
+   ],
+   "probes": [
+    {
+     "probe": "model-probe1",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 0}",
+     "parse_error": "non-json output: the last line of stdout is not one JSON object",
+     "rejected_probe": "model-probes/model-probe1.rejected.py",
+     "rejected_stdout": [
+      "model-probe1.rejected-main-1.stdout",
+      "model-probe1.rejected-main-2.stdout",
+      "model-probe1.rejected-main-3.stdout",
+      "model-probe1.rejected-pr-1.stdout",
+      "model-probe1.rejected-pr-2.stdout",
+      "model-probe1.rejected-pr-3.stdout"
+     ],
+     "result": "rewritten once for unparsed output"
+    }
+   ]
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "not measured",
+  "side": "main",
+  "probes": {
+   "model-probe1-rewrite": {
+    "status": "not measured",
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": "unmeasured"
+   }
+  },
+  "not_adequate": []
+ },
+ "verdict": "could_not_verify",
+ "reason": "tests produced no results on both sides (collection failed; see pytest logs); probe model-probe1-rewrite has no measured line coverage (coverage produced no data (exit 0); see probe-coverage.log); it does not count as covering the change",
+ "verdict_before_coverage_gate": "could_not_verify",
+ "reason_before_coverage_gate": "tests produced no results on both sides (collection failed; see pytest logs); probe model-probe1-rewrite has no measured line coverage (coverage produced no data (exit 0); see probe-coverage.log); it does not count as covering the change",
+ "changed_lines_total": null,
+ "changed_lines_covered": null,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "lower",
+  "note": "coverage of the changed Python lines was NOT MEASURED (coverage has not been run for this check)",
+  "measurement": "not measured"
+ },
+ "probe_rewrite_cap": {
+  "with_rewrite": "could_not_verify",
+  "without_rewrite": "could_not_verify",
+  "final": "could_not_verify"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "src/_pytest/fixtures.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "changelog/440.bugfix.rst",
+   "testing/test_capture.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 169.4,
+  "tests": 12.6
+ },
+ "cost": {
+  "ai_calls": 3,
+  "failed_ai_calls": 0,
+  "input_tokens": 17782,
+  "output_tokens": 16617,
+  "thinking_tokens": 13431,
+  "cost_usd": 0.02029,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.02029,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 169.4,
+   "tests": 12.6
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.011293,
+  "total_cost_usd": 0.031583,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-22/748f814/pytest-15696"
+ }
+}
