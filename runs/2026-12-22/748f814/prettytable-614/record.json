@@ -1,0 +1,1353 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-prettytable-prettytable-614-600a77286d0e-2026-12-22",
+ "date_ist": "2026-12-22 11:52 IST",
+ "run_date": "2026-12-22",
+ "who": "ops/daily_run.py",
+ "repo": "prettytable/prettytable",
+ "library": "prettytable",
+ "pr": {
+  "repo": "prettytable/prettytable",
+  "number": 614,
+  "url": "https://github.com/prettytable/prettytable/pull/614",
+  "title": "Fix trailing border on multi-line rows with preserve_internal_border",
+  "base_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "600a77286d0ee2cfdf7aa7d132903be6a234b07a",
+  "merge_commit": "a7e38f4baf9f4c8ea4380c03a3bcd875ccc71be1",
+  "tested_main_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "Yahiro025",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-21T21:38:19Z",
+ "updated_at_ist": "2026-12-22 03:08 IST",
+ "ci_state": "passing",
+ "ci_detail": "1 check runs completed without failure",
+ "tested_at_ist": "2026-12-22 11:52 IST",
+ "files": {
+  "all": [
+   "src/prettytable/prettytable.py",
+   "tests/test_prettytable.py"
+  ],
+  "package_py": [
+   "src/prettytable/prettytable.py"
+  ],
+  "compiled": [],
+  "other": [
+   "tests/test_prettytable.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_prettytable.py, tests/test_style.py, tests/test_colortable.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 284,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.8,
+   "pytest_summary": "284 passed in 1.08s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 285,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.7,
+   "pytest_summary": "285 passed in 1.06s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 284,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.8,
+   "pytest_summary": "284 passed in 1.08s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 285,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.8,
+   "pytest_summary": "285 passed in 1.10s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 284,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.8,
+   "pytest_summary": "284 passed in 1.06s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 285,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 1.8,
+   "pytest_summary": "285 passed in 1.12s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "prettytable-614/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 3,
+  "changed_lines_covered": 3,
+  "files": [
+   {
+    "file": "src/prettytable/prettytable.py",
+    "changed_lines_total": 3,
+    "changed_lines_covered": 3
+   }
+  ],
+  "seconds": 3.2,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "600a77286d0ee2cfdf7aa7d132903be6a234b07a",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 10.3 GB (of 15.6 GB).",
+   "Setup check: free disk 80.6 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: prettytable python setup install instructions https://github.com/prettytable/prettytable site:github.com/prettytable/prettytable",
+   "Query: prettytable python documentation install https://github.com/prettytable/prettytable site:github.com/prettytable/prettytable",
+   "Query: prettytable python install requirements https://pypi.org/project/prettytable/ https://github.com/prettytable/prettytable site:pypi.org",
+   "Source: prettytable \u00b7 PyPI \u2014 https://pypi.org/project/prettytable/",
+   "Source: GitHub - prettytable/prettytable: Display tabular data in a visually appealing ASCII table format \u00b7 GitHub \u2014 https://github.com/prettytable/prettytable",
+   "Source: GitHub - prettytable/prettytable at 755cf2ffe9f97962dab730b44b5592c79a76ebac \u00b7 GitHub \u2014 https://github.com/prettytable/prettytable/tree/755cf2ffe9f97962dab730b44b5592c79a76ebac",
+   "Source: Unable to import prettytable \u00b7 Issue #120 \u00b7 prettytable/prettytable \u00b7 GitHub \u2014 https://github.com/prettytable/prettytable/issues/120",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: wcwidth is noted, installed with the project.",
+   "Setup plan: install pytest>=9 (listed in the tests extra) on main and pr.",
+   "Setup plan: install pytest-cov (listed in the tests extra) on main and pr.",
+   "Setup plan: install pytest-lazy-fixtures (listed in the tests extra) on main and pr.",
+   "Setup plan: install mypy==2.4.1 (listed in requirements-mypy.txt) on main and pr.",
+   "Setup plan: install types-colorama (listed in requirements-mypy.txt) on main and pr.",
+   "Setup plan: install prek (listed in tox.ini deps) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.11",
+   "Installed pytest 9.2.0 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed pytest-cov 7.1.0 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed pytest-lazy-fixtures 1.4.1 from pyproject (listed in the tests extra) on main and pr.",
+   "Installed mypy 2.4.1 from requirements-mypy.txt (listed in requirements-mypy.txt) on main and pr.",
+   "Installed types-colorama 0.4.15.20261216 from requirements-mypy.txt (listed in requirements-mypy.txt) on main and pr.",
+   "Installed prek 0.6.2 from tox.ini (listed in tox.ini deps) on main and pr."
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.md",
+   "tox.ini",
+   ".github/workflows/lint.yml",
+   ".github/workflows/release-drafter.yml",
+   ".github/workflows/labels.yml",
+   ".github/workflows/release.yml",
+   ".github/workflows/require-pr-label.yml",
+   ".github/workflows/test.yml"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "wcwidth>=0.3.5",
+     "name": "wcwidth",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest>=9",
+     "name": "pytest",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-cov",
+     "name": "pytest-cov",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-lazy-fixtures",
+     "name": "pytest-lazy-fixtures",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the tests extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "mypy==2.4.1",
+     "name": "mypy",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements-mypy.txt",
+     "reason": "listed in requirements-mypy.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "types-colorama",
+     "name": "types-colorama",
+     "kind": "requirements",
+     "action": "install",
+     "source": "requirements-mypy.txt",
+     "reason": "listed in requirements-mypy.txt",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "prek",
+     "name": "prek",
+     "kind": "requirements",
+     "action": "install",
+     "source": "tox.ini",
+     "reason": "listed in tox.ini deps",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "pytest>=9",
+    "pytest-cov",
+    "pytest-lazy-fixtures",
+    "mypy==2.4.1",
+    "types-colorama",
+    "prek"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.11"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 7 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.11",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: pytest>=9, pytest-cov, pytest-lazy-fixtures, mypy==2.4.1, types-colorama, prek. 1 more come with the project install."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 6
+  },
+  "installs": [
+   {
+    "package": "pytest",
+    "requirement": "pytest>=9",
+    "version": "9.2.0",
+    "versions": {
+     "main": "9.2.0",
+     "pr": "9.2.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-cov",
+    "requirement": "pytest-cov",
+    "version": "7.1.0",
+    "versions": {
+     "main": "7.1.0",
+     "pr": "7.1.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-lazy-fixtures",
+    "requirement": "pytest-lazy-fixtures",
+    "version": "1.4.1",
+    "versions": {
+     "main": "1.4.1",
+     "pr": "1.4.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the tests extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "mypy",
+    "requirement": "mypy==2.4.1",
+    "version": "2.4.1",
+    "versions": {
+     "main": "2.4.1",
+     "pr": "2.4.1"
+    },
+    "source": "requirements-mypy.txt",
+    "reason": "listed in requirements-mypy.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "types-colorama",
+    "requirement": "types-colorama",
+    "version": "0.4.15.20261216",
+    "versions": {
+     "main": "0.4.15.20261216",
+     "pr": "0.4.15.20261216"
+    },
+    "source": "requirements-mypy.txt",
+    "reason": "listed in requirements-mypy.txt",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "prek",
+    "requirement": "prek",
+    "version": "0.6.2",
+    "versions": {
+     "main": "0.6.2",
+     "pr": "0.6.2"
+    },
+    "source": "tox.ini",
+    "reason": "listed in tox.ini deps",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+  "pr_sha": "a7e38f4baf9f4c8ea4380c03a3bcd875ccc71be1",
+  "merge_commit": "a7e38f4baf9f4c8ea4380c03a3bcd875ccc71be1",
+  "merge_parents": [
+   "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+   "600a77286d0ee2cfdf7aa7d132903be6a234b07a"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ a2aae1c13d56 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit a7e38f4baf9f (refs/pull/614/merge) of head 600a77286d0e"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "With border=False, preserve_internal_border=True, rows with a multi-line cell keep a trailing vertical border on every line except the last one.",
+    "source_quote": "`border=False, preserve_internal_border=True`, rows with a multi-line cell keep a trailing vertical border on every line except the last one.",
+    "testable": true,
+    "expect": "same"
+   },
+   {
+    "id": "C2",
+    "text": "After the fix, _stringify_row replaces the last character of each line in the row, not just the final line.",
+    "source_quote": "_stringify_row only replaced the last character of bits[-1], which is the final line of the row. It now does this for each line in the row, as the reporter suggested in the issue.",
+    "testable": true,
+    "expect": "differs",
+    "quote_match": "loose"
+   },
+   {
+    "id": "C3",
+    "text": "The new test renders a table with a two-line cell and checks that no line ends in a border.",
+    "source_quote": "The new test renders a table with a two-line cell and checks that no line ends in a border.",
+    "testable": true,
+    "expect": "differs"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_loose_quote_matches": [
+   {
+    "claim": "C2",
+    "source_quote": "_stringify_row only replaced the last character of bits[-1], which is the final line of the row. It now does this for each line in the row, as the reporter suggested in the issue."
+   }
+  ],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ],
+   "kept_first_answer": "the retry had fewer usable probes"
+  },
+  "model_claims_filled": [
+   {
+    "id": "probe1",
+    "claims": [
+     "C1"
+    ]
+   },
+   {
+    "id": "probe2",
+    "claims": [
+     "C2"
+    ]
+   },
+   {
+    "id": "probe3",
+    "claims": [
+     "C3"
+    ]
+   }
+  ],
+  "diff_targets": [],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe1.py",
+    "source": "model",
+    "sha256": "08b6fa12535795a360e36cacd919959332ea53d385483431c5287b34ba51e940",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-22T06:24:27.210655+00:00",
+    "inputs_sha256": "10ca12074ecdec3e29a48d54d3d807fef923dac5c2f5deb2c60198626cda643c",
+    "inputs": {
+     "title_chars": 68,
+     "body_chars": 487,
+     "base_files": {
+      "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-probe2.py",
+    "source": "model",
+    "sha256": "7b8fd5dae9fa56add434c4b97089d6e6ca1ebb2359c22e1ef04ef2da3723ab51",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-22T06:24:27.210872+00:00",
+    "inputs_sha256": "10ca12074ecdec3e29a48d54d3d807fef923dac5c2f5deb2c60198626cda643c",
+    "inputs": {
+     "title_chars": 68,
+     "body_chars": 487,
+     "base_files": {
+      "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-probe3.py",
+    "source": "model",
+    "sha256": "aab23d4f3bd1dbc1c652608c949f04d7c3b1b93c83bc9cf94e10e0bbfe6806ce",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-22T06:24:27.210981+00:00",
+    "inputs_sha256": "10ca12074ecdec3e29a48d54d3d807fef923dac5c2f5deb2c60198626cda643c",
+    "inputs": {
+     "title_chars": 68,
+     "body_chars": 487,
+     "base_files": {
+      "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [
+  "pytest",
+  "pytest-cov",
+  "pytest-lazy-fixtures"
+ ],
+ "pr_side_started_at": "2026-12-22T06:24:27.501280+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_prettytable.py",
+   "tests/test_style.py",
+   "tests/test_colortable.py"
+  ],
+  "pr": [
+   "tests/test_prettytable.py",
+   "tests/test_style.py",
+   "tests/test_colortable.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "prettytable",
+   "expected": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+   "installed": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+   "ok": true
+  },
+  "pr": {
+   "dist": "prettytable",
+   "expected": "a7e38f4baf9f4c8ea4380c03a3bcd875ccc71be1",
+   "installed": "a7e38f4baf9f4c8ea4380c03a3bcd875ccc71be1",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-lazy-fixtures"
+  ],
+  "installed": true
+ },
+ "base_head_sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+ "comparison": {
+  "same": 284,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.test_prettytable.TestOptionAttribute::test_internal_border_preserved_multiline"
+  ],
+  "new_tests_passing": 0,
+  "new_tests_passing_ids": [],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 285,
+   "pr": 285
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.test_prettytable.TestOptionAttribute::test_internal_border_preserved_multiline": "AssertionError: assert [' Field 1 | ... |    g     '] == [' Field 1 | ... |    g     ']"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-probe1",
+    "source": "model",
+    "path": "model-probes/model-probe1.py",
+    "sha256": "08b6fa12535795a360e36cacd919959332ea53d385483431c5287b34ba51e940",
+    "target": "prettytable/prettytable#614",
+    "about": "Check stripped lines for C1",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": "With border=False, preserve_internal_border=True, rows with a multi-line cell keep a trailing vertical border on every line except the last one.",
+      "covers": [
+       "c1.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe1-main-1.jsonl",
+      "probe-model-probe1-main-2.jsonl",
+      "probe-model-probe1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe1-pr-1.jsonl",
+      "probe-model-probe1-pr-2.jsonl",
+      "probe-model-probe1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c1.stripped_lines": [
+        "line1",
+        "line2 "
+       ]
+      },
+      {
+       "c1.stripped_lines": [
+        "line1",
+        "line2 "
+       ]
+      },
+      {
+       "c1.stripped_lines": [
+        "line1",
+        "line2 "
+       ]
+      }
+     ],
+     "pr": [
+      {
+       "c1.stripped_lines": [
+        "line1 ",
+        "line2 "
+       ]
+      },
+      {
+       "c1.stripped_lines": [
+        "line1 ",
+        "line2 "
+       ]
+      },
+      {
+       "c1.stripped_lines": [
+        "line1 ",
+        "line2 "
+       ]
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c1.stripped_lines",
+      "state": "differs",
+      "label": "false_claim",
+      "claim": "C1",
+      "main": [
+       "line1",
+       "line2 "
+      ],
+      "pr": [
+       "line1 ",
+       "line2 "
+      ],
+      "diffs": [
+       {
+        "field": "",
+        "main": [
+         "line1",
+         "line2 "
+        ],
+        "pr": [
+         "line1 ",
+         "line2 "
+        ]
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.stripped_lines\""
+       },
+       "pr": {
+        "file": "probe-model-probe1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.stripped_lines\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "08b6fa12535795a360e36cacd919959332ea53d385483431c5287b34ba51e940",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-22T06:24:27.210655+00:00",
+     "inputs_sha256": "10ca12074ecdec3e29a48d54d3d807fef923dac5c2f5deb2c60198626cda643c",
+     "inputs": {
+      "title_chars": 68,
+      "body_chars": 487,
+      "base_files": {
+       "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-22T06:24:27.501280+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "src/prettytable/prettytable.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 2 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe1.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-probe2",
+    "source": "model",
+    "path": "model-probes/model-probe2.py",
+    "sha256": "7b8fd5dae9fa56add434c4b97089d6e6ca1ebb2359c22e1ef04ef2da3723ab51",
+    "target": "prettytable/prettytable#614",
+    "about": "Check _stringify_row result for C2",
+    "claims": [
+     {
+      "id": "C2",
+      "source": "PR description",
+      "text": "After the fix, _stringify_row replaces the last character of each line in the row, not just the final line.",
+      "covers": [
+       "c2.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.1,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe2-main-1.jsonl",
+      "probe-model-probe2-main-2.jsonl",
+      "probe-model-probe2-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe2-pr-1.jsonl",
+      "probe-model-probe2-pr-2.jsonl",
+      "probe-model-probe2-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c2.stringify_row_result": "TypeError: PrettyTable._stringify_row() missing 2 required positional arguments: 'options' and 'hrule'"
+      },
+      {
+       "c2.stringify_row_result": "TypeError: PrettyTable._stringify_row() missing 2 required positional arguments: 'options' and 'hrule'"
+      },
+      {
+       "c2.stringify_row_result": "TypeError: PrettyTable._stringify_row() missing 2 required positional arguments: 'options' and 'hrule'"
+      }
+     ],
+     "pr": [
+      {
+       "c2.stringify_row_result": "TypeError: PrettyTable._stringify_row() missing 2 required positional arguments: 'options' and 'hrule'"
+      },
+      {
+       "c2.stringify_row_result": "TypeError: PrettyTable._stringify_row() missing 2 required positional arguments: 'options' and 'hrule'"
+      },
+      {
+       "c2.stringify_row_result": "TypeError: PrettyTable._stringify_row() missing 2 required positional arguments: 'options' and 'hrule'"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c2.stringify_row_result",
+      "state": "same",
+      "label": "not_testable",
+      "claim": "C2",
+      "main": "TypeError: PrettyTable._stringify_row() missing 2 required positional arguments: 'options' and 'hrule'",
+      "pr": "TypeError: PrettyTable._stringify_row() missing 2 required positional arguments: 'options' and 'hrule'",
+      "probe_broken": "the same exception or skip value on both sides: the probe never reached the call",
+      "citations": {
+       "main": {
+        "file": "probe-model-probe2-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2.stringify_row_result\""
+       },
+       "pr": {
+        "file": "probe-model-probe2-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2.stringify_row_result\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "7b8fd5dae9fa56add434c4b97089d6e6ca1ebb2359c22e1ef04ef2da3723ab51",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-22T06:24:27.210872+00:00",
+     "inputs_sha256": "10ca12074ecdec3e29a48d54d3d807fef923dac5c2f5deb2c60198626cda643c",
+     "inputs": {
+      "title_chars": 68,
+      "body_chars": 487,
+      "base_files": {
+       "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-22T06:24:27.501280+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 0,
+     "files": [
+      {
+       "file": "src/prettytable/prettytable.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 0
+      }
+     ],
+     "adequacy": "not_adequate",
+     "note": "uninformative: every observation is probe-broken (the same exception or skip value on both sides); not counted as ran or adequate",
+     "exit": 0,
+     "data": "probe-cov-model-probe2.json"
+    },
+    "status": "uninformative",
+    "uninformative_reason": "uninformative: every observation is probe-broken (the same exception or skip value on both sides)"
+   },
+   {
+    "id": "model-probe3",
+    "source": "model",
+    "path": "model-probes/model-probe3.py",
+    "sha256": "aab23d4f3bd1dbc1c652608c949f04d7c3b1b93c83bc9cf94e10e0bbfe6806ce",
+    "target": "prettytable/prettytable#614",
+    "about": "Check if any line ends with border for C3",
+    "claims": [
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "The new test renders a table with a two-line cell and checks that no line ends in a border.",
+      "covers": [
+       "c3.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe3-main-1.jsonl",
+      "probe-model-probe3-main-2.jsonl",
+      "probe-model-probe3-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe3-pr-1.jsonl",
+      "probe-model-probe3-pr-2.jsonl",
+      "probe-model-probe3-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c3.any_line_ends_with_border": true
+      },
+      {
+       "c3.any_line_ends_with_border": true
+      },
+      {
+       "c3.any_line_ends_with_border": true
+      }
+     ],
+     "pr": [
+      {
+       "c3.any_line_ends_with_border": false
+      },
+      {
+       "c3.any_line_ends_with_border": false
+      },
+      {
+       "c3.any_line_ends_with_border": false
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c3.any_line_ends_with_border",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C3",
+      "main": true,
+      "pr": false,
+      "diffs": [
+       {
+        "field": "",
+        "main": true,
+        "pr": false
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe3-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.any_line_ends_with_border\""
+       },
+       "pr": {
+        "file": "probe-model-probe3-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.any_line_ends_with_border\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "aab23d4f3bd1dbc1c652608c949f04d7c3b1b93c83bc9cf94e10e0bbfe6806ce",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-22T06:24:27.210981+00:00",
+     "inputs_sha256": "10ca12074ecdec3e29a48d54d3d807fef923dac5c2f5deb2c60198626cda643c",
+     "inputs": {
+      "title_chars": 68,
+      "body_chars": 487,
+      "base_files": {
+       "src/prettytable/prettytable.py": "6e9cd0379ed9037db8a02c358a91d1a1bec4f954d4fd7ca9af8aa17b2c2a1986"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-22T06:24:27.501280+00:00"
+    },
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 2,
+     "changed_lines_covered": 2,
+     "files": [
+      {
+       "file": "src/prettytable/prettytable.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 2 of 2 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-probe3.json"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "false_claim",
+    "proven"
+   ],
+   "flagged": [
+    {
+     "probe": "model-probe1",
+     "name": "c1.stripped_lines",
+     "label": "false_claim",
+     "claim": "C1"
+    }
+   ],
+   "proven_claims": [
+    "C3"
+   ],
+   "reason": "probe: 1 observation(s) need attention: c1.stripped_lines differs although the claim says it does not (C1); probe: claim(s) C3 proven; uninformative: every observation is probe-broken (the same exception or skip value on both sides)",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-probe1": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 2,
+    "adequacy": "adequate"
+   },
+   "model-probe2": {
+    "status": "measured",
+    "changed_lines_covered": 0,
+    "changed_lines_total": 2,
+    "adequacy": "not_adequate"
+   },
+   "model-probe3": {
+    "status": "measured",
+    "changed_lines_covered": 2,
+    "changed_lines_total": 2,
+    "adequacy": "adequate"
+   }
+  },
+  "not_adequate": [
+   "model-probe2"
+  ]
+ },
+ "verdict": "needs_attention",
+ "reason": "probe: 1 observation(s) need attention: c1.stripped_lines differs although the claim says it does not (C1); probe: claim(s) C3 proven; probe model-probe2 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; tests: 1 test(s) fail on main and pass on the PR; 285 test(s) ran on main, 285 on the PR; 0 new test(s) pass, 284 unchanged",
+ "verdict_before_coverage_gate": "needs_attention",
+ "reason_before_coverage_gate": "probe: 1 observation(s) need attention: c1.stripped_lines differs although the claim says it does not (C1); probe: claim(s) C3 proven; probe model-probe2 is uninformative (uninformative: every observation is probe-broken (the same exception or skip value on both sides)); its matching results do not count; tests: 1 test(s) fail on main and pass on the PR; 285 test(s) ran on main, 285 on the PR; 0 new test(s) pass, 284 unchanged",
+ "changed_lines_total": 3,
+ "changed_lines_covered": 3,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "3 of 3 changed executable line(s) ran (100%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "src/prettytable/prettytable.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "tests/test_prettytable.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 141.3,
+  "tests": 10.7
+ },
+ "cost": {
+  "ai_calls": 3,
+  "failed_ai_calls": 0,
+  "input_tokens": 30084,
+  "output_tokens": 26857,
+  "thinking_tokens": 25409,
+  "cost_usd": 0.033197,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.033197,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 141.3,
+   "tests": 10.7
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.00942,
+  "total_cost_usd": 0.042617,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-22/748f814/prettytable-614"
+ }
+}
