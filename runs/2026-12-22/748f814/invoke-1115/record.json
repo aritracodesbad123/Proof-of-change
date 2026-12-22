@@ -1,0 +1,1177 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-pyinvoke-invoke-1115-be62520d9936-2026-12-22",
+ "date_ist": "2026-12-22 11:23 IST",
+ "run_date": "2026-12-22",
+ "who": "ops/daily_run.py",
+ "repo": "pyinvoke/invoke",
+ "library": "invoke",
+ "pr": {
+  "repo": "pyinvoke/invoke",
+  "number": 1115,
+  "url": "https://github.com/pyinvoke/invoke/pull/1115",
+  "title": "Propagate auto_dash_names to subcollections",
+  "base_sha": "6a71e680c535ba6520e935c497099fbca011d03c",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "be62520d9936a22825c5fe4646b466e412f921ee",
+  "merge_commit": "5b8de8348890252a850fcc7870153e4c424bf504",
+  "tested_main_sha": "6a71e680c535ba6520e935c497099fbca011d03c",
+  "tested_main_sha_label": "main side that was tested (base-branch tip, or the merge-base when the pull request conflicts or the pinned head differs from the current head)"
+ },
+ "author": "rangga-jakti",
+ "base_ref": "main",
+ "updated_at_utc": "2026-12-17T06:41:13Z",
+ "updated_at_ist": "2026-12-17 12:11 IST",
+ "ci_state": "not checked (chosen PR)",
+ "ci_detail": "chosen by name; selection filters not applied",
+ "tested_at_ist": "2026-12-22 11:23 IST",
+ "files": {
+  "all": [
+   "invoke/collection.py",
+   "tests/collection.py"
+  ],
+  "package_py": [
+   "invoke/collection.py"
+  ],
+  "compiled": [],
+  "other": [
+   "tests/collection.py"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/collection.py, tests/parser_context.py, tests/config.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 250,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.2,
+   "pytest_summary": "250 passed, 5 warnings in 1.32s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 254,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.3,
+   "pytest_summary": "254 passed, 5 warnings in 1.41s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 250,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.2,
+   "pytest_summary": "250 passed, 5 warnings in 1.30s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 254,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.1,
+   "pytest_summary": "254 passed, 5 warnings in 1.31s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 250,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.2,
+   "pytest_summary": "250 passed, 5 warnings in 1.32s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 254,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.2,
+   "pytest_summary": "254 passed, 5 warnings in 1.37s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "invoke-1115/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 26,
+  "changed_lines_covered": 25,
+  "files": [
+   {
+    "file": "invoke/collection.py",
+    "changed_lines_total": 26,
+    "changed_lines_covered": 25
+   }
+  ],
+  "seconds": 4.1,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "be62520d9936a22825c5fe4646b466e412f921ee",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "state": "open",
+ "mergeable": true,
+ "mergeable_state": "unstable",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 6.7 GB (of 15.6 GB).",
+   "Setup check: free disk 80.6 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: invoke python setup install instructions https://github.com/pyinvoke/invoke site:github.com/pyinvoke/invoke",
+   "Query: invoke python documentation install https://github.com/pyinvoke/invoke site:github.com/pyinvoke/invoke",
+   "Query: invoke python install requirements https://pypi.org/project/invoke/ https://github.com/pyinvoke/invoke site:pypi.org",
+   "Source: invoke \u00b7 PyPI \u2014 https://pypi.org/project/invoke/",
+   "Source: rads \u00b7 PyPI \u2014 https://pypi.org/project/rads/",
+   "Source: GitHub - pyinvoke/invoke at 0.14.0 \u00b7 GitHub \u2014 https://github.com/pyinvoke/invoke/tree/0.14.0",
+   "Source: GitHub - pyinvoke/invoke at 0.12.2 \u00b7 GitHub \u2014 https://github.com/pyinvoke/invoke/tree/0.12.2",
+   "Source: Instructions to install dev version don't work \u00b7 Issue #391 \u00b7 pyinvoke/invoke \u00b7 GitHub \u2014 https://github.com/pyinvoke/invoke/issues/391",
+   "Source: GitHub - pyinvoke/invoke: Pythonic task management & command execution. \u00b7 GitHub \u2014 https://github.com/pyinvoke/invoke",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.9",
+   "Installed icecream 2.3.1 from project (named by the error and listed in the project) on main and pr.",
+   "Before rerun: could_not_verify: tests produced no results on both sides (collection failed; see pytest logs); probe: 1 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c1.overridden (C1); probe: claim(s) C1, C3 proven",
+   "After rerun: needs_attention: probe: 1 observation(s) need attention: c1.overridden does not differ although the claim says it does (C1); probe model-probe-c1 has no measured line coverage (no coverage data); it does not count as covering the change; probe model-probe-c3 has no measured line coverage (no coverage data); it does not count as covering the change; tests: 1 test(s) fail on main and pass on the PR; 254 test(s) ran on main, 254 on the PR; 0 new test(s) pass, 253 unchanged"
+  ],
+  "install_docs": [
+   "pyproject.toml",
+   "README.rst"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.9"
+   },
+   "system": [],
+   "refused": [],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 0 setup item(s) in the project's files and the web lookup.",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.9",
+   "install_deps": "Nothing extra to install; the project's own install covers it."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 0
+  },
+  "installs": [
+   {
+    "package": "icecream",
+    "requirement": "icecream>=2.1",
+    "version": "2.3.1",
+    "versions": {
+     "main": "2.3.1",
+     "pr": "2.3.1"
+    },
+    "source": "project",
+    "reason": "named by the error and listed in the project",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ],
+  "gap_retry": {
+   "reran": true,
+   "rounds": [
+    {
+     "round": 1,
+     "verdict": "could_not_verify",
+     "reason": "tests produced no results on both sides (collection failed; see pytest logs); probe: 1 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c1.overridden (C1); probe: claim(s) C1, C3 proven"
+    },
+    {
+     "round": 2,
+     "verdict": "needs_attention",
+     "reason": "probe: 1 observation(s) need attention: c1.overridden does not differ although the claim says it does (C1); probe model-probe-c1 has no measured line coverage (no coverage data); it does not count as covering the change; probe model-probe-c3 has no measured line coverage (no coverage data); it does not count as covering the change; tests: 1 test(s) fail on main and pass on the PR; 254 test(s) ran on main, 254 on the PR; 0 new test(s) pass, 253 unchanged"
+    }
+   ],
+   "installed": [
+    {
+     "package": "icecream",
+     "requirement": "icecream>=2.1",
+     "version": "2.3.1",
+     "versions": {
+      "main": "2.3.1",
+      "pr": "2.3.1"
+     },
+     "source": "project",
+     "reason": "named by the error and listed in the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ]
+  }
+ },
+ "chosen": {
+  "pr": 1115,
+  "head_sha": "be62520d9936a22825c5fe4646b466e412f921ee",
+  "base_sha": "6a71e680c535ba6520e935c497099fbca011d03c",
+  "install": null,
+  "test_cmd": null
+ },
+ "sides": {
+  "comparison_basis": "base tip vs GitHub test merge (refs/pull/N/merge)",
+  "main_sha": "6a71e680c535ba6520e935c497099fbca011d03c",
+  "pr_sha": "5b8de8348890252a850fcc7870153e4c424bf504",
+  "merge_commit": "5b8de8348890252a850fcc7870153e4c424bf504",
+  "merge_parents": [
+   "6a71e680c535ba6520e935c497099fbca011d03c",
+   "be62520d9936a22825c5fe4646b466e412f921ee"
+  ],
+  "merge_head_matches_pinned_head": true
+ },
+ "tested": {
+  "main": "main @ 6a71e680c535 (base tip = first parent of the merge commit)",
+  "pr": "GitHub test merge commit 5b8de8348890 (refs/pull/1115/merge) of head be62520d9936"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "When tasks.auto_dash_names is set explicitly on a collection, subcollections inherit that setting unless they have their own explicit setting.",
+    "source_quote": "This propagates an explicitly set `auto_dash_names` value to subcollections, including modules added as collections and namespaces loaded via `Collection.from_module`.",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C2",
+    "text": "With tasks.auto_dash_names: false in the config, invoke --list still showed dashed names for tasks in subcollections.",
+    "source_quote": "With `tasks.auto_dash_names: false` in the config, `invoke --list` still showed dashed names for tasks in subcollections (for example `module-a.a-task`) in the layout from the issue: the root collection received the setting, but its subcollections did not.",
+    "testable": false,
+    "expect": "base",
+    "base_description": true
+   },
+   {
+    "id": "C3",
+    "text": "A subcollection with its own explicit auto_dash_names setting keeps that setting and does not inherit the parent's value.",
+    "source_quote": "A subcollection with its own explicit setting keeps that setting.",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ]
+  },
+  "diff_targets": [],
+  "frozen": [
+   {
+    "path": "model-probes/model-probe-c1.py",
+    "source": "model",
+    "sha256": "00b399ef9448857e8755d309b1ef12e6c22821ca055fbd20583e60b17efd40a6",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-22T05:54:22.393247+00:00",
+    "inputs_sha256": "5b2c59ac9b81ed0c43ca97fd3a7b1033043632546949acd4a9c7574f5d326518",
+    "inputs": {
+     "title_chars": 43,
+     "body_chars": 917,
+     "base_files": {
+      "invoke/collection.py": "d10bfd6e77ca7946e401a4cb20dc6bcc6f4c06b863c2b85ded1bfabfa5a074a2"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-probe-c3.py",
+    "source": "model",
+    "sha256": "8ab1c93e393f0c96900fd64beba1bf4f64112fc2a6b934c2be37d3282bc54572",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-22T05:54:22.393397+00:00",
+    "inputs_sha256": "5b2c59ac9b81ed0c43ca97fd3a7b1033043632546949acd4a9c7574f5d326518",
+    "inputs": {
+     "title_chars": 43,
+     "body_chars": 917,
+     "base_files": {
+      "invoke/collection.py": "d10bfd6e77ca7946e401a4cb20dc6bcc6f4c06b863c2b85ded1bfabfa5a074a2"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [
+  "pytest-relaxed>=2"
+ ],
+ "pr_side_started_at": "2026-12-22T05:54:22.631480+00:00",
+ "test_targets": {
+  "main": [
+   "tests/collection.py",
+   "tests/parser_context.py",
+   "tests/config.py"
+  ],
+  "pr": [
+   "tests/collection.py",
+   "tests/parser_context.py",
+   "tests/config.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "invoke",
+   "expected": "6a71e680c535ba6520e935c497099fbca011d03c",
+   "installed": "6a71e680c535ba6520e935c497099fbca011d03c",
+   "ok": true
+  },
+  "pr": {
+   "dist": "invoke",
+   "expected": "5b8de8348890252a850fcc7870153e4c424bf504",
+   "installed": "5b8de8348890252a850fcc7870153e4c424bf504",
+   "ok": true
+  }
+ },
+ "declared_test_deps": {
+  "requested": [
+   "pytest-relaxed>=2"
+  ],
+  "installed": true
+ },
+ "base_head_sha": "6a71e680c535ba6520e935c497099fbca011d03c",
+ "base_new_tests": {
+  "ids": [
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::explicit_namespace_subcollections_inherit",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::explicit_subcollection_setting_wins",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::inherited_setting_transforms_aliases_and_default",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::module_added_to_explicit_parent_inherits"
+  ],
+  "passed_on_base": [
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::explicit_namespace_subcollections_inherit",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::explicit_subcollection_setting_wins",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::module_added_to_explicit_parent_inherits"
+  ],
+  "failed_on_base": [
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::inherited_setting_transforms_aliases_and_default"
+  ],
+  "not_collected": [],
+  "collection_failed": [],
+  "discovery_empty": [],
+  "shared_ids": [
+   "tests/collection.py::Collection_::init::can_accept_task_varargs",
+   "tests/collection.py::Collection_::init::can_accept_collections_as_varargs_too",
+   "tests/collection.py::Collection_::init::kwargs_act_as_name_args_for_given_objects",
+   "tests/collection.py::Collection_::init::initial_string_arg_acts_as_name",
+   "tests/collection.py::Collection_::init::initial_string_arg_meshes_with_varargs_and_kwargs",
+   "tests/collection.py::Collection_::init::accepts_load_path_kwarg",
+   "tests/collection.py::Collection_::init::accepts_auto_dash_names_kwarg",
+   "tests/collection.py::Collection_::useful_special_methods::repr_",
+   "tests/collection.py::Collection_::useful_special_methods::equality_consists_of_name_tasks_and_collections",
+   "tests/collection.py::Collection_::useful_special_methods::boolean_is_equivalent_to_tasks_and_or_collections",
+   "tests/collection.py::Collection_::from_module::parameters::name_override",
+   "tests/collection.py::Collection_::from_module::parameters::inline_configuration",
+   "tests/collection.py::Collection_::from_module::parameters::name_and_config_simultaneously",
+   "tests/collection.py::Collection_::from_module::parameters::auto_dash_names_passed_to_constructor",
+   "tests/collection.py::Collection_::from_module::adds_tasks",
+   "tests/collection.py::Collection_::from_module::derives_collection_name_from_module_name",
+   "tests/collection.py::Collection_::from_module::copies_docstring_from_module",
+   "tests/collection.py::Collection_::from_module::works_great_with_subclassing",
+   "tests/collection.py::Collection_::from_module::submodule_names_are_stripped_to_last_chunk",
+   "tests/collection.py::Collection_::from_module::honors_explicit_collections",
+   "tests/collection.py::Collection_::from_module::allows_tasks_with_explicit_names_to_override_bound_name",
+   "tests/collection.py::Collection_::from_module::returns_unique_Collection_objects_for_same_input_module",
+   "tests/collection.py::Collection_::from_module::explicit_root_ns::inline_config_with_root_namespaces_overrides_builtin",
+   "tests/collection.py::Collection_::from_module::explicit_root_ns::inline_config_overrides_via_merge_not_replacement",
+   "tests/collection.py::Collection_::from_module::explicit_root_ns::config_override_merges_recursively",
+   "tests/collection.py::Collection_::from_module::explicit_root_ns::inline_name_overrides_root_namespace_object_name",
+   "tests/collection.py::Collection_::from_module::explicit_root_ns::root_namespace_object_name_overrides_module_name",
+   "tests/collection.py::Collection_::from_module::explicit_root_ns::docstring_still_copied_from_module",
+   "tests/collection.py::Collection_::add_task::associates_given_callable_with_given_name",
+   "tests/collection.py::Collection_::add_task::uses_function_name_as_implicit_name",
+   "tests/collection.py::Collection_::add_task::prefers_name_kwarg_over_task_name_attr",
+   "tests/collection.py::Collection_::add_task::prefers_task_name_attr_over_function_name",
+   "tests/collection.py::Collection_::add_task::raises_ValueError_if_no_name_found",
+   "tests/collection.py::Collection_::add_task::raises_ValueError_on_multiple_defaults",
+   "tests/collection.py::Collection_::add_task::raises_ValueError_if_task_added_mirrors_subcollection_name",
+   "tests/collection.py::Collection_::add_task::allows_specifying_task_defaultness",
+   "tests/collection.py::Collection_::add_task::specifying_default_False_overrides_task_setting",
+   "tests/collection.py::Collection_::add_task::allows_specifying_aliases",
+   "tests/collection.py::Collection_::add_task::aliases_are_merged",
+   "tests/collection.py::Collection_::add_collection::adds_collection_as_subcollection_of_self",
+   "tests/collection.py::Collection_::add_collection::can_take_module_objects",
+   "tests/collection.py::Collection_::add_collection::allows_specifying_defaultness",
+   "tests/collection.py::Collection_::add_collection::raises_ValueError_if_collection_without_name",
+   "tests/collection.py::Collection_::add_collection::raises_ValueError_if_collection_named_same_as_task",
+   "tests/collection.py::Collection_::add_collection::raises_ValueError_on_multiple_defaults",
+   "tests/collection.py::Collection_::getitem::finds_own_tasks_by_name",
+   "tests/collection.py::Collection_::getitem::finds_subcollection_tasks_by_dotted_name",
+   "tests/collection.py::Collection_::getitem::honors_aliases_in_own_tasks",
+   "tests/collection.py::Collection_::getitem::honors_subcollection_task_aliases",
+   "tests/collection.py::Collection_::getitem::honors_own_default_task_with_no_args",
+   "tests/collection.py::Collection_::getitem::honors_own_default_subcollection",
+   "tests/collection.py::Collection_::getitem::honors_subcollection_default_tasks_on_subcollection_name",
+   "tests/collection.py::Collection_::getitem::raises_ValueError_for_no_name_and_no_default",
+   "tests/collection.py::Collection_::getitem::ValueError_for_empty_subcol_task_name_and_no_default",
+   "tests/collection.py::Collection_::to_contexts::returns_iterable_of_Contexts_corresponding_to_tasks",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::context_names_automatically_become_dashed",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::percolates_to_subcollection_tasks",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::percolates_to_subcollection_names",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::aliases_are_dashed_too",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::leading_and_trailing_underscores_are_not_affected",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::honors_init_setting_on_topmost_namespace",
+   "tests/collection.py::Collection_::to_contexts::auto_dash_names::transforms_are_applied_to_explicit_module_namespaces",
+   "tests/collection.py::Collection_::to_contexts::allows_flaglike_access_via_flags",
+   "tests/collection.py::Collection_::to_contexts::positional_arglist_preserves_order_given",
+   "tests/collection.py::Collection_::to_contexts::exposes_namespaced_task_names",
+   "tests/collection.py::Collection_::to_contexts::exposes_namespaced_task_aliases",
+   "tests/collection.py::Collection_::to_contexts::exposes_subcollection_default_tasks",
+   "tests/collection.py::Collection_::to_contexts::exposes_aliases",
+   "tests/collection.py::Collection_::task_names::returns_all_task_names_including_subtasks",
+   "tests/collection.py::Collection_::task_names::includes_aliases_and_defaults_as_values",
+   "tests/collection.py::Collection_::configuration::basic_set_and_get",
+   "tests/collection.py::Collection_::configuration::configure_performs_merging",
+   "tests/collection.py::Collection_::configuration::configure_merging_is_recursive_for_nested_dicts",
+   "tests/collection.py::Collection_::configuration::configure_allows_overwriting",
+   "tests/collection.py::Collection_::configuration::call_returns_dict",
+   "tests/collection.py::Collection_::configuration::access_merges_from_subcollections",
+   "tests/collection.py::Collection_::configuration::parents_overwrite_children_in_path",
+   "tests/collection.py::Collection_::configuration::sibling_subcollections_ignored",
+   "tests/collection.py::Collection_::configuration::subcollection_paths_may_be_dotted",
+   "tests/collection.py::Collection_::configuration::invalid_subcollection_paths_result_in_KeyError",
+   "tests/collection.py::Collection_::configuration::keys_dont_have_to_exist_in_full_path",
+   "tests/collection.py::Collection_::subcollection_from_path::top_level_path",
+   "tests/collection.py::Collection_::subcollection_from_path::nested_path",
+   "tests/collection.py::Collection_::subcollection_from_path::invalid_path",
+   "tests/collection.py::Collection_::serialized::empty_collection",
+   "tests/collection.py::Collection_::serialized::empty_named_collection",
+   "tests/collection.py::Collection_::serialized::empty_named_docstringed_collection",
+   "tests/collection.py::Collection_::serialized::name_docstring_default_and_tasks",
+   "tests/collection.py::Collection_::serialized::name_docstring_default_tasks_and_collections",
+   "tests/collection.py::Collection_::serialized::unnamed_subcollections"
+  ],
+  "not_executed": [],
+  "reproduced": true,
+  "environment_limits": []
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-probe-c1",
+    "source": "model",
+    "path": "model-probes/model-probe-c1.py",
+    "sha256": "00b399ef9448857e8755d309b1ef12e6c22821ca055fbd20583e60b17efd40a6",
+    "target": "pyinvoke/invoke#1115",
+    "about": "Testing inheritance of auto_dash_names from parent to subcollections unless overridden.",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": "When tasks.auto_dash_names is set explicitly on a collection, subcollections inherit that setting unless they have their own explicit setting.",
+      "covers": [
+       "c1.*"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe-c1-main-1.jsonl",
+      "probe-model-probe-c1-main-2.jsonl",
+      "probe-model-probe-c1-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe-c1-pr-1.jsonl",
+      "probe-model-probe-c1-pr-2.jsonl",
+      "probe-model-probe-c1-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c1.inherited": true,
+       "c1.overridden": true
+      },
+      {
+       "c1.inherited": true,
+       "c1.overridden": true
+      },
+      {
+       "c1.inherited": true,
+       "c1.overridden": true
+      }
+     ],
+     "pr": [
+      {
+       "c1.inherited": false,
+       "c1.overridden": true
+      },
+      {
+       "c1.inherited": false,
+       "c1.overridden": true
+      },
+      {
+       "c1.inherited": false,
+       "c1.overridden": true
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c1.inherited",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": true,
+      "pr": false,
+      "diffs": [
+       {
+        "field": "",
+        "main": true,
+        "pr": false
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c1-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.inherited\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c1-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.inherited\""
+       }
+      }
+     },
+     {
+      "name": "c1.overridden",
+      "state": "same",
+      "label": "needs_human",
+      "claim": "C1",
+      "main": true,
+      "pr": true,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c1-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.overridden\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c1-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.overridden\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "00b399ef9448857e8755d309b1ef12e6c22821ca055fbd20583e60b17efd40a6",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-22T05:54:22.393247+00:00",
+     "inputs_sha256": "5b2c59ac9b81ed0c43ca97fd3a7b1033043632546949acd4a9c7574f5d326518",
+     "inputs": {
+      "title_chars": 43,
+      "body_chars": 917,
+      "base_files": {
+       "invoke/collection.py": "d10bfd6e77ca7946e401a4cb20dc6bcc6f4c06b863c2b85ded1bfabfa5a074a2"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-22T05:54:22.631480+00:00"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-probe-c3",
+    "source": "model",
+    "path": "model-probes/model-probe-c3.py",
+    "sha256": "8ab1c93e393f0c96900fd64beba1bf4f64112fc2a6b934c2be37d3282bc54572",
+    "target": "pyinvoke/invoke#1115",
+    "about": "Testing that a subcollection retains its own explicit auto_dash_names setting and does not inherit parent's value.",
+    "claims": [
+     {
+      "id": "C3",
+      "source": "PR description",
+      "text": "A subcollection with its own explicit auto_dash_names setting keeps that setting and does not inherit the parent's value.",
+      "covers": [
+       "c3.*"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-probe-c3-main-1.jsonl",
+      "probe-model-probe-c3-main-2.jsonl",
+      "probe-model-probe-c3-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-probe-c3-pr-1.jsonl",
+      "probe-model-probe-c3-pr-2.jsonl",
+      "probe-model-probe-c3-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c3.sub_explicit": false
+      },
+      {
+       "c3.sub_explicit": false
+      },
+      {
+       "c3.sub_explicit": false
+      }
+     ],
+     "pr": [
+      {
+       "c3.sub_explicit": false
+      },
+      {
+       "c3.sub_explicit": false
+      },
+      {
+       "c3.sub_explicit": false
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c3.sub_explicit",
+      "state": "same",
+      "label": "proven",
+      "claim": "C3",
+      "main": false,
+      "pr": false,
+      "citations": {
+       "main": {
+        "file": "probe-model-probe-c3-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.sub_explicit\""
+       },
+       "pr": {
+        "file": "probe-model-probe-c3-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c3.sub_explicit\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "8ab1c93e393f0c96900fd64beba1bf4f64112fc2a6b934c2be37d3282bc54572",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-22T05:54:22.393397+00:00",
+     "inputs_sha256": "5b2c59ac9b81ed0c43ca97fd3a7b1033043632546949acd4a9c7574f5d326518",
+     "inputs": {
+      "title_chars": 43,
+      "body_chars": 917,
+      "base_files": {
+       "invoke/collection.py": "d10bfd6e77ca7946e401a4cb20dc6bcc6f4c06b863c2b85ded1bfabfa5a074a2"
+      }
+     },
+     "verified": true,
+     "pr_started_at": "2026-12-22T05:54:22.631480+00:00"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "needs_human",
+    "proven"
+   ],
+   "flagged": [],
+   "proven_claims": [
+    "C1",
+    "C3"
+   ],
+   "reason": "probe: 1 unchanged sub-check(s) of an input where the claim's change was seen, shown as advisory only: c1.overridden (C1); probe: claim(s) C1, C3 proven",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [
+    "c1.overridden"
+   ],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "not measured",
+  "side": "main",
+  "probes": {
+   "model-probe-c1": {
+    "status": null,
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": null
+   },
+   "model-probe-c3": {
+    "status": null,
+    "changed_lines_covered": null,
+    "changed_lines_total": null,
+    "adequacy": null
+   }
+  },
+  "not_adequate": []
+ },
+ "verdict": "needs_attention",
+ "reason": "probe: 1 observation(s) need attention: c1.overridden does not differ although the claim says it does (C1); probe model-probe-c1 has no measured line coverage (no coverage data); it does not count as covering the change; probe model-probe-c3 has no measured line coverage (no coverage data); it does not count as covering the change; tests: 1 test(s) fail on main and pass on the PR; 254 test(s) ran on main, 254 on the PR; 0 new test(s) pass, 253 unchanged",
+ "cross_run_collected_files": [
+  "tests/collection.py"
+ ],
+ "comparison": {
+  "same": 253,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.collection.Collection_.to_contexts.auto_dash_names::inherited_setting_transforms_aliases_and_default"
+  ],
+  "new_tests_passing": 0,
+  "new_tests_passing_ids": [],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 254,
+   "pr": 254
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.collection.Collection_.to_contexts.auto_dash_names::inherited_setting_transforms_aliases_and_default": "AssertionError: assert 'sub-coll' == 'sub_coll'"
+  },
+  "base_error_signatures": [],
+  "collected_test_files": [
+   "tests/collection.py"
+  ],
+  "base_new_tests": {
+   "ids": [
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::explicit_namespace_subcollections_inherit",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::explicit_subcollection_setting_wins",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::inherited_setting_transforms_aliases_and_default",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::module_added_to_explicit_parent_inherits"
+   ],
+   "passed_on_base": [
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::explicit_namespace_subcollections_inherit",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::explicit_subcollection_setting_wins",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::module_added_to_explicit_parent_inherits"
+   ],
+   "failed_on_base": [
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::inherited_setting_transforms_aliases_and_default"
+   ],
+   "not_collected": [],
+   "collection_failed": [],
+   "discovery_empty": [],
+   "shared_ids": [
+    "tests/collection.py::Collection_::init::can_accept_task_varargs",
+    "tests/collection.py::Collection_::init::can_accept_collections_as_varargs_too",
+    "tests/collection.py::Collection_::init::kwargs_act_as_name_args_for_given_objects",
+    "tests/collection.py::Collection_::init::initial_string_arg_acts_as_name",
+    "tests/collection.py::Collection_::init::initial_string_arg_meshes_with_varargs_and_kwargs",
+    "tests/collection.py::Collection_::init::accepts_load_path_kwarg",
+    "tests/collection.py::Collection_::init::accepts_auto_dash_names_kwarg",
+    "tests/collection.py::Collection_::useful_special_methods::repr_",
+    "tests/collection.py::Collection_::useful_special_methods::equality_consists_of_name_tasks_and_collections",
+    "tests/collection.py::Collection_::useful_special_methods::boolean_is_equivalent_to_tasks_and_or_collections",
+    "tests/collection.py::Collection_::from_module::parameters::name_override",
+    "tests/collection.py::Collection_::from_module::parameters::inline_configuration",
+    "tests/collection.py::Collection_::from_module::parameters::name_and_config_simultaneously",
+    "tests/collection.py::Collection_::from_module::parameters::auto_dash_names_passed_to_constructor",
+    "tests/collection.py::Collection_::from_module::adds_tasks",
+    "tests/collection.py::Collection_::from_module::derives_collection_name_from_module_name",
+    "tests/collection.py::Collection_::from_module::copies_docstring_from_module",
+    "tests/collection.py::Collection_::from_module::works_great_with_subclassing",
+    "tests/collection.py::Collection_::from_module::submodule_names_are_stripped_to_last_chunk",
+    "tests/collection.py::Collection_::from_module::honors_explicit_collections",
+    "tests/collection.py::Collection_::from_module::allows_tasks_with_explicit_names_to_override_bound_name",
+    "tests/collection.py::Collection_::from_module::returns_unique_Collection_objects_for_same_input_module",
+    "tests/collection.py::Collection_::from_module::explicit_root_ns::inline_config_with_root_namespaces_overrides_builtin",
+    "tests/collection.py::Collection_::from_module::explicit_root_ns::inline_config_overrides_via_merge_not_replacement",
+    "tests/collection.py::Collection_::from_module::explicit_root_ns::config_override_merges_recursively",
+    "tests/collection.py::Collection_::from_module::explicit_root_ns::inline_name_overrides_root_namespace_object_name",
+    "tests/collection.py::Collection_::from_module::explicit_root_ns::root_namespace_object_name_overrides_module_name",
+    "tests/collection.py::Collection_::from_module::explicit_root_ns::docstring_still_copied_from_module",
+    "tests/collection.py::Collection_::add_task::associates_given_callable_with_given_name",
+    "tests/collection.py::Collection_::add_task::uses_function_name_as_implicit_name",
+    "tests/collection.py::Collection_::add_task::prefers_name_kwarg_over_task_name_attr",
+    "tests/collection.py::Collection_::add_task::prefers_task_name_attr_over_function_name",
+    "tests/collection.py::Collection_::add_task::raises_ValueError_if_no_name_found",
+    "tests/collection.py::Collection_::add_task::raises_ValueError_on_multiple_defaults",
+    "tests/collection.py::Collection_::add_task::raises_ValueError_if_task_added_mirrors_subcollection_name",
+    "tests/collection.py::Collection_::add_task::allows_specifying_task_defaultness",
+    "tests/collection.py::Collection_::add_task::specifying_default_False_overrides_task_setting",
+    "tests/collection.py::Collection_::add_task::allows_specifying_aliases",
+    "tests/collection.py::Collection_::add_task::aliases_are_merged",
+    "tests/collection.py::Collection_::add_collection::adds_collection_as_subcollection_of_self",
+    "tests/collection.py::Collection_::add_collection::can_take_module_objects",
+    "tests/collection.py::Collection_::add_collection::allows_specifying_defaultness",
+    "tests/collection.py::Collection_::add_collection::raises_ValueError_if_collection_without_name",
+    "tests/collection.py::Collection_::add_collection::raises_ValueError_if_collection_named_same_as_task",
+    "tests/collection.py::Collection_::add_collection::raises_ValueError_on_multiple_defaults",
+    "tests/collection.py::Collection_::getitem::finds_own_tasks_by_name",
+    "tests/collection.py::Collection_::getitem::finds_subcollection_tasks_by_dotted_name",
+    "tests/collection.py::Collection_::getitem::honors_aliases_in_own_tasks",
+    "tests/collection.py::Collection_::getitem::honors_subcollection_task_aliases",
+    "tests/collection.py::Collection_::getitem::honors_own_default_task_with_no_args",
+    "tests/collection.py::Collection_::getitem::honors_own_default_subcollection",
+    "tests/collection.py::Collection_::getitem::honors_subcollection_default_tasks_on_subcollection_name",
+    "tests/collection.py::Collection_::getitem::raises_ValueError_for_no_name_and_no_default",
+    "tests/collection.py::Collection_::getitem::ValueError_for_empty_subcol_task_name_and_no_default",
+    "tests/collection.py::Collection_::to_contexts::returns_iterable_of_Contexts_corresponding_to_tasks",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::context_names_automatically_become_dashed",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::percolates_to_subcollection_tasks",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::percolates_to_subcollection_names",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::aliases_are_dashed_too",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::leading_and_trailing_underscores_are_not_affected",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::honors_init_setting_on_topmost_namespace",
+    "tests/collection.py::Collection_::to_contexts::auto_dash_names::transforms_are_applied_to_explicit_module_namespaces",
+    "tests/collection.py::Collection_::to_contexts::allows_flaglike_access_via_flags",
+    "tests/collection.py::Collection_::to_contexts::positional_arglist_preserves_order_given",
+    "tests/collection.py::Collection_::to_contexts::exposes_namespaced_task_names",
+    "tests/collection.py::Collection_::to_contexts::exposes_namespaced_task_aliases",
+    "tests/collection.py::Collection_::to_contexts::exposes_subcollection_default_tasks",
+    "tests/collection.py::Collection_::to_contexts::exposes_aliases",
+    "tests/collection.py::Collection_::task_names::returns_all_task_names_including_subtasks",
+    "tests/collection.py::Collection_::task_names::includes_aliases_and_defaults_as_values",
+    "tests/collection.py::Collection_::configuration::basic_set_and_get",
+    "tests/collection.py::Collection_::configuration::configure_performs_merging",
+    "tests/collection.py::Collection_::configuration::configure_merging_is_recursive_for_nested_dicts",
+    "tests/collection.py::Collection_::configuration::configure_allows_overwriting",
+    "tests/collection.py::Collection_::configuration::call_returns_dict",
+    "tests/collection.py::Collection_::configuration::access_merges_from_subcollections",
+    "tests/collection.py::Collection_::configuration::parents_overwrite_children_in_path",
+    "tests/collection.py::Collection_::configuration::sibling_subcollections_ignored",
+    "tests/collection.py::Collection_::configuration::subcollection_paths_may_be_dotted",
+    "tests/collection.py::Collection_::configuration::invalid_subcollection_paths_result_in_KeyError",
+    "tests/collection.py::Collection_::configuration::keys_dont_have_to_exist_in_full_path",
+    "tests/collection.py::Collection_::subcollection_from_path::top_level_path",
+    "tests/collection.py::Collection_::subcollection_from_path::nested_path",
+    "tests/collection.py::Collection_::subcollection_from_path::invalid_path",
+    "tests/collection.py::Collection_::serialized::empty_collection",
+    "tests/collection.py::Collection_::serialized::empty_named_collection",
+    "tests/collection.py::Collection_::serialized::empty_named_docstringed_collection",
+    "tests/collection.py::Collection_::serialized::name_docstring_default_and_tasks",
+    "tests/collection.py::Collection_::serialized::name_docstring_default_tasks_and_collections",
+    "tests/collection.py::Collection_::serialized::unnamed_subcollections"
+   ],
+   "not_executed": [],
+   "reproduced": true,
+   "environment_limits": []
+  }
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "verdict_before_coverage_gate": "needs_attention",
+ "reason_before_coverage_gate": "probe: 1 observation(s) need attention: c1.overridden does not differ although the claim says it does (C1); probe model-probe-c1 has no measured line coverage (no coverage data); it does not count as covering the change; probe model-probe-c3 has no measured line coverage (no coverage data); it does not count as covering the change; tests: 1 test(s) fail on main and pass on the PR; 254 test(s) ran on main, 254 on the PR; 0 new test(s) pass, 253 unchanged",
+ "changed_lines_total": 26,
+ "changed_lines_covered": 25,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "25 of 26 changed executable line(s) ran (96%)",
+  "measurement": "measured"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "invoke/collection.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "tests/collection.py"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 97.9,
+  "tests": 13.2
+ },
+ "cost": {
+  "ai_calls": 3,
+  "failed_ai_calls": 0,
+  "input_tokens": 12261,
+  "output_tokens": 4882,
+  "thinking_tokens": 4127,
+  "cost_usd": 0.008072,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.008072,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 97.9,
+   "tests": 13.2
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.006527,
+  "total_cost_usd": 0.014599,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-22/748f814/invoke-1115"
+ }
+}
