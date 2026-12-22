@@ -1,0 +1,1846 @@
+{
+ "schema_version": "1",
+ "record_kind": "pr_run",
+ "id": "pr-Delgan-loguru-1526-87bf28137dce-2026-12-22",
+ "date_ist": "2026-12-22 12:01 IST",
+ "run_date": "2026-12-22",
+ "who": "ops/daily_run.py",
+ "repo": "Delgan/loguru",
+ "library": "loguru",
+ "pr": {
+  "repo": "Delgan/loguru",
+  "number": 1526,
+  "url": "https://github.com/Delgan/loguru/pull/1526",
+  "title": "Fix #1525: neutralise C0/C1 control characters in log messages",
+  "base_sha": "13c146603d470072029c4aa9c70b78bb861e9bcb",
+  "base_sha_label": "pull request base (the commit the pull request was opened against; not necessarily the main side that was tested)",
+  "head_sha": "87bf28137dceaea235ad59cfc9323230615a43b3",
+  "merge_commit": null,
+  "tested_main_sha": "13c146603d470072029c4aa9c70b78bb861e9bcb",
+  "tested_main_sha_label": "caller-supplied base (an ancestor of the PR head; a newer target tip was not used)"
+ },
+ "author": "inchang-ing",
+ "base_ref": "master",
+ "updated_at_utc": "2026-12-19T13:55:31Z",
+ "updated_at_ist": "2026-12-19 19:25 IST",
+ "ci_state": "passing",
+ "ci_detail": "22 check runs completed without failure",
+ "tested_at_ist": "2026-12-22 12:01 IST",
+ "files": {
+  "all": [
+   "CHANGELOG.rst",
+   "loguru/__init__.pyi",
+   "loguru/_defaults.py",
+   "loguru/_handler.py",
+   "loguru/_logger.py",
+   "tests/test_add_option_sanitize.py",
+   "tests/typesafety/test_logger.yml"
+  ],
+  "package_py": [
+   "loguru/__init__.pyi",
+   "loguru/_defaults.py",
+   "loguru/_handler.py",
+   "loguru/_logger.py"
+  ],
+  "compiled": [],
+  "other": [
+   "CHANGELOG.rst",
+   "tests/test_add_option_sanitize.py",
+   "tests/typesafety/test_logger.yml"
+  ]
+ },
+ "machine_type": {
+  "arch": "x86_64",
+  "os": "Linux",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8,
+  "ci": null,
+  "runner_name": null,
+  "runner_os": null,
+  "runner_arch": null,
+  "runner_environment": null,
+  "image": null,
+  "label": "local",
+  "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "ram_gb": 15.6
+ },
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "BLIS_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "runs_per_side": 3,
+ "runs_per_side_planned": 3,
+ "workers": "4",
+ "test_timeout_s": 120,
+ "run_timeout_s": 900,
+ "build_timeout_s": 1800,
+ "python": "3.12.15",
+ "test_selection": "mapped from touched files: tests/test_add_option_sanitize.py, tests/test_activation.py, tests/test_add_option_backtrace.py, tests/test_defaults.py, tests/test_pickling.py, tests/test_remove.py",
+ "per_run": [
+  {
+   "side": "old",
+   "run": 1,
+   "passed": 117,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.5,
+   "pytest_summary": "117 passed in 1.42s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 1,
+   "passed": 125,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.8,
+   "pytest_summary": "125 passed in 1.61s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 2,
+   "passed": 117,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.8,
+   "pytest_summary": "117 passed in 1.61s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 2,
+   "passed": 125,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.8,
+   "pytest_summary": "125 passed in 1.70s",
+   "junit": true
+  },
+  {
+   "side": "old",
+   "run": 3,
+   "passed": 117,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.8,
+   "pytest_summary": "117 passed in 1.51s",
+   "junit": true
+  },
+  {
+   "side": "new",
+   "run": 3,
+   "passed": 125,
+   "failed": 0,
+   "error": 0,
+   "skipped": 0,
+   "collection_errors": 0,
+   "exit": 0,
+   "seconds": 2.9,
+   "pytest_summary": "125 passed in 1.70s",
+   "junit": true
+  }
+ ],
+ "notes": null,
+ "network": "installs/builds only, inside the sandbox; tests, coverage and probes have no network",
+ "behaviour_claims": [
+  {
+   "source": "PR description",
+   "quote": "The default behaviour is unchanged.",
+   "pattern": "unchanged"
+  }
+ ],
+ "baseline": "full",
+ "model_provider": {
+  "requested": "nebius",
+  "used": "nebius",
+  "note": "model provider: nebius (Token Factory, live)",
+  "blind": false
+ },
+ "sandbox_backend": "local",
+ "sandbox_backend_note": "local bubblewrap",
+ "machine": "local",
+ "tool_setup": {
+  "installed": [],
+  "tries": 0,
+  "note": "All required tools were already installed.",
+  "refused": []
+ },
+ "posted_upstream": false,
+ "logs": "loguru-1526/",
+ "freeze": {
+  "main": "freeze-main.txt",
+  "pr": "freeze-pr.txt"
+ },
+ "coverage": {
+  "status": "measured",
+  "changed_lines_total": 14,
+  "changed_lines_covered": 12,
+  "files": [
+   {
+    "file": "loguru/_defaults.py",
+    "changed_lines_total": 1,
+    "changed_lines_covered": 1
+   },
+   {
+    "file": "loguru/_handler.py",
+    "changed_lines_total": 11,
+    "changed_lines_covered": 9
+   },
+   {
+    "file": "loguru/_logger.py",
+    "changed_lines_total": 2,
+    "changed_lines_covered": 2
+   }
+  ],
+  "seconds": 3.0,
+  "exit": 0,
+  "log": "coverage-pytest.log"
+ },
+ "poc_commit": "748f814e2c9bc8dfa691622e96714fe094becf29",
+ "route": "source-pair",
+ "current_head_sha": "87bf28137dceaea235ad59cfc9323230615a43b3",
+ "tested_invocation": 1,
+ "model_provider_used": "nebius",
+ "demo_helper": {
+  "preflight": {
+   "ok": true
+  },
+  "tavily": "[redacted]",
+  "notes": [
+   "Setup check: GitHub token: present.",
+   "Setup check: Nebius token: present.",
+   "Setup check: free memory 11.2 GB (of 15.6 GB).",
+   "Setup check: free disk 80.6 GB.",
+   "Demo helper: git is installed.",
+   "Demo helper: python3 is installed.",
+   "Demo helper: uv is installed.",
+   "Looked up with Tavily: [redacted] results",
+   "Query: loguru python setup install instructions https://github.com/Delgan/loguru site:github.com/Delgan/loguru",
+   "Query: loguru python documentation install https://github.com/Delgan/loguru site:github.com/Delgan/loguru",
+   "Query: loguru python install requirements https://pypi.org/project/loguru/ https://github.com/Delgan/loguru site:pypi.org",
+   "Source: loguru/README.md at master \u00b7 Delgan/loguru \u00b7 GitHub \u2014 https://github.com/Delgan/loguru/blob/master/README.md",
+   "Source: loguru \u00b7 PyPI \u2014 https://pypi.org/project/loguru/",
+   "Source: aiogram-loguru \u00b7 PyPI \u2014 https://pypi.org/project/aiogram-loguru/",
+   "Source: reputils \u00b7 PyPI \u2014 https://pypi.org/project/reputils/",
+   "Source: https://github.com/Delgan/loguru/raw/refs/heads/master/CONTRIBUTING.rst \u2014 https://github.com/Delgan/loguru/raw/refs/heads/master/CONTRIBUTING.rst",
+   "Source: No fully descriptive stack trace when using @logger.catch decorator \u00b7 Issue #659 \u00b7 Delgan/loguru \u00b7 GitHub \u2014 https://github.com/Delgan/loguru/issues/659",
+   "Source: GitHub - Delgan/loguru at 0.7.2 \u00b7 GitHub \u2014 https://github.com/Delgan/loguru/tree/0.7.2",
+   "Source: GitHub - Delgan/loguru: Python logging made (stupidly) simple \u00b7 GitHub \u2014 https://github.com/Delgan/loguru",
+   "Source: GitHub - Delgan/loguru at 0.3.2 \u00b7 GitHub \u2014 https://github.com/Delgan/loguru/tree/0.3.2",
+   "Setup plan: the same packages on main and pr.",
+   "Setup plan: colorama is noted, installed with the project.",
+   "Setup plan: aiocontextvars is noted, installed with the project.",
+   "Setup plan: win32-setctime is noted, installed with the project.",
+   "Setup plan: install pre-commit==4.6.0 ; python_version>='3.11' (listed in the dev extra) on main and pr.",
+   "Setup plan: install tox==3.27.1 ; python_version<'3.8' (listed in the dev extra) on main and pr.",
+   "Setup plan: install pytest==6.1.2 ; python_version<'3.8' (listed in the dev extra) on main and pr.",
+   "Setup plan: install pytest-cov==2.12.1 ; python_version<'3.8' (listed in the dev extra) on main and pr.",
+   "Setup plan: install pytest-mypy-plugins==4.0.3 ; python_version>='3.12' and platform_python_implementation!='PyPy' (listed in the dev extra) on main and pr.",
+   "Setup plan: install freezegun==1.1.0 ; python_version<'3.8' (listed in the dev extra) on main and pr.",
+   "Setup plan: install exceptiongroup==1.1.3 ; python_version>='3.7' and python_version<'3.11' (listed in the dev extra) on main and pr.",
+   "Setup plan: install mypy==v0.910 ; python_version<'3.6' (listed in the dev extra) on main and pr.",
+   "Setup plan: install Sphinx==8.2.1 ; python_version>='3.11' (listed in the dev extra) on main and pr.",
+   "Setup plan: install sphinx-rtd-theme==3.1.0 ; python_version>='3.11' (listed in the dev extra) on main and pr.",
+   "Setup plan: install myst-parser==4.0.0 ; python_version>='3.11' (listed in the dev extra) on main and pr.",
+   "Setup plan: install build==1.6.1 ; python_version>='3.11' (listed in the dev extra) on main and pr.",
+   "Setup plan: install twine==7.0.0 ; python_version>='3.11' (listed in the dev extra) on main and pr.",
+   "Setup plan: Python 3.12: Python 3.12 already meets >=3.5",
+   "Setup plan: refused aiogram-loguru: its PyPI page does not link to this GitHub repository",
+   "Installed pre-commit 4.6.0 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed tox 4.64.4 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed pytest 9.1.1 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed pytest-cov 6.2.1 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed pytest-mypy-plugins 4.0.3 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed freezegun 1.5.0 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed exceptiongroup  from pyproject (listed in the dev extra) on main and pr.",
+   "Installed mypy 2.3.1 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed Sphinx 8.2.1 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed sphinx-rtd-theme 3.1.0 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed myst-parser 4.0.0 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed build 1.6.1 from pyproject (listed in the dev extra) on main and pr.",
+   "Installed twine 7.0.0 from pyproject (listed in the dev extra) on main and pr."
+  ],
+  "install_docs": [
+   "CONTRIBUTING.rst",
+   "pyproject.toml",
+   "README.md",
+   "tox.ini",
+   ".github/workflows/tests.yml",
+   ".github/workflows/lint.yml",
+   ".github/workflows/docs.yml",
+   ".github/workflows/packaging.yml",
+   ".github/workflows/codeql-analysis.yml",
+   "docs/Makefile"
+  ],
+  "install_docs_from": "main",
+  "setup_plan": {
+   "packages": [
+    {
+     "requirement": "colorama>=0.3.4 ; sys_platform=='win32'",
+     "name": "colorama",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "aiocontextvars>=0.2.0 ; python_version<'3.7'",
+     "name": "aiocontextvars",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "win32-setctime>=1.0.0 ; sys_platform=='win32'",
+     "name": "win32-setctime",
+     "kind": "runtime",
+     "action": "noted",
+     "source": "pyproject",
+     "reason": "runtime dependency, installed with the project",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pre-commit==4.6.0 ; python_version>='3.11'",
+     "name": "pre-commit",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "tox==3.27.1 ; python_version<'3.8'",
+     "name": "tox",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest==6.1.2 ; python_version<'3.8'",
+     "name": "pytest",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-cov==2.12.1 ; python_version<'3.8'",
+     "name": "pytest-cov",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "pytest-mypy-plugins==4.0.3 ; python_version>='3.12' and platform_python_implementation!='PyPy'",
+     "name": "pytest-mypy-plugins",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "freezegun==1.1.0 ; python_version<'3.8'",
+     "name": "freezegun",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "exceptiongroup==1.1.3 ; python_version>='3.7' and python_version<'3.11'",
+     "name": "exceptiongroup",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "mypy==v0.910 ; python_version<'3.6'",
+     "name": "mypy",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "Sphinx==8.2.1 ; python_version>='3.11'",
+     "name": "Sphinx",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "sphinx-rtd-theme==3.1.0 ; python_version>='3.11'",
+     "name": "sphinx-rtd-theme",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "myst-parser==4.0.0 ; python_version>='3.11'",
+     "name": "myst-parser",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "build==1.6.1 ; python_version>='3.11'",
+     "name": "build",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    },
+    {
+     "requirement": "twine==7.0.0 ; python_version>='3.11'",
+     "name": "twine",
+     "kind": "test-extra",
+     "action": "install",
+     "source": "pyproject",
+     "reason": "listed in the dev extra",
+     "sides": [
+      "main",
+      "pr"
+     ]
+    }
+   ],
+   "scope_blocked": "",
+   "component": null,
+   "aggregate_names": [],
+   "extra_reqs": [
+    "pre-commit==4.6.0 ; python_version>='3.11'",
+    "tox==3.27.1 ; python_version<'3.8'",
+    "pytest==6.1.2 ; python_version<'3.8'",
+    "pytest-cov==2.12.1 ; python_version<'3.8'",
+    "pytest-mypy-plugins==4.0.3 ; python_version>='3.12' and platform_python_implementation!='PyPy'",
+    "freezegun==1.1.0 ; python_version<'3.8'",
+    "exceptiongroup==1.1.3 ; python_version>='3.7' and python_version<'3.11'",
+    "mypy==v0.910 ; python_version<'3.6'",
+    "Sphinx==8.2.1 ; python_version>='3.11'",
+    "sphinx-rtd-theme==3.1.0 ; python_version>='3.11'",
+    "myst-parser==4.0.0 ; python_version>='3.11'",
+    "build==1.6.1 ; python_version>='3.11'",
+    "twine==7.0.0 ; python_version>='3.11'"
+   ],
+   "python": {
+    "requested": "3.12",
+    "current": "3.12",
+    "applied": true,
+    "switch": null,
+    "reason": "Python 3.12 already meets >=3.5"
+   },
+   "system": [],
+   "refused": [
+    {
+     "name": "aiogram-loguru",
+     "reason": "its PyPI page does not link to this GitHub repository"
+    }
+   ],
+   "groups_blocked": ""
+  },
+  "steps": {
+   "setup_lookup": "Found 16 setup item(s) in the project's files and the web lookup. Refused: aiogram-loguru (its PyPI page does not link to this GitHub repository).",
+   "setup_python": "Python 3.12: Python 3.12 already meets >=3.5",
+   "install_deps": "Wrote requirements.txt and installed it on main and pr: pre-commit==4.6.0 ; python_version>='3.11', tox==3.27.1 ; python_version<'3.8', pytest==6.1.2 ; python_version<'3.8', pytest-cov==2.12.1 ; python_version<'3.8', pytest-mypy-plugins==4.0.3 ; python_version>='3.12' and platform_python_implementation!='PyPy', freezegun==1.1.0 ; python_version<'3.8', exceptiongroup==1.1.3 ; python_version>='3.7' and python_version<'3.11', mypy==v0.910 ; python_version<'3.6', Sphinx==8.2.1 ; python_version>='3.11', sphinx-rtd-theme==3.1.0 ; python_version>='3.11', myst-parser==4.0.0 ; python_version>='3.11', build==1.6.1 ; python_version>='3.11'. 3 more come with the project install."
+  },
+  "run_files": {
+   "requirements": "requirements.txt",
+   "plan": "setup-plan.json",
+   "count": 13
+  },
+  "installs": [
+   {
+    "package": "pre-commit",
+    "requirement": "pre-commit==4.6.0 ; python_version>='3.11'",
+    "version": "4.6.0",
+    "versions": {
+     "main": "4.6.0",
+     "pr": "4.6.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "tox",
+    "requirement": "tox==3.27.1 ; python_version<'3.8'",
+    "version": "4.64.4",
+    "versions": {
+     "main": "4.64.4",
+     "pr": "4.64.4"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest",
+    "requirement": "pytest==6.1.2 ; python_version<'3.8'",
+    "version": "9.1.1",
+    "versions": {
+     "main": "9.1.1",
+     "pr": "9.1.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-cov",
+    "requirement": "pytest-cov==2.12.1 ; python_version<'3.8'",
+    "version": "6.2.1",
+    "versions": {
+     "main": "6.2.1",
+     "pr": "6.2.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "pytest-mypy-plugins",
+    "requirement": "pytest-mypy-plugins==4.0.3 ; python_version>='3.12' and platform_python_implementation!='PyPy'",
+    "version": "4.0.3",
+    "versions": {
+     "main": "4.0.3",
+     "pr": "4.0.3"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "freezegun",
+    "requirement": "freezegun==1.1.0 ; python_version<'3.8'",
+    "version": "1.5.0",
+    "versions": {
+     "main": "1.5.0",
+     "pr": "1.5.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "exceptiongroup",
+    "requirement": "exceptiongroup==1.1.3 ; python_version>='3.7' and python_version<'3.11'",
+    "version": "",
+    "versions": {
+     "main": "",
+     "pr": ""
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "mypy",
+    "requirement": "mypy==v0.910 ; python_version<'3.6'",
+    "version": "2.3.1",
+    "versions": {
+     "main": "2.3.1",
+     "pr": "2.3.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "Sphinx",
+    "requirement": "Sphinx==8.2.1 ; python_version>='3.11'",
+    "version": "8.2.1",
+    "versions": {
+     "main": "8.2.1",
+     "pr": "8.2.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "sphinx-rtd-theme",
+    "requirement": "sphinx-rtd-theme==3.1.0 ; python_version>='3.11'",
+    "version": "3.1.0",
+    "versions": {
+     "main": "3.1.0",
+     "pr": "3.1.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "myst-parser",
+    "requirement": "myst-parser==4.0.0 ; python_version>='3.11'",
+    "version": "4.0.0",
+    "versions": {
+     "main": "4.0.0",
+     "pr": "4.0.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "build",
+    "requirement": "build==1.6.1 ; python_version>='3.11'",
+    "version": "1.6.1",
+    "versions": {
+     "main": "1.6.1",
+     "pr": "1.6.1"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   },
+   {
+    "package": "twine",
+    "requirement": "twine==7.0.0 ; python_version>='3.11'",
+    "version": "7.0.0",
+    "versions": {
+     "main": "7.0.0",
+     "pr": "7.0.0"
+    },
+    "source": "pyproject",
+    "reason": "listed in the dev extra",
+    "sides": [
+     "main",
+     "pr"
+    ]
+   }
+  ]
+ },
+ "sides": {
+  "main_sha": "13c146603d470072029c4aa9c70b78bb861e9bcb",
+  "pr_sha": "87bf28137dceaea235ad59cfc9323230615a43b3",
+  "behind_target": false,
+  "explicit_base": true,
+  "supplied_base_sha": "13c146603d470072029c4aa9c70b78bb861e9bcb",
+  "authoritative_base": "supplied",
+  "target_tip_sha": "06d2ddf1a5f43a87bf53ddb9d0d16620222af1b9",
+  "comparison_basis": "caller-supplied base vs PR head (that base is an ancestor of the head; a newer target tip was not substituted)"
+ },
+ "tested": {
+  "main": "master @ 13c146603d47 (caller-supplied base, an ancestor of the PR head)",
+  "pr": "PR head 87bf28137dce"
+ },
+ "probe_plan": {
+  "baseline": "full",
+  "model": "model provider: nebius (Token Factory, live)",
+  "errors": [],
+  "model_claims": [
+   {
+    "id": "C1",
+    "text": "Adds an opt-in `sanitize` argument to `logger.add()` that escapes C0, DEL and C1 control characters contained in the logged message before it is written to the sink, preventing terminal escape-sequence injection (screen clearing, window renaming, phishing links).",
+    "source_quote": "Adds an opt-in `sanitize` argument to `logger.add()` that escapes C0, DEL and C1 control characters contained in the logged message before it is written to the sink, preventing terminal escape-sequence injection (screen clearing, window renaming, phishing links).",
+    "testable": true,
+    "expect": "differs"
+   },
+   {
+    "id": "C2",
+    "text": "The default behaviour is unchanged.",
+    "source_quote": "The default behaviour is unchanged.",
+    "testable": true,
+    "expect": "same"
+   }
+  ],
+  "model_rejected_claims": [],
+  "model_retried": {
+   "why": [
+    "no probe listed the claim ids it checks, so its results could not be tied to any claim; in each probe, \"claims\" must name the claim ids it checks and the observation names that cover them"
+   ]
+  },
+  "diff_targets": [],
+  "frozen": [
+   {
+    "path": "model-probes/model-p1.py",
+    "source": "model",
+    "sha256": "a304ab7dbc863cab757545a34f0bca2a9e628f5f68a5320a82b0ec8cf9ca88da",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-22T06:34:03.163733+00:00",
+    "inputs_sha256": "675e83b58c0dc6f1e00102b1b459ebe8f9e9a231242ef04dac98bff969fc31a1",
+    "inputs": {
+     "title_chars": 62,
+     "body_chars": 313,
+     "base_files": {
+      "loguru/_defaults.py": "cf9fcc7589e745e571759c81717cb72544ffe8fd0cad9dafea15417967f07259",
+      "loguru/_handler.py": "a9147c82ff9873652b8444b889025e2198caa7a098d12fb8862c5547545b63f4",
+      "loguru/_logger.py": "4c96a191e53cb6fedd48d95e89f5f0790674280ad46e0fcb9c8b348b93568900"
+     }
+    }
+   },
+   {
+    "path": "model-probes/model-p2.py",
+    "source": "model",
+    "sha256": "99187ec5e0a8bca8a6a55ca90c45a83c0a0bb9d92d69904cae291569ed8de054",
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "frozen_at": "2026-12-22T06:34:03.163964+00:00",
+    "inputs_sha256": "675e83b58c0dc6f1e00102b1b459ebe8f9e9a231242ef04dac98bff969fc31a1",
+    "inputs": {
+     "title_chars": 62,
+     "body_chars": 313,
+     "base_files": {
+      "loguru/_defaults.py": "cf9fcc7589e745e571759c81717cb72544ffe8fd0cad9dafea15417967f07259",
+      "loguru/_handler.py": "a9147c82ff9873652b8444b889025e2198caa7a098d12fb8862c5547545b63f4",
+      "loguru/_logger.py": "4c96a191e53cb6fedd48d95e89f5f0790674280ad46e0fcb9c8b348b93568900"
+     }
+    }
+   }
+  ]
+ },
+ "test_extras": [
+  "pre-commit",
+  "tox",
+  "pytest",
+  "pytest-cov",
+  "pytest-mypy-plugins",
+  "colorama",
+  "freezegun",
+  "exceptiongroup",
+  "mypy",
+  "Sphinx",
+  "sphinx-rtd-theme",
+  "myst-parser",
+  "build",
+  "twine"
+ ],
+ "pr_side_started_at": "2026-12-22T06:34:03.452865+00:00",
+ "test_targets": {
+  "main": [
+   "tests/test_activation.py",
+   "tests/test_add_option_backtrace.py",
+   "tests/test_defaults.py",
+   "tests/test_pickling.py",
+   "tests/test_remove.py"
+  ],
+  "pr": [
+   "tests/test_add_option_sanitize.py",
+   "tests/test_activation.py",
+   "tests/test_add_option_backtrace.py",
+   "tests/test_defaults.py",
+   "tests/test_pickling.py",
+   "tests/test_remove.py"
+  ]
+ },
+ "installed_commit": {
+  "main": {
+   "dist": "loguru",
+   "expected": "13c146603d470072029c4aa9c70b78bb861e9bcb",
+   "installed": "13c146603d470072029c4aa9c70b78bb861e9bcb",
+   "ok": true
+  },
+  "pr": {
+   "dist": "loguru",
+   "expected": "87bf28137dceaea235ad59cfc9323230615a43b3",
+   "installed": "87bf28137dceaea235ad59cfc9323230615a43b3",
+   "ok": true
+  }
+ },
+ "base_head_sha": "13c146603d470072029c4aa9c70b78bb861e9bcb",
+ "comparison": {
+  "same": 117,
+  "same_skipped_both": 0,
+  "regressions": [],
+  "fixed": [
+   "tests.test_add_option_sanitize::test_sanitize_all_control_characters",
+   "tests.test_add_option_sanitize::test_sanitize_does_not_alter_format_nor_terminator",
+   "tests.test_add_option_sanitize::test_sanitize_escape_sequence",
+   "tests.test_add_option_sanitize::test_sanitize_line_break",
+   "tests.test_add_option_sanitize::test_sanitize_with_colorize",
+   "tests.test_add_option_sanitize::test_sanitize_with_formatting_arguments",
+   "tests.test_add_option_sanitize::test_sanitize_with_raw"
+  ],
+  "new_tests_passing": 1,
+  "new_tests_passing_ids": [
+   "tests.test_add_option_sanitize::test_sanitize_disabled_by_default"
+  ],
+  "new_tests_failing": [],
+  "new_tests_skipped": [],
+  "removed_tests": [],
+  "reparametrized": [],
+  "skipped_missing_dependency": [],
+  "flaky": [],
+  "pr_unstable": [],
+  "pr_unstable_noisy": [],
+  "environment": [],
+  "other_changes": [],
+  "preexisting_failures": [],
+  "load_failed_both": [],
+  "load_failed_pr": [],
+  "load_failed_main": [],
+  "executed": {
+   "main": 124,
+   "pr": 125
+  },
+  "messages": {},
+  "base_messages": {
+   "tests.test_add_option_sanitize::test_sanitize_all_control_characters": "TypeError: add() got an unexpected keyword argument 'sanitize'",
+   "tests.test_add_option_sanitize::test_sanitize_does_not_alter_format_nor_terminator": "TypeError: add() got an unexpected keyword argument 'sanitize'",
+   "tests.test_add_option_sanitize::test_sanitize_escape_sequence": "TypeError: add() got an unexpected keyword argument 'sanitize'",
+   "tests.test_add_option_sanitize::test_sanitize_line_break": "TypeError: add() got an unexpected keyword argument 'sanitize'",
+   "tests.test_add_option_sanitize::test_sanitize_with_colorize": "TypeError: add() got an unexpected keyword argument 'sanitize'",
+   "tests.test_add_option_sanitize::test_sanitize_with_formatting_arguments": "TypeError: add() got an unexpected keyword argument 'sanitize'",
+   "tests.test_add_option_sanitize::test_sanitize_with_raw": "TypeError: add() got an unexpected keyword argument 'sanitize'"
+  },
+  "base_error_signatures": []
+ },
+ "exit_check": {
+  "explained": true,
+  "problems": [],
+  "detail": "all runs exited 0"
+ },
+ "probes": {
+  "status": "ran",
+  "items": [
+   {
+    "id": "model-p1-rewrite",
+    "source": "model",
+    "path": "model-probes/model-p1-rewrite.py",
+    "sha256": "2c13b4bbc0e66038f8585af3e13228a0e045a684134b209a08711e05608fbcbe",
+    "target": "Delgan/loguru#1526",
+    "about": "Test the presence and effect of the `sanitize` argument in `logger.add()`.",
+    "claims": [
+     {
+      "id": "C1",
+      "source": "PR description",
+      "text": "Adds an opt-in `sanitize` argument to `logger.add()` that escapes C0, DEL and C1 control characters contained in the logged message before it is written to the sink, preventing terminal escape-sequence injection (screen clearing, window renaming, phishing links).",
+      "covers": [
+       "c1.sanitize_arg_exists",
+       "c1.output_with_sanitize_true"
+      ],
+      "expect": "differs"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-p1-rewrite-main-1.jsonl",
+      "probe-model-p1-rewrite-main-2.jsonl",
+      "probe-model-p1-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-p1-rewrite-pr-1.jsonl",
+      "probe-model-p1-rewrite-pr-2.jsonl",
+      "probe-model-p1-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c1.sanitize_arg_exists": false,
+       "c1.output_with_sanitize_true": null,
+       "c2.default_output": "\u001b\n"
+      },
+      {
+       "c1.sanitize_arg_exists": false,
+       "c1.output_with_sanitize_true": null,
+       "c2.default_output": "\u001b\n"
+      },
+      {
+       "c1.sanitize_arg_exists": false,
+       "c1.output_with_sanitize_true": null,
+       "c2.default_output": "\u001b\n"
+      }
+     ],
+     "pr": [
+      {
+       "c1.sanitize_arg_exists": true,
+       "c1.output_with_sanitize_true": "\\x1b\n",
+       "c2.default_output": "\u001b\n"
+      },
+      {
+       "c1.sanitize_arg_exists": true,
+       "c1.output_with_sanitize_true": "\\x1b\n",
+       "c2.default_output": "\u001b\n"
+      },
+      {
+       "c1.sanitize_arg_exists": true,
+       "c1.output_with_sanitize_true": "\\x1b\n",
+       "c2.default_output": "\u001b\n"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c1.output_with_sanitize_true",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": null,
+      "pr": "\\x1b\n",
+      "diffs": [
+       {
+        "field": "",
+        "main": null,
+        "pr": "\\x1b\n"
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.output_with_sanitize_true\""
+       },
+       "pr": {
+        "file": "probe-model-p1-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c1.output_with_sanitize_true\""
+       }
+      }
+     },
+     {
+      "name": "c1.sanitize_arg_exists",
+      "state": "differs",
+      "label": "proven",
+      "claim": "C1",
+      "main": false,
+      "pr": true,
+      "diffs": [
+       {
+        "field": "",
+        "main": false,
+        "pr": true
+       }
+      ],
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-rewrite-main-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.sanitize_arg_exists\""
+       },
+       "pr": {
+        "file": "probe-model-p1-rewrite-pr-1.jsonl",
+        "line": 2,
+        "quote": "\"observation\": \"c1.sanitize_arg_exists\""
+       }
+      }
+     },
+     {
+      "name": "c2.default_output",
+      "state": "same",
+      "label": "no_difference",
+      "claim": null,
+      "main": "\u001b\n",
+      "pr": "\u001b\n",
+      "citations": {
+       "main": {
+        "file": "probe-model-p1-rewrite-main-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c2.default_output\""
+       },
+       "pr": {
+        "file": "probe-model-p1-rewrite-pr-1.jsonl",
+        "line": 3,
+        "quote": "\"observation\": \"c2.default_output\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "2c13b4bbc0e66038f8585af3e13228a0e045a684134b209a08711e05608fbcbe",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-22T06:34:40.905492+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "a304ab7dbc863cab757545a34f0bca2a9e628f5f68a5320a82b0ec8cf9ca88da",
+     "verified": true,
+     "pr_started_at": "2026-12-22T06:34:40.905554+00:00"
+    },
+    "rewrite_of": "model-p1",
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 14,
+     "changed_lines_covered": 11,
+     "files": [
+      {
+       "file": "loguru/_defaults.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      },
+      {
+       "file": "loguru/_handler.py",
+       "changed_lines_total": 10,
+       "changed_lines_covered": 7
+      },
+      {
+       "file": "loguru/_logger.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 11 of 14 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-p1-rewrite.json"
+    },
+    "status": "ran"
+   },
+   {
+    "id": "model-p2-rewrite",
+    "source": "model",
+    "path": "model-probes/model-p2-rewrite.py",
+    "sha256": "a6b0d1bb396aed1af489b8705e9c880c6ad2ea212315b21db6ce766d60afe97a",
+    "target": "Delgan/loguru#1526",
+    "about": "Test that the default behavior is unchanged when the `sanitize` argument is not used.",
+    "claims": [
+     {
+      "id": "C2",
+      "source": "PR description",
+      "text": "The default behaviour is unchanged.",
+      "covers": [
+       "c2.default_output"
+      ],
+      "expect": "same"
+     }
+    ],
+    "runs_per_side": 3,
+    "per_run": [
+     {
+      "side": "main",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 1,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 2,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "main",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     },
+     {
+      "side": "pr",
+      "run": 3,
+      "seconds": 0.2,
+      "ok": true
+     }
+    ],
+    "outputs": {
+     "main": [
+      "probe-model-p2-rewrite-main-1.jsonl",
+      "probe-model-p2-rewrite-main-2.jsonl",
+      "probe-model-p2-rewrite-main-3.jsonl"
+     ],
+     "pr": [
+      "probe-model-p2-rewrite-pr-1.jsonl",
+      "probe-model-p2-rewrite-pr-2.jsonl",
+      "probe-model-p2-rewrite-pr-3.jsonl"
+     ]
+    },
+    "runs": {
+     "main": [
+      {
+       "c2.default_output": "\u001b\n"
+      },
+      {
+       "c2.default_output": "\u001b\n"
+      },
+      {
+       "c2.default_output": "\u001b\n"
+      }
+     ],
+     "pr": [
+      {
+       "c2.default_output": "\u001b\n"
+      },
+      {
+       "c2.default_output": "\u001b\n"
+      },
+      {
+       "c2.default_output": "\u001b\n"
+      }
+     ]
+    },
+    "observations": [
+     {
+      "name": "c2.default_output",
+      "state": "same",
+      "label": "proven",
+      "claim": "C2",
+      "main": "\u001b\n",
+      "pr": "\u001b\n",
+      "citations": {
+       "main": {
+        "file": "probe-model-p2-rewrite-main-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2.default_output\""
+       },
+       "pr": {
+        "file": "probe-model-p2-rewrite-pr-1.jsonl",
+        "line": 1,
+        "quote": "\"observation\": \"c2.default_output\""
+       }
+      }
+     }
+    ],
+    "generator": {
+     "kind": "model",
+     "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+     "model": "nvidia/nemotron-3-super-120b-a12b",
+     "provider": "nebius",
+     "provenance": "live",
+     "blind": true
+    },
+    "freeze": {
+     "sha256": "a6b0d1bb396aed1af489b8705e9c880c6ad2ea212315b21db6ce766d60afe97a",
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "frozen_at": "2026-12-22T06:34:46.526896+00:00",
+     "inputs_sha256": null,
+     "inputs": null,
+     "rewrite_of": "99187ec5e0a8bca8a6a55ca90c45a83c0a0bb9d92d69904cae291569ed8de054",
+     "verified": true,
+     "pr_started_at": "2026-12-22T06:34:46.526922+00:00"
+    },
+    "rewrite_of": "model-p2",
+    "probe_changed_line_coverage": {
+     "status": "measured",
+     "changed_lines_total": 14,
+     "changed_lines_covered": 11,
+     "files": [
+      {
+       "file": "loguru/_defaults.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      },
+      {
+       "file": "loguru/_handler.py",
+       "changed_lines_total": 10,
+       "changed_lines_covered": 7
+      },
+      {
+       "file": "loguru/_logger.py",
+       "changed_lines_total": 2,
+       "changed_lines_covered": 2
+      }
+     ],
+     "adequacy": "adequate",
+     "note": "ran 11 of 14 changed line(s) on the main side",
+     "exit": 0,
+     "data": "probe-cov-model-p2-rewrite.json"
+    },
+    "status": "ran"
+   }
+  ],
+  "summary": {
+   "labels": [
+    "proven",
+    "proven",
+    "no_difference",
+    "proven"
+   ],
+   "flagged": [],
+   "proven_claims": [
+    "C1",
+    "C2"
+   ],
+   "reason": "probe: claim(s) C1, C2 proven; probe: 1 other observation(s) identical on both sides",
+   "ignored_noise": [],
+   "ignored_warning_only": [],
+   "pr_only_noisy": [],
+   "advisory_unchanged_subchecks": [],
+   "advisory_agreeing_differs": [],
+   "advisory_tests_prove": [],
+   "advisory_invalid_preservation": []
+  },
+  "rewrite": {
+   "before": [
+    {
+     "id": "model-p1",
+     "source": "model",
+     "path": "model-probes/model-p1.py",
+     "sha256": "a304ab7dbc863cab757545a34f0bca2a9e628f5f68a5320a82b0ec8cf9ca88da",
+     "target": "Delgan/loguru#1526",
+     "about": "Test the presence and effect of the `sanitize` argument in `logger.add()`.",
+     "claims": [
+      {
+       "id": "C1",
+       "source": "PR description",
+       "text": "Adds an opt-in `sanitize` argument to `logger.add()` that escapes C0, DEL and C1 control characters contained in the logged message before it is written to the sink, preventing terminal escape-sequence injection (screen clearing, window renaming, phishing links).",
+       "covers": [
+        "c1.sanitize_arg_exists",
+        "c1.output_with_sanitize_true"
+       ],
+       "expect": "differs"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.2,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-p1-main-1.jsonl",
+       "probe-model-p1-main-2.jsonl",
+       "probe-model-p1-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-p1-pr-1.jsonl",
+       "probe-model-p1-pr-2.jsonl",
+       "probe-model-p1-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-p1-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-p1-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "a304ab7dbc863cab757545a34f0bca2a9e628f5f68a5320a82b0ec8cf9ca88da",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-22T06:34:03.163733+00:00",
+      "inputs_sha256": "675e83b58c0dc6f1e00102b1b459ebe8f9e9a231242ef04dac98bff969fc31a1",
+      "inputs": {
+       "title_chars": 62,
+       "body_chars": 313,
+       "base_files": {
+        "loguru/_defaults.py": "cf9fcc7589e745e571759c81717cb72544ffe8fd0cad9dafea15417967f07259",
+        "loguru/_handler.py": "a9147c82ff9873652b8444b889025e2198caa7a098d12fb8862c5547545b63f4",
+        "loguru/_logger.py": "4c96a191e53cb6fedd48d95e89f5f0790674280ad46e0fcb9c8b348b93568900"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-22T06:34:03.452865+00:00"
+     }
+    },
+    {
+     "id": "model-p2",
+     "source": "model",
+     "path": "model-probes/model-p2.py",
+     "sha256": "99187ec5e0a8bca8a6a55ca90c45a83c0a0bb9d92d69904cae291569ed8de054",
+     "target": "Delgan/loguru#1526",
+     "about": "Test that the default behavior is unchanged when the `sanitize` argument is not used.",
+     "claims": [
+      {
+       "id": "C2",
+       "source": "PR description",
+       "text": "The default behaviour is unchanged.",
+       "covers": [
+        "c2.default_output"
+       ],
+       "expect": "same"
+      }
+     ],
+     "runs_per_side": 3,
+     "per_run": [
+      {
+       "side": "main",
+       "run": 1,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 1,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 2,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 2,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "main",
+       "run": 3,
+       "seconds": 0.2,
+       "ok": false
+      },
+      {
+       "side": "pr",
+       "run": 3,
+       "seconds": 0.2,
+       "ok": false
+      }
+     ],
+     "outputs": {
+      "main": [
+       "probe-model-p2-main-1.jsonl",
+       "probe-model-p2-main-2.jsonl",
+       "probe-model-p2-main-3.jsonl"
+      ],
+      "pr": [
+       "probe-model-p2-pr-1.jsonl",
+       "probe-model-p2-pr-2.jsonl",
+       "probe-model-p2-pr-3.jsonl"
+      ]
+     },
+     "runs": {
+      "main": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ],
+      "pr": [
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       },
+       {
+        "probe.error": {
+         "crash": "non-json output",
+         "exit_code": 0
+        }
+       }
+      ]
+     },
+     "observations": [
+      {
+       "name": "probe.error",
+       "state": "same",
+       "label": "not_testable",
+       "claim": null,
+       "main": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "pr": {
+        "crash": "non-json output",
+        "exit_code": 0
+       },
+       "citations": {
+        "main": {
+         "file": "probe-model-p2-main-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        },
+        "pr": {
+         "file": "probe-model-p2-pr-1.jsonl",
+         "line": 1,
+         "quote": "\"observation\": \"probe.error\""
+        }
+       }
+      }
+     ],
+     "generator": {
+      "kind": "model",
+      "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nebius",
+      "provenance": "live",
+      "blind": true
+     },
+     "freeze": {
+      "sha256": "99187ec5e0a8bca8a6a55ca90c45a83c0a0bb9d92d69904cae291569ed8de054",
+      "generator": {
+       "kind": "model",
+       "label": "model (nvidia/nemotron-3-super-120b-a12b, live)",
+       "model": "nvidia/nemotron-3-super-120b-a12b",
+       "provider": "nebius",
+       "provenance": "live",
+       "blind": true
+      },
+      "frozen_at": "2026-12-22T06:34:03.163964+00:00",
+      "inputs_sha256": "675e83b58c0dc6f1e00102b1b459ebe8f9e9a231242ef04dac98bff969fc31a1",
+      "inputs": {
+       "title_chars": 62,
+       "body_chars": 313,
+       "base_files": {
+        "loguru/_defaults.py": "cf9fcc7589e745e571759c81717cb72544ffe8fd0cad9dafea15417967f07259",
+        "loguru/_handler.py": "a9147c82ff9873652b8444b889025e2198caa7a098d12fb8862c5547545b63f4",
+        "loguru/_logger.py": "4c96a191e53cb6fedd48d95e89f5f0790674280ad46e0fcb9c8b348b93568900"
+       }
+      },
+      "verified": true,
+      "pr_started_at": "2026-12-22T06:34:03.452865+00:00"
+     }
+    }
+   ],
+   "probes": [
+    {
+     "probe": "model-p1",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 0}",
+     "parse_error": "non-json output: the last line of stdout is not one JSON object",
+     "rejected_probe": "model-probes/model-p1.rejected.py",
+     "rejected_stdout": [
+      "model-p1.rejected-main-1.stdout",
+      "model-p1.rejected-main-2.stdout",
+      "model-p1.rejected-main-3.stdout",
+      "model-p1.rejected-pr-1.stdout",
+      "model-p1.rejected-pr-2.stdout",
+      "model-p1.rejected-pr-3.stdout"
+     ],
+     "result": "rewritten once for unparsed output"
+    },
+    {
+     "probe": "model-p2",
+     "error": "{\"crash\": \"non-json output\", \"exit_code\": 0}",
+     "parse_error": "non-json output: the last line of stdout is not one JSON object",
+     "rejected_probe": "model-probes/model-p2.rejected.py",
+     "rejected_stdout": [
+      "model-p2.rejected-main-1.stdout",
+      "model-p2.rejected-main-2.stdout",
+      "model-p2.rejected-main-3.stdout",
+      "model-p2.rejected-pr-1.stdout",
+      "model-p2.rejected-pr-2.stdout",
+      "model-p2.rejected-pr-3.stdout"
+     ],
+     "result": "rewritten once for unparsed output"
+    }
+   ]
+  }
+ },
+ "probe_changed_line_coverage": {
+  "status": "measured",
+  "side": "main",
+  "probes": {
+   "model-p1-rewrite": {
+    "status": "measured",
+    "changed_lines_covered": 11,
+    "changed_lines_total": 14,
+    "adequacy": "adequate"
+   },
+   "model-p2-rewrite": {
+    "status": "measured",
+    "changed_lines_covered": 11,
+    "changed_lines_total": 14,
+    "adequacy": "adequate"
+   }
+  },
+  "not_adequate": []
+ },
+ "verdict": "could_not_verify",
+ "reason": "7 test(s) fail on main and pass on the PR; 124 test(s) ran on main, 125 on the PR; 1 new test(s) pass, 117 unchanged; probe: claim(s) C1, C2 proven; probe: 1 other observation(s) identical on both sides; a probe rewrite cannot raise the verdict: without the rewrite it is could_not_verify",
+ "verdict_before_coverage_gate": "verified",
+ "reason_before_coverage_gate": "7 test(s) fail on main and pass on the PR; 124 test(s) ran on main, 125 on the PR; 1 new test(s) pass, 117 unchanged; probe: claim(s) C1, C2 proven; probe: 1 other observation(s) identical on both sides",
+ "changed_lines_total": 14,
+ "changed_lines_covered": 12,
+ "coverage_gate": {
+  "kind": "python",
+  "changed": false,
+  "confidence": "normal",
+  "note": "12 of 14 changed executable line(s) ran (86%)",
+  "measurement": "measured"
+ },
+ "probe_rewrite_cap": {
+  "with_rewrite": "verified",
+  "without_rewrite": "could_not_verify",
+  "final": "could_not_verify"
+ },
+ "agents": {
+  "status": "skipped",
+  "note": "advisory swarm is off",
+  "roles": []
+ },
+ "explanation": {
+  "status": "not yet wired",
+  "why": "advisory swarm is off"
+ },
+ "swarm_requested": false,
+ "operator_approval_requested": false,
+ "swarm": "off",
+ "operator_approval": "off",
+ "what_changed": {
+  "package_python_files": [
+   "loguru/__init__.pyi",
+   "loguru/_defaults.py",
+   "loguru/_handler.py",
+   "loguru/_logger.py"
+  ],
+  "compiled_files": [],
+  "other_files": [
+   "CHANGELOG.rst",
+   "tests/test_add_option_sanitize.py",
+   "tests/typesafety/test_logger.yml"
+  ]
+ },
+ "duration_s": {
+  "total_wall": 173.0,
+  "tests": 16.6
+ },
+ "cost": {
+  "ai_calls": 5,
+  "failed_ai_calls": 0,
+  "input_tokens": 30757,
+  "output_tokens": 30865,
+  "thinking_tokens": 28708,
+  "cost_usd": 0.037006,
+  "calls_without_usage": 0,
+  "ai_cost_usd": 0.037006,
+  "cost_complete": true,
+  "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)",
+  "compute_seconds": {
+   "total_wall": 173.0,
+   "tests": 16.6
+  },
+  "machine_usd_per_hour": 0.24,
+  "machine_rate_source": "Nebius AI Cloud compute pricing, https://docs.nebius.com/compute/resources/pricing (checked 2026-10-13; prices from 2026-10-01): Intel Ice Lake cpu-d3 preset 8vcpu-32gb, 8 x $0.012/vCPU-h + 32 x $0.0045/GiB-h",
+  "computer_cost_usd": 0.011533,
+  "total_cost_usd": 0.048539,
+  "swarm": {
+   "ai_calls": 0,
+   "failed_ai_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cost_usd": 0.0,
+   "calls_without_usage": 0,
+   "ai_cost_usd": 0.0,
+   "cost_complete": true,
+   "rate_source": "Nebius Token Factory list price, https://nebius.com/services/token-factory/models/nvidia-nemotron-models-inference (checked 2026-10-13)"
+  }
+ },
+ "pdf_push": {
+  "ok": true,
+  "attempts": 1,
+  "error": null,
+  "url": "https://github.com/aritracodesbad123/Proof-of-change/tree/runs/runs/2026-12-22/748f814/loguru-1526"
+ }
+}
